@@ -60,7 +60,7 @@
  },
  {
   "id": "m3",
-  "text": "Gejalanya pusing, lemes, ngantuk. Persis kayak orang capek.",
+  "text": "Rasanya cuma pusing, lemes, terus ngantuk. Persis kayak orang capek.",
   "gap": 0.4
  },
  {
@@ -86,8 +86,8 @@
  },
  {
   "id": "p1",
-  "text": "Jadi, genset cuma boleh nyala di luar. Minimal 6 meter dari pintu dan jendela.",
-  "say": "Jadi, genset cuma boleh nyala di luar. Minimal enam meter dari pintu dan jendela.",
+  "text": "Jadi, genset itu cuma boleh nyala di luar. Minimal 6 meter dari pintu dan jendela.",
+  "say": "Jadi, genset itu cuma boleh nyala di luar. Minimal enam meter dari pintu dan jendela.",
   "gap": 0.22
  },
  {
