@@ -1,0 +1,8 @@
+node_modules
+package-lock.json
+.venv-*
+dist
+out
+index.html
+cues.json
+vo/takes

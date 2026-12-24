@@ -11,3 +11,5 @@ Short vertical videos (TikTok / Reels / Shorts) built entirely in code.
 Each video folder holds the script (`script.json`), voiceover and music generators (`make_vo.py`, `make_audio.py`), the canvas animation (`reel.html`), the frame renderer (`render.mjs`), and `build.sh` to rebuild everything. Requires ffmpeg, Node with Playwright + Chromium, Python with numpy and gTTS. Caption, hashtags and sources are in `CAPTION.md`.
 
 `glamping-co` uses a different pipeline (3D scenes cued to spoken words); see its own [README](glamping-co/README.md). The research behind it is in [`riset/analisis-hanifmuh.md`](riset/analisis-hanifmuh.md).
+
+To make a new video this way, use the Claude Code skill [`explainer-3d-sinkron-kata`](.claude/skills/explainer-3d-sinkron-kata/SKILL.md). Its `template/` is a 12-second project that renders as is.

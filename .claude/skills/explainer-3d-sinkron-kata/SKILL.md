@@ -1,0 +1,89 @@
+---
+name: explainer-3d-sinkron-kata
+description: Bikin video explainer 9:16 (60-100 detik) dengan dunia 3D Three.js, suara gratis VoxCPM2, bukti berita asli, dan visual yang muncul pas katanya diucapkan, sampai jadi MP4. Pakai saat user minta video bahaya sehari-hari, kasus nyata, tips keselamatan, "bikin kayak video glamping", atau explainer gaya Hanif versi 3D.
+---
+
+# Explainer 3D sinkron kata
+
+Suara dibuat dulu. Waktu tiap kata jadi timeline untuk gambar, teks, caption, dan efek suara. `template/` adalah proyek 12 detik yang langsung bisa dirender. Contoh penuh 95 detik ada di `glamping-co/` di repo hadijayyy/reels-video.
+
+Tiru metodenya, jangan kontennya. Script, model 3D, dan gambar harus orisinal.
+
+## Tanya dulu
+
+Topik (atau minta user pilih dari 3 hasil riset), tujuan (views, followers, jualan), suara, dan nama akun. Yang sudah disebut user jangan ditanya lagi.
+
+## Mulai
+
+```bash
+cp -r .claude/skills/explainer-3d-sinkron-kata/template NAMA-VIDEO && cd NAMA-VIDEO
+VENV_DIR=/folder/bersama ./setup.sh   # sekali saja, mengunduh beberapa GB, lalu export VOX dan ASR dari hasilnya
+```
+
+Butuh Node, ffmpeg, Python 3, dan Playwright + Chromium. Jalankan dari sesi yang boleh mengakses npm, PyPI, download.pytorch.org, dan Hugging Face.
+
+## Alur
+
+1. **Riset.** Cari kejadian nyata terbaru di Indonesia. Buka sumber asli untuk tiap klaim: polisi, kementerian, media besar, jurnal. Ringkasan hasil pencarian belum dihitung sebagai bukti. Klaim yang tidak terbukti dibuang. Dugaan tetap ditulis "diduga".
+2. **Script** di `script.json`: `id`, `text` (caption), `say` (ucapan, angka ditulis sebagai kata), `gap` (jeda setelahnya). Langkah pertama harus ber-`id` `t1`. Minta user cek script sebelum lanjut kalau dia ingin ikut menentukan.
+3. **Suara.** `$VOX make_vo.py 11`, lalu `$ASR pick_takes.py`. Baris di bawah 0,9 dibuat ulang dengan seed lain (`$VOX make_vo.py 12 h1 k2`) atau diganti katanya. Lalu `$VOX align.py`.
+4. **Rencana adegan.** Tabel singkat sebelum koding: kata pemicu, gambar, teks. Satu adegan satu objek utama.
+5. **Bangun** `src/world.js` (benda 3D) dan `src/main.js` (kamera, teks). `src/engine.js` biasanya tidak perlu disentuh.
+6. **Cek murah dulu.** `./build.sh check` sampai lint bersih, lalu `./sheet.sh out/sheet.jpg` dan lihat gambarnya sendiri.
+7. **Render.** `./build.sh` di background. Di CPU 4 core, video 95 detik butuh beberapa menit.
+8. **Cek hasil.** `./qa.sh`, buka `out/qa.jpg`. Bagian yang salah dirender ulang saja: `./build.sh patch 4.2 5.1`.
+9. **Kirim** MP4 dan `CAPTION.md` (caption, sumber tiap klaim, catatan posting).
+
+Jangan jalankan VoxCPM2 bersamaan dengan proses torch lain atau render. CPU-nya rebutan dan bisa macet.
+
+## Struktur script
+
+| Detik | Isi | Kenapa |
+|---|---|---|
+| 0 | Teks besar berisi klaim paling mengejutkan | Frame pertama harus menghentikan scroll |
+| 0-4 | "Lo" ada di situasinya, lalu refleksnya dibilang salah | Pola dua reel Hanif yang paling ramai |
+| 4-12 | Kasus nyata + potongan berita | Bukti sebelum penjelasan |
+| 12-25 | Mekanisme, satu gambar yang tidak bisa difoto | |
+| maks 30 | Langkah pertama (`t1`) | Manfaatnya jangan telat |
+| tengah | 3 langkah, plus satu pertanyaan yang ditahan | |
+| akhir | Jawaban pertanyaan, lalu "kirim ke [orang tertentu]" | Alasan nonton sampai habis dan share |
+
+Kalimat pendek, bahasa sehari-hari, sekitar 2,8 sampai 3 kata per detik. Total 60 sampai 80 detik lebih aman daripada 95.
+
+## API engine
+
+```js
+T('h2', 'gasnya')  E('h2', 'masuk')      // detik kata mulai / selesai. Kata hilang = build berhenti
+beat(T('h2'), cam(x,y,z, lx,ly,lz, fov), cam(...), (t, s) => ({ gas: S(s, s + 1, t) }), { dim: .6 })
+const q = scene(T('h2'), T('t1'), `<div class="c big r" style="top:290px" id="a">TETAP MASUK</div>`)
+hold(q('#hook'))                         // teks hook, sudah tampil di frame pertama
+slam(q('#a'), T('h2', 'masuk'))          // kata kunci. pop = label, rise = teks biasa
+mark(q('#hl'), t)  ken(q('.card'), s, e) // stabilo di screenshot, zoom pelan supaya kartu tidak beku
+draw(q('#x'), t)                         // X() merah = salah, OK() hijau = benar (argumen ketiga false)
+meter(clock, [[.1, 1320], [T('c1'), 1800]], { min: 1320, step: 5 })  // penanda progres
+steps([T('t1'), T('t2'), T('t3'), T('p1')])                          // bar langkah
+```
+
+Kelas teks: `big`, `mid`, `tag`, `card`, `hl`, `src`; warna `a` kuning, `r` merah, `g` hijau. Isi penting di y 160 sampai 1340. Caption di y 1352.
+
+`config.json`: nama file, judul, akun, gaya suara, `music_mute` (id baris yang musiknya dimatikan, cocok untuk kalimat paling berat), `numbers_ok` (angka di layar yang memang tidak diucapkan).
+
+## Yang ditahan lint
+
+Frame pertama tanpa teks besar, potongan pertama lewat 2 detik, tidak ada penanda progres sebelum detik ke-5, `t1` lewat 30 detik, satu adegan 3D lebih dari 4,5 detik, lebih dari 1,9 detik tanpa visual baru, jeda suara di atas 0,62 detik, angka di layar yang tidak diucapkan, dan teks yang keluar batas. Perbaiki videonya, jangan longgarkan batasnya.
+
+## Jebakan
+
+- Kamera di dalam ruangan gampang menembus dinding dan hasilnya layar polos. Lint tidak menangkap ini, jadi lihat contact sheet.
+- `render(p)` di `world.js` harus murni dari parameternya. Tanpa `Math.random()`, `Date.now()`, atau state antar frame.
+- Sembunyikan elemen di dalam scene dengan `hide()`, jangan `visibility`.
+- TTS salah baca kata serapan dan singkatan. Tulis ejaannya di `say`: "glemping", "pe pe em".
+- Potong jeda, jangan percepat suara.
+- `meter` dengan angka ppm atau rupiah butuh sumber untuk nilainya. Kalau tidak ada, pakai jam atau hitungan langkah.
+
+## Etika dan laporan
+
+- Tanpa nama, foto, atau wajah korban. Sumber ditulis kecil di layar.
+- `ref-voice.wav` suara sintetis. Jangan ganti dengan rekaman orang tanpa izinnya. Suara baru: `$VOX make_vo.py design 11 "(Wanita muda Indonesia, suara jernih, ngobrol santai)"`.
+- Claude tidak bisa mendengar audio. Bilang terus terang dan minta user cek intonasi serta efek suara.
+- Ingatkan user menyalakan label AI. Jangan posting tanpa persetujuannya.
