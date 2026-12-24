@@ -25,7 +25,7 @@ const br = (x, z, o = {}) => ({ x, z, y: Y, ...o });
 beat(0, cam(3.4, 1.5, 15.5, .1, 1.9, 0), cam(2.0, 1.6, 12.2, .1, 1.8, 0), () => ({ ...warm, glow: .55, brazier: br(1.45, 3.9), door: .5 }));
 beat(T('h1', 'dinginnya'), cam(.5, 2.1, 2.3, 0, .75, -1.2, 50), cam(.15, 1.9, 1.7, 0, .7, -1.3, 50), t => ({ ...warm, glow: .3, dim: 1.1, breath: 0, brazier: null, bulbs: 1, shiver: Math.sin(t * 44) * .012 }));
 beat(T('h2'), cam(0, 1.75, -.7, 0, .75, 2.6, 60), cam(0, 1.7, -.7, 0, .62, 2.2, 60), (t, s) => { const k = S(s + .1, T('h2', 'tenda'), t); return { ...warm, glow: .35, door: 1, brazier: { x: 0, z: lerp(3.5, 1.0, k), y: .52 + Math.abs(Math.sin(t * 6)) * .03 * (1 - k), ry: Math.PI, gloves: true, light: .7 } }; });
-beat(T('h2', 'anget'), cam(.5, 1.5, 3.0, 0, .55, 0, 46), cam(.3, 1.35, 2.5, 0, .55, 0, 46), () => ({ ...warm, glow: .45, brazier: br(0, .95) }));
+beat(T('h2', 'anget'), cam(.4, 1.5, 2.5, 0, .55, 0, 54), cam(.25, 1.38, 2.3, 0, .55, 0, 54), () => ({ ...warm, glow: .45, brazier: br(0, .95) }));
 beat(T('h3'), cam(-1.6, 1.6, 13.5, 0, 1.85, 0), cam(-1.0, 1.6, 11.8, 0, 1.8, 0), () => ({ set: 'camp', dawn: 1, glow: 0, bulbs: 0, brazier: null }));
 // case
 beat(T('k1'), cam(-3.5, 2.6, 15, 0, 1.4, 0), cam(-2.6, 2.4, 14, 0, 1.4, 0), () => ({ ...warm, glow: .35, brazier: null }), { dim: .62 });
@@ -74,7 +74,7 @@ beats.sort((a, b) => a.s - b.s);
 
 // ---------- 2D overlays ----------
 const scenes = $('#scenes');
-function scene(s, e, html) { const d = document.createElement('div'); d.className = 's'; d.innerHTML = html; scenes.append(d); tl.set(d, { visibility: 'visible' }, s).set(d, { visibility: 'hidden' }, e); return q => $(q, d); }
+function scene(s, e, html) { const d = document.createElement('div'); d.className = 's'; d.dataset.at = s; d.innerHTML = html; scenes.append(d); tl.set(d, { visibility: 'visible' }, s).set(d, { visibility: 'hidden' }, e); return q => $(q, d); }
 const slam = (el, t, v = 1) => { tl.fromTo(el, { opacity: 0, scale: 1.34, filter: 'blur(14px)' }, { opacity: 1, scale: 1, filter: 'blur(0px)', duration: .28, ease: 'power4.out' }, t); snd('thump', t, v); hits.push(t); };
 const pop = (el, t, v = .7) => { tl.fromTo(el, { opacity: 0, scale: .6 }, { opacity: 1, scale: 1, duration: .3, ease: 'back.out(2)' }, t); snd('pop', t, v); hits.push(t); };
 const rise = (el, t) => { tl.fromTo(el, { opacity: 0, y: 46 }, { opacity: 1, y: 0, duration: .36, ease: 'power3.out' }, t); snd('tick', t, .6); hits.push(t); };
@@ -87,7 +87,7 @@ const NX = l => T(l); // next line's start
 
 { const q = scene(0, T('h2'), `<div class="c" style="top:300px"><span class="clock" id="k">22.00</span></div>`); pop(q('#k'), .02, .4); }
 { const q = scene(T('h2'), T('h3'), `<div class="c big" style="top:290px" id="a"><span class="a">TUNGKU</span><br>ARANG</div><div class="c big a" style="top:330px" id="b">ANGET.</div>`);
-  slam(q('#a'), T('h2', 'tungku')); tl.set(q('#a'), { display: 'none' }, T('h2', 'anget')); slam(q('#b'), T('h2', 'anget')); }
+  slam(q('#a'), T('h2', 'tungku')); tl.set(q('#a'), { display: 'none' }, T('h2', 'anget')); slam(q('#b'), T('h2', 'anget'), .45); }
 { const q = scene(T('h3'), T('k1'), `<div class="c" style="top:270px"><span class="clock" id="k">06.00</span></div><div class="c big" style="top:400px" id="a"><span class="r">NGGAK ADA</span><br>YANG BANGUN</div>`); pop(q('#k'), T('h3') + .02, .5); slam(q('#a'), T('h3', 'nggak'), 1.3); }
 { const q = scene(T('k1'), T('k2'), `<div class="c" style="top:330px"><span class="tag r" id="p">KEJADIAN NYATA</span></div><div class="card" id="c" style="top:470px;height:630px"><img src="assets/kompas-judul.png"><div class="hl" id="h1" style="left:46px;top:62px;width:656px;height:86px"></div><div class="hl" id="h2" style="left:46px;top:172px;width:732px;height:86px"></div><div class="hl" id="h3" style="left:46px;top:280px;width:320px;height:86px"></div></div><div class="src" style="top:1116px">Kompas.com · 16 Juni 2026</div><div class="c" style="top:1190px"><span class="tag a" id="m">MEI 2026</span></div>`);
   rise(q('#c'), T('k1')); pop(q('#p'), T('k1', 'nyata')); mark(q('#h1'), T('k1', 'posong') - .25, .3); mark(q('#h2'), T('k1', 'posong'), .3); mark(q('#h3'), T('k1', 'temanggung'), .25); pop(q('#m'), T('k1', 'mei')); }
@@ -124,6 +124,8 @@ const NX = l => T(l); // next line's start
 { const q = scene(T('p4'), T('c1'), `<div class="c big g" style="top:290px" id="a">TARUH JAUH</div><div class="c mid" style="top:440px" id="b">MATIIN TOTAL</div>${OK('k', 425, 560)}`); slam(q('#a'), T('p4', 'jauh')); snd('whoosh', T('p4', 'taruh'), .7); slam(q('#b'), T('p4', 'matiin')); draw(q('#k'), T('p4', 'total'), false); }
 { const s = T('c1'), q = scene(s, DUR + 1, `<div class="c mid" style="top:270px;font-size:80px" id="h">KIRIM KE <span class="a">GRUP KELUARGA</span></div><div id="phone"><div class="hd">Keluarga Besar</div><div class="msg" id="m1" style="left:34px;top:190px;background:#22324a">Besok jadi ke gunung ya!</div><div class="msg" id="m2" style="right:34px;top:290px;width:430px;height:330px;background:#1f5c43;padding:14px"><div style="height:220px;border-radius:18px;background:linear-gradient(160deg,#16284a,#c46a2c);display:grid;place-items:center"><svg width="90" height="90" viewBox="0 0 100 100"><circle cx="50" cy="50" r="46" fill="#fff"/><path d="M40 30l32 20-32 20z" fill="#0b111d"/></svg></div><div style="padding:14px 8px;font-size:34px">Tonton dulu sebelum packing</div></div><div class="msg" id="m3" style="left:34px;top:655px;background:#22324a">Untung dikasih tau 🙏</div></div><div class="c" style="top:1222px"><span class="tag a" id="f" style="font-size:52px">Follow @ryanhadiii</span></div>`);
   rise(q('#phone'), s); slam(q('#h'), T('c1', 'grup')); pop(q('#m1'), s + .25, .5); pop(q('#m2'), T('c1', 'sebelum')); pop(q('#m3'), T('c1', 'berangkat')); pop(q('#f'), E('c1') + .1, .9); }
+// evidence cards never sit still
+[['k1', 'k2'], ['k3', 'k4'], ['t3', 't4'], ['p3', 'p4']].forEach(([a, b]) => { const c = [...scenes.children].find(d => d.dataset.at == T(a)).querySelector('.card'); tl.fromTo(c, { scale: 1 }, { scale: 1.05, duration: T(b) - T(a), ease: 'none' }, T(a)); });
 // step progress bar
 { const h = $('#hud'), b = [...h.querySelectorAll('b')], st = [T('t1'), T('t2'), T('t3'), T('g1')]; tl.set(h, { visibility: 'visible' }, st[0]).set(h, { visibility: 'hidden' }, st[3]); b.forEach((e, i) => tl.fromTo(e, { scaleX: 0 }, { scaleX: 1, duration: st[i + 1] - st[i] - .05, ease: 'none' }, st[i])); }
 
