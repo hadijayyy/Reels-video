@@ -1,0 +1,109 @@
+[
+ {
+  "id": "h1",
+  "text": "Mati lampu, lo numpang ngecas HP di genset.",
+  "say": "Mati lampu, lo numpang ngecas ha pe di genset.",
+  "gap": 0.14
+ },
+ {
+  "id": "h2",
+  "text": "Kelihatannya aman. Padahal lo bisa nggak bangun lagi.",
+  "gap": 0.3
+ },
+ {
+  "id": "k1",
+  "text": "Ini kejadian nyata di Tanah Datar, Mei 2026.",
+  "say": "Ini kejadian nyata di Tanah Datar, Mei dua ribu dua puluh enam.",
+  "gap": 0.2
+ },
+ {
+  "id": "k2",
+  "text": "Listrik padam. Lima remaja numpang ngecas HP pakai genset masjid.",
+  "say": "Listrik padam. Lima remaja numpang ngecas ha pe pakai genset masjid.",
+  "gap": 0.2
+ },
+ {
+  "id": "k3",
+  "text": "Gensetnya nyala di ruangan tertutup. Dua orang pulang. Tiga lagi ketiduran.",
+  "gap": 0.36
+ },
+ {
+  "id": "o1",
+  "text": "Sebelum gue lanjutin, ini tiga hal yang sering dikira aman.",
+  "gap": 0.3
+ },
+ {
+  "id": "t1",
+  "text": "Satu, pintu sama jendelanya udah dibuka. Tetap bahaya. Kipas angin juga nggak nolong.",
+  "gap": 0.28
+ },
+ {
+  "id": "t2",
+  "text": "Dua, gensetnya ditaruh di garasi atau teras. Gasnya masih bisa masuk lewat pintu dan ventilasi.",
+  "gap": 0.28
+ },
+ {
+  "id": "t3",
+  "text": "Tiga, gensetnya udah dimatiin. Gasnya masih bisa bertahan berjam-jam.",
+  "gap": 0.34
+ },
+ {
+  "id": "m1",
+  "text": "Namanya karbon monoksida. Asapnya mungkin kecium, tapi gas ini nggak berbau.",
+  "gap": 0.22
+ },
+ {
+  "id": "m2",
+  "text": "Di darah, dia ngerebut tempat oksigen. Ikatannya 200 kali lebih kuat.",
+  "say": "Di darah, dia ngerebut tempat oksigen. Ikatannya dua ratus kali lebih kuat.",
+  "gap": 0.24
+ },
+ {
+  "id": "m3",
+  "text": "Gejalanya pusing, lemes, ngantuk. Persis kayak orang capek.",
+  "gap": 0.4
+ },
+ {
+  "id": "k4",
+  "text": "Balik ke masjid tadi. Jam setengah enam pagi, seorang ibu datang buat bangunin anaknya.",
+  "gap": 0.24
+ },
+ {
+  "id": "k5",
+  "text": "Ketiganya udah nggak sadar. Dua orang meninggal.",
+  "gap": 0.42
+ },
+ {
+  "id": "k6",
+  "text": "Polisi menduga kuat, penyebabnya gas dari genset itu.",
+  "gap": 0.24
+ },
+ {
+  "id": "b1",
+  "text": "Di blackout yang sama, dua karyawan toko di Batu Bara juga meninggal. Gensetnya di dalam ruko.",
+  "say": "Di blekaut yang sama, dua karyawan toko di Batu Bara juga meninggal. Gensetnya di dalam ruko.",
+  "gap": 0.34
+ },
+ {
+  "id": "p1",
+  "text": "Jadi, genset cuma boleh nyala di luar. Minimal 6 meter dari pintu dan jendela.",
+  "say": "Jadi, genset cuma boleh nyala di luar. Minimal enam meter dari pintu dan jendela.",
+  "gap": 0.22
+ },
+ {
+  "id": "p2",
+  "text": "Arahin knalpotnya menjauh dari rumah.",
+  "gap": 0.26
+ },
+ {
+  "id": "p3",
+  "text": "Begitu kepala lo pusing, langsung keluar. Telepon 119.",
+  "say": "Begitu kepala lo pusing, langsung keluar. Telepon satu satu sembilan.",
+  "gap": 0.34
+ },
+ {
+  "id": "c1",
+  "text": "Kirim ini ke orang yang punya genset di rumah, sebelum mati lampu berikutnya.",
+  "gap": 0.0
+ }
+]

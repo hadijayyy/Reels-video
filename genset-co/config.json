@@ -1,0 +1,11 @@
+{
+ "name": "dikira-aman-genset",
+ "title": "Dikira aman: ngecas di genset",
+ "handle": "@ryanhadiii",
+ "style": "(ngobrol santai tapi serius, tempo agak cepat)",
+ "music_mute": [
+  "k5"
+ ],
+ "wind": 0.045,
+ "numbers_ok": []
+}
