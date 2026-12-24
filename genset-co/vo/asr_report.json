@@ -1,6 +1,18 @@
 {
  "h1": [
   {
+   "file": "h1.13.wav",
+   "match": 0.972,
+   "sec": 3.36,
+   "heard": "Mati lampu, lo numpang ngecas hape di ganset"
+  },
+  {
+   "file": "h1.15.wav",
+   "match": 0.901,
+   "sec": 3.36,
+   "heard": "Nanti lampu, lu numpang ngecas HP di genset"
+  },
+  {
    "file": "h1.12.wav",
    "match": 0.899,
    "sec": 3.36,
@@ -11,6 +23,12 @@
    "match": 0.886,
    "sec": 2.72,
    "heard": "Mati lampu, lu numpang acas hape di ganset"
+  },
+  {
+   "file": "h1.14.wav",
+   "match": 0.795,
+   "sec": 3.2,
+   "heard": "metilampu, lu numpang e-charge hape diginset"
   }
  ],
  "h2": [
@@ -125,10 +143,36 @@
  ],
  "m3": [
   {
-   "file": "m3.11.wav",
-   "match": 0.779,
-   "sec": 3.84,
-   "heard": "Gadu, iya bisa cinggul mas gantuk persis kaya orang capek"
+   "file": "m3.13.wav",
+   "match": 0.991,
+   "sec": 4.32,
+   "heard": "rasanya cuma pusing, lemes, terus ngantuk persis kaya orang capek"
+  },
+  {
+   "file": "m3.15.wav",
+   "match": 0.991,
+   "sec": 4.32,
+   "heard": "rasanya cuma pusing lemes terus ngantuk persis kaya orang capek"
+  },
+  {
+   "file": "m3.14.wav",
+   "match": 0.973,
+   "sec": 5.92,
+   "heard": "rasanya cuman pusing, lemas, terus ngantuk persis kayak orang capek"
+  }
+ ],
+ "m4": [
+  {
+   "file": "m4.13.wav",
+   "match": 0.99,
+   "sec": 3.68,
+   "heard": "kalau lo lagi tidur, gejalannya bisa gak kerasa sama sekali"
+  },
+  {
+   "file": "m4.14.wav",
+   "match": 0.969,
+   "sec": 3.68,
+   "heard": "kalau lu lagi tidur, gejalannya bisa gak kerasa sama sekali"
   }
  ],
  "k4": [
@@ -171,10 +215,30 @@
  ],
  "p1": [
   {
-   "file": "p1.11.wav",
-   "match": 0.939,
+   "file": "p1.13.wav",
+   "match": 0.978,
+   "sec": 6.08,
+   "heard": "Jadi, Genset itu cuma boleh nyalah di luar, minimal 6 meter dari pintu dan gendela."
+  },
+  {
+   "file": "p1.14.wav",
+   "match": 0.949,
    "sec": 5.44,
-   "heard": "Jadi jenisnya cuma boleh nyala di luar, minimal 6 meter dari pintu dan jendela."
+   "heard": "Jadi ganset itu cuma boleh nyala di luar, minimal 6 meter dari pintu dan cindelah."
+  }
+ ],
+ "p4": [
+  {
+   "file": "p4.13.wav",
+   "match": 1.0,
+   "sec": 2.72,
+   "heard": "Panjangin kabelnya, jangan deketin gensetnya"
+  },
+  {
+   "file": "p4.14.wav",
+   "match": 1.0,
+   "sec": 2.88,
+   "heard": "Panjangin kabelnya, jangan deketin gensetnya"
   }
  ],
  "p2": [

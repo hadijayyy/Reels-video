@@ -8,6 +8,7 @@ Short vertical videos (TikTok / Reels / Shorts) built entirely in code.
 | [`doctorx-bogor/doctor-x-syuting-bogor.mp4`](doctorx-bogor/doctor-x-syuting-bogor.mp4) | Viral: K-drama *Doctor X* allegedly filmed in Cariu, Bogor (17 Nov 2026). Voice: OmniVoice (VoiceStudio) | 35.3 s, 1080×1920, 30 fps |
 | [`glamping-co/gas-maut-glamping.mp4`](glamping-co/gas-maut-glamping.mp4) | Carbon monoxide in glamping tents: the Posong case and three checks before sleeping (Dec 2026). Voice: VoxCPM2 | 95.4 s, 1080×1920, 30 fps |
 | [`glamping-co-v2/gas-maut-glamping-v2.mp4`](glamping-co-v2/gas-maut-glamping-v2.mp4) | Version 2 of the glamping video: twist in the first frame, first tip at 24 s, running clock (Dec 2026). Voice: VoxCPM2 | 77.2 s, 1080×1920, 30 fps |
+| [`genset-co/dikira-aman-genset.mp4`](genset-co/dikira-aman-genset.mp4) | Carbon monoxide from generators: the Tanah Datar blackout case and three things people think are safe (Dec 2026). Voice: VoxCPM2 | 89.8 s, 1080×1920, 30 fps |
 
 Each video folder holds the script (`script.json`), voiceover and music generators (`make_vo.py`, `make_audio.py`), the canvas animation (`reel.html`), the frame renderer (`render.mjs`), and `build.sh` to rebuild everything. Requires ffmpeg, Node with Playwright + Chromium, Python with numpy and gTTS. Caption, hashtags and sources are in `CAPTION.md`.
 

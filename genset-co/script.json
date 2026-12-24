@@ -61,6 +61,11 @@
  {
   "id": "m3",
   "text": "Rasanya cuma pusing, lemes, terus ngantuk. Persis kayak orang capek.",
+  "gap": 0.24
+ },
+ {
+  "id": "m4",
+  "text": "Kalau lo lagi tidur, gejalanya bisa nggak kerasa sama sekali.",
   "gap": 0.4
  },
  {
@@ -89,6 +94,11 @@
   "text": "Jadi, genset itu cuma boleh nyala di luar. Minimal 6 meter dari pintu dan jendela.",
   "say": "Jadi, genset itu cuma boleh nyala di luar. Minimal enam meter dari pintu dan jendela.",
   "gap": 0.22
+ },
+ {
+  "id": "p4",
+  "text": "Panjangin kabelnya, jangan deketin gensetnya.",
+  "gap": 0.26
  },
  {
   "id": "p2",
