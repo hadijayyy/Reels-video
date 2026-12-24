@@ -1,0 +1,18 @@
+"""Fail the build on the things that lose viewers."""
+import json, re, sys
+c, m, cfg = (json.load(open(f)) for f in ('cues.json', 'audio_meta.json', 'config.json')); bad = []; dur = c['dur']; W = m['words']
+h = [0] + c['hits'] + [dur]
+bad += [f'{b - a:.2f} dtk tanpa visual baru di {a:.1f}' for a, b in zip(h, h[1:]) if b - a > 1.9]
+bad += [f"jeda {b['start'] - a['end']:.2f} dtk setelah \"{a['text']}\"" for a, b in zip(W, W[1:]) if b['start'] - a['end'] > .62]
+b = c['beats'] + [dur]; bad += [f'adegan 3D {y - x:.1f} dtk di {x:.1f}, pecah jadi dua' for x, y in zip(b, b[1:]) if y - x > 4.5]
+if dur > 179: bad.append('lebih dari 2:59')
+if b[1] > 2: bad.append(f'potongan pertama baru di {b[1]:.1f} dtk (maks 2)')
+if c['firstBig'] is None or c['firstBig'] > .2: bad.append(f"teks besar pertama di {c['firstBig'] if c['firstBig'] is not None else '-'} dtk, pakai hold() supaya ada di frame pertama")
+if c['progress'] is None or c['progress'] > 5: bad.append('penanda progres (meter/steps) harus muncul sebelum detik ke-5')
+t1 = next((l['start'] for l in m['lines'] if l['id'] == 't1'), None)
+if t1 is None: bad.append('langkah pertama harus punya id "t1"')
+elif t1 > 30: bad.append(f'langkah pertama baru di {t1:.0f} dtk (maks 30)')
+said = ' '.join(w['text'] for w in W); num = lambda s: {n.strip('.') for n in re.findall(r'\d[\d.]*', s)}
+bad += [f'angka di layar tidak diucapkan: {n}' for n in sorted(num(c['text']) - num(said) - set(cfg['numbers_ok']))]
+bad += ['teks keluar batas: ' + x for x in c['layout']]
+print('\n'.join('LINT ' + x for x in bad) or 'lint bersih'); print('durasi', round(dur, 2), '| adegan 3D', len(c['beats']), '| visual baru', len(c['hits'])); sys.exit(bool(bad))

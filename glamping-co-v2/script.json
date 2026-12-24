@@ -1,0 +1,90 @@
+[
+ {
+  "id": "h1",
+  "text": "Lo udah naruh tungku di luar tenda.",
+  "gap": 0.14
+ },
+ {
+  "id": "h2",
+  "text": "Gasnya masih bisa masuk. Nggak kelihatan, nggak berbau.",
+  "gap": 0.2
+ },
+ {
+  "id": "h3",
+  "text": "Kenapa bisa, gue kasih tau di akhir.",
+  "gap": 0.34
+ },
+ {
+  "id": "k1",
+  "text": "Satu keluarga, empat orang, meninggal di glamping Posong, Temanggung, Mei 2026.",
+  "say": "Satu keluarga, empat orang, meninggal di glemping Posong, Temanggung, Mei dua ribu dua puluh enam.",
+  "gap": 0.22
+ },
+ {
+  "id": "k2",
+  "text": "Penyebabnya karbon monoksida, dari tungku yang nyala di dalam tenda.",
+  "gap": 0.24
+ },
+ {
+  "id": "m1",
+  "text": "Pas lagi tidur, lo bisa meninggal sebelum sempat ngerasa apa-apa.",
+  "gap": 0.42
+ },
+ {
+  "id": "t0",
+  "text": "Jadi sebelum tidur, cek tiga hal.",
+  "gap": 0.3
+ },
+ {
+  "id": "t1",
+  "text": "Satu, jangan ada api di dalam tenda. Arang, kompor portabel, semuanya di luar. Buka resleting dikit nggak cukup.",
+  "gap": 0.34
+ },
+ {
+  "id": "t2",
+  "text": "Dua, arang yang kelihatan mati masih bisa ngeluarin gas berjam-jam. Jangan disimpan di dalam.",
+  "gap": 0.34
+ },
+ {
+  "id": "t3",
+  "text": "Tiga, cek kamar mandinya. Di Solok, pengantin baru ditemukan tergeletak di kamar mandi. Istrinya meninggal, diduga karena gas dari pemanas air.",
+  "gap": 0.22
+ },
+ {
+  "id": "t4",
+  "text": "Kalau pemanas gasnya di dalam dan nggak ada ventilasi, minta pindah kamar.",
+  "gap": 0.4
+ },
+ {
+  "id": "g1",
+  "text": "Kalau lo mendadak pusing, mual, dan lemes, langsung keluar cari udara segar. Telepon 119.",
+  "say": "Kalau lo mendadak pusing, mual, dan lemes, langsung keluar cari udara segar. Telepon satu satu sembilan.",
+  "gap": 0.42
+ },
+ {
+  "id": "p1",
+  "text": "Nah, kenapa di luar tenda juga bahaya?",
+  "gap": 0.24
+ },
+ {
+  "id": "p2",
+  "text": "Di simulasi polisi, tungku di dalam tenda bisa ngasilin gas sampai 2.000 ppm. Batas amannya 200.",
+  "say": "Di simulasi polisi, tungku di dalam tenda bisa ngasilin gas sampai dua ribu pe pe em. Batas amannya dua ratus.",
+  "gap": 0.24
+ },
+ {
+  "id": "p3",
+  "text": "Pas tungkunya dibakar di luar, gasnya masih bisa masuk dan lewat batas.",
+  "gap": 0.26
+ },
+ {
+  "id": "p4",
+  "text": "Jadi taruh yang jauh, dan matiin total sebelum tidur.",
+  "gap": 0.4
+ },
+ {
+  "id": "c1",
+  "text": "Kirim ini ke grup keluarga lo, sebelum ada yang berangkat ke gunung.",
+  "gap": 0.0
+ }
+]

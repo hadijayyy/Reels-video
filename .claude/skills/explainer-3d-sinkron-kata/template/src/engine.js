@@ -10,7 +10,7 @@ export const T = (l, k) => find(l, k).start, E = (l, k = -1) => find(l, k).end;
 export const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x)), lerp = (a, b, k) => a + (b - a) * k;
 export const S = (a, b, t) => { const k = clamp((t - a) / (b - a)); return k * k * (3 - 2 * k); };
 export const tl = gsap.timeline({ paused: true });
-const sfx = [], hits = [], bigs = [], beats = [], ticks = [], list = []; let progress = null;
+export const hits = []; const sfx = [], bigs = [], beats = [], ticks = [], list = []; let progress = null;
 /** Sound cue: cut whoosh thump pop tick mark no yes off riser */
 export const snd = (n, t, v = 1) => sfx.push([n, +t.toFixed(3), v]);
 
