@@ -1,0 +1,274 @@
+{
+ "h1": [
+  {
+   "file": "h1.11.wav",
+   "match": 0.969,
+   "sec": 2.08,
+   "heard": "lu nginep diglemping, dinginnya nusuk"
+  },
+  {
+   "file": "h1.12.wav",
+   "match": 0.938,
+   "sec": 2.24,
+   "heard": "Lu nginap diglamping, dinginnya nusuk"
+  }
+ ],
+ "h2": [
+  {
+   "file": "h2.12.wav",
+   "match": 0.971,
+   "sec": 3.04,
+   "heard": "lu tarik tungku arang ke dalam tenda anget"
+  },
+  {
+   "file": "h2.13.wav",
+   "match": 0.943,
+   "sec": 3.36,
+   "heard": "Lu tarik tunggu arang ke dalam tenda. Anget."
+  },
+  {
+   "file": "h2.11.wav",
+   "match": 0.914,
+   "sec": 3.2,
+   "heard": "Lu tarik tunggu orang ke dalam tenda. Anget."
+  }
+ ],
+ "h3": [
+  {
+   "file": "h3.11.wav",
+   "match": 1.0,
+   "sec": 2.08,
+   "heard": "Besok paginya, gak ada yang bangun"
+  }
+ ],
+ "k1": [
+  {
+   "file": "k1.13.wav",
+   "match": 1.0,
+   "sec": 5.12,
+   "heard": "ini kejadian nyata diposong temanggung mei 2026"
+  },
+  {
+   "file": "k1.11.wav",
+   "match": 0.982,
+   "sec": 4.32,
+   "heard": "ini kejadian nyata diposong temang Gong Mei 2026."
+  },
+  {
+   "file": "k1.12.wav",
+   "match": 0.769,
+   "sec": 4.16,
+   "heard": "Ninikin kejadiannya tadi posong, temanggung Mei, Dunia 26"
+  }
+ ],
+ "k2": [
+  {
+   "file": "k2.11.wav",
+   "match": 1.0,
+   "sec": 3.84,
+   "heard": "Satu keluarga, empat orang meninggal di dalam tenda."
+  }
+ ],
+ "k3": [
+  {
+   "file": "k3.11.wav",
+   "match": 1.0,
+   "sec": 3.04,
+   "heard": "Polisi ngecek makanannya. Nggak ada racun."
+  }
+ ],
+ "k4": [
+  {
+   "file": "k4.12.wav",
+   "match": 1.0,
+   "sec": 4.32,
+   "heard": "Penyebabnya karbon monoksida, gas dari tungku yang nyala di dalam tenda."
+  },
+  {
+   "file": "k4.13.wav",
+   "match": 1.0,
+   "sec": 4.32,
+   "heard": "Penyebabnya karbon monoksida, gas dari tungku yang nyala di dalam tenda."
+  },
+  {
+   "file": "k4.11.wav",
+   "match": 0.959,
+   "sec": 4.32,
+   "heard": "Apanya sebabnya karbon monoksida, gas dari tungku yang nyala di dalam tenda."
+  }
+ ],
+ "o1": [
+  {
+   "file": "o1.12.wav",
+   "match": 1.0,
+   "sec": 4.64,
+   "heard": "dan naruh tungku di luar pun belum tentu aman, alasannya gue kasih tau di akhir"
+  },
+  {
+   "file": "o1.13.wav",
+   "match": 1.0,
+   "sec": 4.64,
+   "heard": "dan naruh tungku di luar pun belum tentu aman, alasannya gue kasih tau di akhir"
+  },
+  {
+   "file": "o1.11.wav",
+   "match": 0.969,
+   "sec": 4.64,
+   "heard": "dan harus tungku di luar pun belum tentu aman, alasannya gue kasih tau di akhir"
+  }
+ ],
+ "m1": [
+  {
+   "file": "m1.11.wav",
+   "match": 1.0,
+   "sec": 4.32,
+   "heard": "Gas ini gak berwarna dan gak berbau, jadi hidung lo gak bakal ngasih tanda"
+  }
+ ],
+ "m2": [
+  {
+   "file": "m2.11.wav",
+   "match": 0.992,
+   "sec": 4.64,
+   "heard": "Di darah, dia ngerbut tempat oksigen, ikatannya 200 kali lebih kuat."
+  }
+ ],
+ "m3": [
+  {
+   "file": "m3.12.wav",
+   "match": 1.0,
+   "sec": 4.16,
+   "heard": "pas lagi tidur lo bisa meninggal sebelum sempat ngerasa apa-apa"
+  },
+  {
+   "file": "m3.13.wav",
+   "match": 1.0,
+   "sec": 4.32,
+   "heard": "Pas lagi tidur, lo bisa meninggal sebelum sempat ngerasa apa-apa."
+  },
+  {
+   "file": "m3.11.wav",
+   "match": 0.972,
+   "sec": 3.2,
+   "heard": "Apas lagi tidur, lo bisa meninggal sebelum sempet ngerasa apa-apa."
+  }
+ ],
+ "t0": [
+  {
+   "file": "t0.11.wav",
+   "match": 1.0,
+   "sec": 2.08,
+   "heard": "jadi sebelum tidur, cek 3 hal"
+  }
+ ],
+ "t1": [
+  {
+   "file": "t1.22.wav",
+   "match": 1.0,
+   "sec": 7.84,
+   "heard": "Satu, jangan ada api di dalam tenda. Arang, kompor portabel, semuanya di luar. Buka resleting dikit nggak cukup."
+  },
+  {
+   "file": "t1.21.wav",
+   "match": 0.994,
+   "sec": 7.04,
+   "heard": "Satu, jangan ada api di dalam tendah, arang, kompor-portabel, semuanya di luar. Buka resleting dikit nggak cukup."
+  }
+ ],
+ "t2": [
+  {
+   "file": "t2.12.wav",
+   "match": 1.0,
+   "sec": 5.12,
+   "heard": "2 arang yang kelihatan mati masih bisa ngeluarin gas berjam-jam, jangan disimpan di dalam"
+  },
+  {
+   "file": "t2.13.wav",
+   "match": 1.0,
+   "sec": 5.92,
+   "heard": "2. Arang yang kelihatan mati masih bisa ngeluarin gas berjam-jam, jangan disimpan di dalam."
+  },
+  {
+   "file": "t2.11.wav",
+   "match": 0.987,
+   "sec": 5.44,
+   "heard": "dua orang yang kelihatan mati masih bisa ngeluarin gas berjam-jam jangan disimpan di dalam"
+  }
+ ],
+ "t3": [
+  {
+   "file": "t3.11.wav",
+   "match": 1.0,
+   "sec": 11.68,
+   "heard": "Tiga, cek kamar mandinya, disolok pengantin baru ditemukan tergeletak di kamar mandi, istrinya meninggal, diduga karena gas dari pemanas air."
+  }
+ ],
+ "t4": [
+  {
+   "file": "t4.11.wav",
+   "match": 1.0,
+   "sec": 3.52,
+   "heard": "kalau pemanas gasnya di dalam dan gak ada ventilasi, minta pindah kamar"
+  }
+ ],
+ "g1": [
+  {
+   "file": "g1.11.wav",
+   "match": 0.97,
+   "sec": 6.4,
+   "heard": "Kalo lo mendadak pusing, mual dan lemes, langsung keluar cari udara segar. Telefon 119."
+  }
+ ],
+ "p1": [
+  {
+   "file": "p1.11.wav",
+   "match": 1.0,
+   "sec": 2.56,
+   "heard": "nah kenapa di luar tenda juga bahaya"
+  }
+ ],
+ "p2": [
+  {
+   "file": "p2.11.wav",
+   "match": 1.0,
+   "sec": 8.8,
+   "heard": "disimulasi polisi tungku di dalam tenda bisa ngasilin gas sampai 2000 ppm batas amannya 200"
+  }
+ ],
+ "p3": [
+  {
+   "file": "p3.12.wav",
+   "match": 1.0,
+   "sec": 4.32,
+   "heard": "Pas tungkunya dibakar di luar, gasnya masih bisa masuk dan lewat batas"
+  },
+  {
+   "file": "p3.13.wav",
+   "match": 1.0,
+   "sec": 4.64,
+   "heard": "Pas tungkunya dibakar di luar, gasnya masih bisa masuk dan lewat batas."
+  },
+  {
+   "file": "p3.11.wav",
+   "match": 0.991,
+   "sec": 4.0,
+   "heard": "Apas tungkunya dibakar di luar, gasnya masih bisa masuk dan lewat batas"
+  }
+ ],
+ "p4": [
+  {
+   "file": "p4.11.wav",
+   "match": 1.0,
+   "sec": 2.88,
+   "heard": "jadi taruh yang jauh dan matiin total sebelum tidur"
+  }
+ ],
+ "c1": [
+  {
+   "file": "c1.11.wav",
+   "match": 1.0,
+   "sec": 3.84,
+   "heard": "Kirim ini ke grup keluarga lo sebelum ada yang berangkat ke gunung"
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+@font-face{font-family:PJ;font-weight:700;src:url(../assets/plus-jakarta-sans-latin-700-normal.woff2)}
+@font-face{font-family:PJ;font-weight:800;src:url(../assets/plus-jakarta-sans-latin-800-normal.woff2)}
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--amber:#ffb347;--red:#ff4b3a;--green:#3ddc84;--ink:#0b111d}
+html,body{background:#000}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden;background:#0a0f1a;font-family:PJ,sans-serif;font-weight:800;color:#fff;letter-spacing:-.025em}
+#gl,#shade,#fx{position:absolute;inset:0;width:1080px;height:1920px}
+#dim{position:absolute;inset:0;background:#070c16;opacity:0}
+#shade{background:linear-gradient(180deg,rgba(5,9,18,.62) 0,rgba(5,9,18,.18) 26%,transparent 40%,transparent 58%,rgba(5,9,18,.66) 82%,rgba(5,9,18,.8) 100%)}
+#wm{position:absolute;left:64px;top:176px;font-size:30px;font-weight:700;letter-spacing:0;opacity:.62;text-shadow:0 2px 8px #000a}
+.s{position:absolute;inset:0;visibility:hidden}
+.c{position:absolute;left:0;width:1080px;text-align:center}
+.big{font-size:128px;line-height:1.02;letter-spacing:-.045em;text-shadow:0 6px 0 rgba(0,0,0,.28),0 14px 50px rgba(0,0,0,.65)}
+.mid{font-size:88px;line-height:1.06;letter-spacing:-.04em;text-shadow:0 4px 0 rgba(0,0,0,.28),0 10px 40px rgba(0,0,0,.65)}
+.a{color:var(--amber)}.r{color:var(--red)}.g{color:var(--green)}
+.tag{display:inline-block;padding:16px 30px 18px;border-radius:16px;font-size:42px;letter-spacing:-.015em;background:#0b111dee;border:3px solid #ffffff2e}
+.tag.r{background:#3a0c0af0;border-color:#ff4b3a;color:#ffd9d4}.tag.g{background:#06301cf0;border-color:#3ddc84;color:#c9ffe0}.tag.a{background:#3b2204f0;border-color:#ffb347;color:#ffe7c4}
+.card{position:absolute;left:80px;width:920px;background:#fff;border-radius:26px;overflow:hidden;box-shadow:0 30px 80px #000a}
+.card img{position:absolute;left:0;width:920px;display:block}
+.hl{position:absolute;background:#ffcf33;mix-blend-mode:multiply;border-radius:6px;transform-origin:0 50%}
+.src{position:absolute;right:80px;font-size:28px;font-weight:700;letter-spacing:0;color:#dfe7f3;text-shadow:0 2px 8px #000}
+#cap{position:absolute;left:70px;width:940px;top:1352px;text-align:center;font-size:66px;line-height:1.16;letter-spacing:-.03em}
+#cap .g0{position:absolute;left:0;right:0;visibility:hidden}
+#cap span{paint-order:stroke fill;-webkit-text-stroke:14px #060a12;text-shadow:0 6px 22px #000c}
+#cap span.on{color:var(--amber)}
+.clock{display:inline-block;font-size:62px;padding:10px 34px 14px;border-radius:20px;background:#060a12d9;border:3px solid #ffffff30;font-variant-numeric:tabular-nums;letter-spacing:.01em}
+.row{display:flex;align-items:center;gap:30px;width:800px;margin:0 auto 26px;padding:28px 36px;border-radius:26px;background:#0f1828f2;border:3px solid #ffffff26;font-size:56px;text-align:left}
+.num{flex:none;width:84px;height:84px;border-radius:50%;background:var(--amber);color:#241300;display:grid;place-items:center;font-size:52px;letter-spacing:0}
+#hud{position:absolute;left:290px;top:182px;width:500px;display:flex;gap:14px;visibility:hidden}
+#hud i{flex:1;height:14px;border-radius:9px;background:#ffffff38;overflow:hidden;display:block}#hud b{display:block;height:100%;background:var(--amber);transform:scaleX(0);transform-origin:0 50%}
+.sym{display:inline-block;width:280px;height:330px;margin:0 12px;border-radius:32px;background:#0f1828f5;border:3px solid #ffffff2b;padding-top:34px;font-size:50px;vertical-align:top}
+.sym svg{display:block;margin:0 auto 22px}
+.x{position:absolute;width:230px;height:230px}
+.x path{fill:none;stroke-width:26;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1}
+#gauge{position:absolute;left:110px;top:560px;width:860px}
+.bar{height:56px;border-radius:16px;background:#ffffff24;overflow:hidden;margin:10px 0 26px}.bar div{height:100%;border-radius:16px;transform-origin:0 50%}
+.bl{display:flex;justify-content:space-between;font-size:40px;text-shadow:0 3px 12px #000}
+#phone{position:absolute;left:190px;top:420px;width:700px;height:780px;border-radius:64px;background:#0d1522;border:10px solid #2b3546;overflow:hidden;box-shadow:0 40px 110px #000c}
+#phone .hd{height:150px;background:#1b2a3f;padding:44px 40px 0;font-size:42px}
+.msg{position:absolute;border-radius:28px;padding:20px 26px;font-size:36px;font-weight:700;letter-spacing:-.01em;line-height:1.25}
