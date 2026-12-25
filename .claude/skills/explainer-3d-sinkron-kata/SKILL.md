@@ -1,6 +1,6 @@
 ---
 name: explainer-3d-sinkron-kata
-description: Bikin video explainer 9:16 (60-100 detik) dengan dunia 3D Three.js, suara gratis VoxCPM2, bukti berita asli, dan visual yang muncul pas katanya diucapkan, sampai jadi MP4. Pakai saat user minta video bahaya sehari-hari, kasus nyata, tips keselamatan, "bikin kayak video glamping", atau explainer gaya Hanif versi 3D.
+description: Bikin video explainer 9:16 (45-80 detik) dengan dunia 3D Three.js, suara gratis VoxCPM2, bukti berita asli, dan visual yang muncul pas katanya diucapkan, sampai jadi MP4. Pakai saat user minta video bahaya sehari-hari, kasus nyata, tips keselamatan, "bikin kayak video glamping", atau explainer gaya Hanif versi 3D.
 ---
 
 # Explainer 3D sinkron kata
@@ -61,17 +61,9 @@ Cocok kalau kasusnya punya misteri. Tiap jawaban memancing pertanyaan baru, dan 
 - Lint menolak jarak antar pertanyaan di atas 9 detik. Aturan langkah pertama `t1` tidak dicek di format ini.
 - Kalimat tanya satu atau dua kata sering salah baca. Pakai minimal dua kata yang jelas, misalnya "Mesinnya apa?".
 
-### Rantai pertanyaan versi panjang (90-110 detik)
+### Versi 90-110 detik
 
-Dipakai kalau user minta minimal 90 detik. Contoh: `petir-90/`, `truk-90/`, `baterai-90/`. Bedanya dari versi 50 detik:
-
-- **Satu pertanyaan besar ditahan.** Dibuka sebelum detik ke-35, dijawab setelah detik ke-40, dan tetap tertulis di layar lewat `pin()` sampai terjawab.
-- **Satu kuis "tebak dulu"** lewat `quiz()`: tiga pilihan, bar waktu habis, lalu jawabannya. Suara kedua menebak salah dulu. Jawabannya harus punya sumber.
-- **`question_gap`** di `config.json` boleh sampai 13 detik, hanya untuk bagian kasus dan jawaban besar. Kalau lewat, selipkan pertanyaan penonton, jangan naikkan batasnya.
-- Sekitar 280 kata dan 55 sampai 60 adegan 3D.
-- Saran keselamatan dicek dua arah: cari juga apakah ada sumber atau kejadian yang membantahnya.
-
-Belum ada data retention untuk versi ini.
+Pakai skill [`explainer-3d-kuis-90-detik`](../explainer-3d-kuis-90-detik/SKILL.md): satu pertanyaan besar ditahan di layar, kuis, dan dua suara. Mesinnya template ini juga.
 
 ## API engine
 

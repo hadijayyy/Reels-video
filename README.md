@@ -21,4 +21,4 @@ Each video folder holds the script (`script.json`), voiceover and music generato
 
 `glamping-co` uses a different pipeline (3D scenes cued to spoken words); see its own [README](glamping-co/README.md). The research behind it is in [`riset/analisis-hanifmuh.md`](riset/analisis-hanifmuh.md).
 
-To make a new video this way, use the Claude Code skill [`explainer-3d-sinkron-kata`](.claude/skills/explainer-3d-sinkron-kata/SKILL.md). Its `template/` is a 12-second project that renders as is.
+To make a new video this way, use the Claude Code skill [`explainer-3d-sinkron-kata`](.claude/skills/explainer-3d-sinkron-kata/SKILL.md). Its `template/` is a 12-second project that renders as is. For 90 to 110 second videos with a held question and a quiz, use [`explainer-3d-kuis-90-detik`](.claude/skills/explainer-3d-kuis-90-detik/SKILL.md), which builds on the same template.

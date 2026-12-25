@@ -1,0 +1,40 @@
+# nama: di-sebelah-kiri-truk
+# judul: Dikira aman: Lampu merah, di sebelah kiri truk
+# akun: @ryanhadiii
+# buka: h3
+# jawab: a12
+# kuis: a4
+# hening: a10
+
+h1||0.14|Lampu merah. Lo berhenti di sebelah kiri truk.
+h2||0.2|Lo diem, nggak nyalip. Tapi sopirnya bisa nggak tahu lo ada.
+q1|q|0.18|Masa segede gue nggak kelihatan?
+h3||0.2|Bisa. Padahal ngeceknya cuma butuh satu detik. Nanti gue kasih tahu caranya.
+a1||0.22|Sekarang naik dulu ke kursi sopirnya. Dari kaca depan, jalanannya kosong, kan?
+q2|q|0.2|Iya, kosong banget.
+a2||0.2|Padahal di depan bempernya ada dua motor.
+q3|q|0.18|Lah, dari mana munculnya?
+a3||0.24|Dari tadi di situ. Kursinya tinggi, jadi yang mepet di depan ketutup. Bisa sampai enam meter.
+a4||0.3|Sekarang tebak. Di sekeliling truk ini ada enam motor. Sopirnya bisa lihat berapa?
+q4|q|0.24|Paling nggak setengahnya, lah?
+a5||0.16|Satu. Cuma yang agak jauh di belakang, yang masuk spion.
+a6||0.2|Lima lainnya di titik buta. Depan, belakang, kanan, dan yang paling luas, kiri.
+q5|q|0.18|Kenapa yang kiri paling luas?
+a7||0.22|Karena sopirnya duduk di kanan. Kata instruktur keselamatan, bisa belasan meter.
+q6|q|0.2|Emang udah pernah kejadian?
+a8||0.22|Juni 2026, lampu merah Cengkareng. Seorang ayah boncengin anak perempuannya.|Juni dua ribu dua puluh enam, lampu merah Cengkareng. Seorang ayah boncengin anak perempuannya.
+q6b|q|0.18|Motornya lagi nyelip?
+a9||0.2|Nggak. Mereka berhenti di kiri truk kontainer. Lampunya hijau, dua-duanya jalan.
+a10||0.34|Sisi truknya nyenggol. Anaknya jatuh, dan meninggal di tempat.
+q7|q|0.2|Emang sopirnya nggak lihat?
+a11||0.24|Dia diduga nggak tahu. Motornya ada di titik buta sebelah kiri.
+q8|q|0.18|Terus cara ngeceknya gimana?
+a12||0.24|Cari spionnya. Kalau lo nggak bisa lihat muka sopirnya, dia juga nggak bisa lihat lo.
+q9|q|0.18|Kalau udah terlanjur di sampingnya?
+a13||0.22|Jangan nunggu di situ. Pindah ke belakangnya, sisain jarak. Pas hijau, biarin dia jalan duluan.
+q10|q|0.18|Kalau truknya mau belok kiri?
+a14||0.16|Ini jebakannya. Truk ambil kanan dulu, jadi celah di kirinya kelihatan lebar.
+a15||0.24|Begitu belok, badannya motong ke dalam. Celahnya hilang.
+q11|q|0.18|Kalau gue mau nyalip?
+a16||0.28|Lewat kanan. Klakson dan sein dulu. Begitu aman, langsung menjauh, jangan mepet di depannya.
+c1||0|Kirim ini ke temen yang suka nyelip di samping truk. Satu detik lihat spion, itu aja.

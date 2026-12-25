@@ -6,6 +6,7 @@ bad += [f'{b - a:.2f} dtk tanpa visual baru di {a:.1f}' for a, b in zip(h, h[1:]
 bad += [f"jeda {b['start'] - a['end']:.2f} dtk setelah \"{a['text']}\"" for a, b in zip(W, W[1:]) if b['start'] - a['end'] > .62]
 b = c['beats'] + [dur]; bad += [f'adegan 3D {y - x:.1f} dtk di {x:.1f}, pecah jadi dua' for x, y in zip(b, b[1:]) if y - x > 4.5]
 if dur > 179: bad.append('lebih dari 2:59')
+if dur < cfg.get('min_sec', 0): bad.append(f"durasi {dur:.1f} dtk, di bawah minimal {cfg['min_sec']:.0f}")
 if b[1] > 2: bad.append(f'potongan pertama baru di {b[1]:.1f} dtk (maks 2)')
 if c['firstBig'] is None or c['firstBig'] > .2: bad.append(f"teks besar pertama di {c['firstBig'] if c['firstBig'] is not None else '-'} dtk, pakai hold() supaya ada di frame pertama")
 if c['progress'] is None or c['progress'] > 5: bad.append('penanda progres (meter/steps) harus muncul sebelum detik ke-5')
