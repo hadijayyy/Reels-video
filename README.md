@@ -13,6 +13,9 @@ Short vertical videos (TikTok / Reels / Shorts) built entirely in code.
 | [`sumur-loop/lima-orang-satu-sumur.mp4`](sumur-loop/lima-orang-satu-sumur.mp4) | Question chain: how one person in a well became five deaths, the Pamekasan case (Dec 2026). Voices: VoxCPM2 | 51.3 s, 1080×1920, 30 fps |
 | [`matic-loop/rem-normal-tapi-blong.mp4`](matic-loop/rem-normal-tapi-blong.mp4) | Question chain: why scooter brakes fail on long descents (Dec 2026). Voices: VoxCPM2 | 50.7 s, 1080×1920, 30 fps |
 | [`pantai-loop/laut-yang-paling-tenang.mp4`](pantai-loop/laut-yang-paling-tenang.mp4) | Question chain: rip currents and the calm gap between waves, the Parangtritis case (Dec 2026). Voices: VoxCPM2 | 50.7 s, 1080×1920, 30 fps |
+| [`petir-90/dua-orang-satu-pohon.mp4`](petir-90/dua-orang-satu-pohon.mp4) | Long question chain with a quiz: two people under one tree in Jembrana, and how lightning travels through the ground (Dec 2026). Voices: VoxCPM2 | 104.6 s, 1080×1920, 30 fps |
+| [`truk-90/di-sebelah-kiri-truk.mp4`](truk-90/di-sebelah-kiri-truk.mp4) | Long question chain with a quiz: truck blind spots seen from the driver's seat, the Cengkareng case (Dec 2026). Voices: VoxCPM2 | 108.5 s, 1080×1920, 30 fps |
+| [`baterai-90/apinya-di-lantai-satu.mp4`](baterai-90/apinya-di-lantai-satu.mp4) | Long question chain with a quiz: lithium battery fires and rising smoke, the Kemayoran and Bekasi cases (Dec 2026). Voices: VoxCPM2 | 104.6 s, 1080×1920, 30 fps |
 
 Each video folder holds the script (`script.json`), voiceover and music generators (`make_vo.py`, `make_audio.py`), the canvas animation (`reel.html`), the frame renderer (`render.mjs`), and `build.sh` to rebuild everything. Requires ffmpeg, Node with Playwright + Chromium, Python with numpy and gTTS. Caption, hashtags and sources are in `CAPTION.md`.
 

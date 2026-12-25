@@ -34,3 +34,9 @@ html,body{background:#000}
 .x path{fill:none;stroke-width:26;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1}
 #meter{position:absolute;right:64px;top:160px;width:250px;text-align:right;font-size:34px;font-variant-numeric:tabular-nums;text-shadow:0 2px 8px #000a;visibility:hidden}
 #meter i{display:block;height:10px;margin-top:8px;border-radius:6px;background:#ffffff38;overflow:hidden}#meter b{display:block;height:100%;transform-origin:0 50%}
+.pin{position:absolute;left:64px;top:232px;display:flex;align-items:center;gap:16px;padding:10px 26px 13px 18px;border-radius:40px;background:#0b111de6;border:3px solid var(--amber);color:var(--amber);font-size:34px;letter-spacing:-.01em;opacity:0;transform-origin:0 50%}
+.pin u{width:22px;height:22px;border-radius:50%;background:var(--amber)}.pin.ok{background:#06301cf2;border-color:var(--green);color:#c9ffe0}.pin.ok u{background:var(--green)}
+.opt{position:absolute;left:120px;width:840px;height:122px;display:flex;align-items:center;gap:30px;padding:0 34px 4px 26px;border-radius:30px;background:#0f1828f2;border:4px solid #ffffff30;font-size:60px}
+.opt b{flex:none;width:76px;height:76px;border-radius:20px;background:var(--amber);color:#241300;display:grid;place-items:center;font-size:48px}
+.opt.ok{background:#0b5a34f7;border-color:var(--green)}.opt.ok b{background:var(--green)}.opt.no{opacity:.32}
+.count{position:absolute;left:120px;width:840px;height:18px;border-radius:10px;background:#ffffff30;overflow:hidden}.count b{display:block;height:100%;background:var(--amber);transform-origin:0 50%}

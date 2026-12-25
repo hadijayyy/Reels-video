@@ -20,7 +20,7 @@ export function outdoorSets({ scene, std, mesh, canvasTex, softDot, rng, sky }) 
     g.arms = [-1, 1].map(s => { const a = limb(st, .062, .4, skin); a.position.set(s * .25, .48, 0); up.add(a); return a; });
     g.legs = [-1, 1].map(s => { const a = limb(tr, .08, .58, ink); a.position.set(s * .11, .78, 0); g.add(a); return a; });
     g.up = up; g.hd = hd;
-    g.pose = ({ x = 0, y = 0, z = 0, ry = 0, s = 1, arm = 0, armX = 0, sit = 0, bow = 0, eyes = 1, step = 0 }) => { g.position.set(x, y, z); g.rotation.set(0, ry, 0); g.scale.setScalar(s); const d = -.68 * sit; up.position.y = .78 + d; g.legs.forEach((l, i) => { l.position.y = .78 + d; l.rotation.x = -1.45 * sit + (i ? 1 : -1) * step; });
+    g.pose = ({ x = 0, y = 0, z = 0, ry = 0, s = 1, arm = 0, armX = 0, sit = 0, bow = 0, eyes = 1, step = 0, lie = 0, kneel = 0, spread = 0 }) => { g.position.set(x, y + lie * .14, z); g.rotation.set(-lie * Math.PI / 2, ry, 0, 'YXZ'); g.scale.setScalar(s); const d = -.68 * sit - .6 * kneel; up.position.y = .78 + d; g.legs.forEach((l, i) => { l.position.y = .78 + d; l.rotation.x = -1.45 * sit + 1.5 * kneel + (i ? 1 : -1) * step; l.rotation.z = (i ? 1 : -1) * spread; });
       up.rotation.x = bow * .5; hd.rotation.x = bow * .9; g.arms.forEach((a, i) => { a.rotation.x = -armX * 1.45 - (i ? -1 : 1) * step * .8; a.rotation.z = (i ? 1 : -1) * (.1 + arm * 2.6); }); g.eye.forEach(e => e.scale.y = lerp(.25, 1, eyes)); };
     return g; }
 
@@ -109,5 +109,5 @@ export function outdoorSets({ scene, std, mesh, canvasTex, softDot, rng, sky }) 
         else { const j = i - 18, k = (j / 4 + t * .3) % 1; m.position.set(lerp(.7, 4.6, k), .55, p.sideZ ?? -6); m.rotation.set(-Math.PI / 2, -Math.PI / 2, 0); on = sd * Math.sin(k * Math.PI) ** .5; m.material.color.setHex(0x3ddc84); m.scale.setScalar(1.2); } m.visible = on > .01; m.material.opacity = on; });
       beach.ring.visible = !!p.ring; if (p.ring) { beach.ring.position.set(...p.ring); beach.ring.rotation.set(-1.45, 0, t * 1.5); } beach.flag.visible = !!p.flag; if (p.flag) beach.flag.position.set(p.flag[0], 0, p.flag[1]); }
   }
-  return { sets: ['well', 'hill', 'clutch', 'beach'], update };
+  return { sets: ['well', 'hill', 'clutch', 'beach'], update, kit: { box, rod, person, bike } };
 }

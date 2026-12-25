@@ -27,7 +27,7 @@ Butuh Node, ffmpeg, Python 3, dan Playwright + Chromium. Jalankan dari sesi yang
 1. **Riset.** Cari kejadian nyata terbaru di Indonesia. Buka sumber asli untuk tiap klaim: polisi, kementerian, media besar, jurnal. Ringkasan hasil pencarian belum dihitung sebagai bukti. Klaim yang tidak terbukti dibuang. Dugaan tetap ditulis "diduga".
 2. **Script** di `script.json`: `id`, `text` (caption), `say` (ucapan, angka ditulis sebagai kata), `gap` (jeda setelahnya). Langkah pertama harus ber-`id` `t1`. Minta user cek script sebelum lanjut kalau dia ingin ikut menentukan.
 3. **Rencana adegan.** Tabel singkat sebelum koding: kata pemicu, gambar, teks. Satu adegan satu objek utama. Tulis `src/main.js` selagi suara direkam (langkah 5 bisa jalan di background).
-4. **Pakai set yang sudah ada.** `src/world-kit.js` berisi lapangan, rumah + garasi, ruangan tertutup, masjid, ruko, sel darah, plus genset, HP, orang tidur, kipas, kabel, dan gas. Impor itu dulu, tambah benda baru di file yang sama hanya kalau perlu. Contoh pemakaian: `genset-co/src/main.js`. Di `src/sets-outdoor.js` ada potongan sumur, motor matic di turunan, kopling mesin dan roda, pantai dengan arus balik, serta orang yang bisa berdiri, duduk, memanjat, dan berenang. Contohnya `sumur-loop/`, `matic-loop/`, `pantai-loop/`.
+4. **Pakai set yang sudah ada.** `src/world-kit.js` berisi lapangan, rumah + garasi, ruangan tertutup, masjid, ruko, sel darah, plus genset, HP, orang tidur, kipas, kabel, dan gas. Impor itu dulu, tambah benda baru di file yang sama hanya kalau perlu. Contoh pemakaian: `genset-co/src/main.js`. Di `src/sets-outdoor.js` ada potongan sumur, motor matic di turunan, kopling mesin dan roda, pantai dengan arus balik, serta orang yang bisa berdiri, duduk, memanjat, dan berenang. Contohnya `sumur-loop/`, `matic-loop/`, `pantai-loop/`. Di `src/sets-city.js` ada sawah saat badai (pohon, gubuk, rumah, mobil, petir, arus di tanah), truk (kursi sopir, titik buta, spion, belok lebar), gedung enam lantai yang dipotong (asap, api, tangga, pintu), sel baterai, dan ruang tengah malam hari. Daftar parameternya ada di atas `update()`. Contohnya `petir-90/`, `truk-90/`, `baterai-90/`.
 5. **`./make.sh`** di background. Satu perintah: merekam semua kalimat sekaligus, mencek transkrip, mengulang yang lemah, mengunci waktu kata, lint, dan membuat `out/draft.mp4` (540p). Kalau dijalankan lagi, hanya kalimat yang berubah yang direkam.
 6. **Cek murah dulu.** `./build.sh check` sampai lint bersih, lalu `./sheet.sh out/sheet.jpg` (beberapa detik) dan lihat gambarnya sendiri.
 7. **Render.** `./build.sh` di background, sekali saja di akhir. Untuk melihat tempo pakai `./build.sh draft`.
@@ -61,10 +61,22 @@ Cocok kalau kasusnya punya misteri. Tiap jawaban memancing pertanyaan baru, dan 
 - Lint menolak jarak antar pertanyaan di atas 9 detik. Aturan langkah pertama `t1` tidak dicek di format ini.
 - Kalimat tanya satu atau dua kata sering salah baca. Pakai minimal dua kata yang jelas, misalnya "Mesinnya apa?".
 
+### Rantai pertanyaan versi panjang (90-110 detik)
+
+Dipakai kalau user minta minimal 90 detik. Contoh: `petir-90/`, `truk-90/`, `baterai-90/`. Bedanya dari versi 50 detik:
+
+- **Satu pertanyaan besar ditahan.** Dibuka sebelum detik ke-35, dijawab setelah detik ke-40, dan tetap tertulis di layar lewat `pin()` sampai terjawab.
+- **Satu kuis "tebak dulu"** lewat `quiz()`: tiga pilihan, bar waktu habis, lalu jawabannya. Suara kedua menebak salah dulu. Jawabannya harus punya sumber.
+- **`question_gap`** di `config.json` boleh sampai 13 detik, hanya untuk bagian kasus dan jawaban besar. Kalau lewat, selipkan pertanyaan penonton, jangan naikkan batasnya.
+- Sekitar 280 kata dan 55 sampai 60 adegan 3D.
+- Saran keselamatan dicek dua arah: cari juga apakah ada sumber atau kejadian yang membantahnya.
+
+Belum ada data retention untuk versi ini.
+
 ## API engine
 
 ```js
-T('h2', 'gasnya')  E('h2', 'masuk')      // detik kata mulai / selesai. Kata hilang = build berhenti
+T('h2', 'gasnya')  T('a3', 'baterai', 1)  E('h2', 'masuk')  // angka = kata yang sama ke berapa, mulai 0; detik kata mulai / selesai. Kata hilang = build berhenti
 beat(T('h2'), cam(x,y,z, lx,ly,lz, fov), cam(...), (t, s) => ({ gas: S(s, s + 1, t) }), { dim: .6 })
 const q = scene(T('h2'), T('t1'), `<div class="c big r" style="top:290px" id="a">TETAP MASUK</div>`)
 hold(q('#hook'))                         // teks hook, sudah tampil di frame pertama
@@ -73,6 +85,9 @@ mark(q('#hl'), t)  ken(q('.card'), s, e) // stabilo di screenshot, zoom pelan su
 draw(q('#x'), t)                         // X() merah = salah, OK() hijau = benar (argumen ketiga false)
 meter(clock, [[.1, 1320], [T('c1'), 1800]], { min: 1320, step: 5 })  // penanda progres
 steps([T('t1'), T('t2'), T('t3'), T('p1')])                          // bar langkah
+show(s, e, [['big', 'TEKS', T('a1'), T('a1', 'lalu'), { c: 'r', size: 120 }], ['tag', 'LABEL', t, 0, { top: 550 }]])  // beberapa teks bergantian
+proof(s, e, 'berita.png', 320, 'detikNews · Des 2026', [[x, y, w, h, t]])  // potongan judul + stabilo
+pin('KENAPA KAKINYA?', t, tJawab, 'TERJAWAB')  quiz(e, [['Pilihan', t], …], tJawab, nomorBenar)
 ```
 
 Kelas teks: `big`, `mid`, `tag`, `card`, `hl`, `src`; warna `a` kuning, `r` merah, `g` hijau. Isi penting di y 160 sampai 1340. Caption di y 1352.
