@@ -34,6 +34,8 @@ Butuh Node, ffmpeg, Python 3, dan Playwright + Chromium. Jalankan dari sesi yang
 8. **Cek hasil.** `./qa.sh`, buka `out/qa.jpg`. Bagian yang salah dirender ulang saja: `./build.sh patch 4.2 5.1`.
 9. **Kirim** MP4 dan `CAPTION.md` (caption, sumber tiap klaim, catatan posting).
 
+Waktu mesin terukur (video 90 detik, CPU 4 core): suara sampai draft sekitar 4 menit, render final sekitar 2,5 menit, contact sheet 6 detik, patch pendek belasan detik.
+
 Jangan jalankan VoxCPM2 bersamaan dengan proses torch lain atau render. CPU-nya rebutan dan bisa macet.
 
 ## Struktur script
