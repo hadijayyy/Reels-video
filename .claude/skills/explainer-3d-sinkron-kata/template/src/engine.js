@@ -1,6 +1,6 @@
 // Reel engine. Nothing here knows the topic: every visual is cued to a spoken word.
 import gsap from 'gsap';
-const META = window.META, V0 = .12, TAIL = 1.5;
+export const META = window.META, V0 = .12; const TAIL = window.META.tail ?? 1.5;
 export const DUR = Math.round((META.duration + V0 + TAIL) * 30) / 30;
 const W = META.words.map(w => ({ ...w, start: w.start + V0, end: w.end + V0 })), by = {}; W.forEach(w => (by[w.line] ??= []).push(w));
 const nrm = s => s.toLowerCase().replace(/[^a-z0-9]/g, ''), $ = (q, r = document) => r.querySelector(q);
@@ -11,6 +11,8 @@ export const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x)), lerp = (a
 export const S = (a, b, t) => { const k = clamp((t - a) / (b - a)); return k * k * (3 - 2 * k); };
 export const tl = gsap.timeline({ paused: true });
 export const hits = []; const sfx = [], bigs = [], beats = [], ticks = [], list = []; let progress = null;
+/** Runs f(t) for every frame. */
+export const tick = f => ticks.push(f);
 /** Sound cue: cut whoosh thump pop tick mark no yes off riser */
 export const snd = (n, t, v = 1) => sfx.push([n, +t.toFixed(3), v]);
 
@@ -22,7 +24,7 @@ export const beat = (s, c0, c1, f, o = {}) => { if (beats.length && s <= beats.a
 export function scene(s, e, html) { const d = document.createElement('div'); d.className = 's'; d.innerHTML = html; $('#scenes').append(d); list.push({ s, e, d, at: [e] }); tl.set(d, { visibility: 'visible' }, s).set(d, { visibility: 'hidden' }, e); return q => $(q, d); }
 export const slam = (el, t, v = 1) => { tl.fromTo(el, { opacity: 0, scale: 1.34, filter: 'blur(14px)' }, { opacity: 1, scale: 1, filter: 'blur(0px)', duration: .28, ease: 'power4.out' }, t); snd('thump', t, v); hits.push(t); bigs.push(t); };
 /** Text that is already on screen in frame 0. Use it for the hook: the first frame is what stops the scroll. */
-export const hold = el => { tl.fromTo(el, { scale: 1.06 }, { scale: 1, duration: .4, ease: 'power3.out' }, 0); snd('thump', 0, .8); hits.push(0); bigs.push(0); };
+export const hold = el => { tl.fromTo(el, { scale: 1.06 }, { scale: 1, duration: .4, ease: 'power3.out' }, 0); snd('thump', 0, .8); hits.push(0); bigs.push(0); }; export const bigText = hold;
 export const pop = (el, t, v = .7) => { tl.fromTo(el, { opacity: 0, scale: .6 }, { opacity: 1, scale: 1, duration: .3, ease: 'back.out(2)' }, t); snd('pop', t, v); hits.push(t); };
 export const rise = (el, t) => { tl.fromTo(el, { opacity: 0, y: 46 }, { opacity: 1, y: 0, duration: .36, ease: 'power3.out' }, t); snd('tick', t, .6); hits.push(t); };
 /** Yellow marker over a screenshot (div.hl). */
@@ -70,14 +72,15 @@ function captions() { const cap = $('#cap'), G = []; let g = []; const flush = (
     cap.append(d); tl.set(d, { visibility: 'visible' }, i ? a[0].start : 0).set(d, { visibility: 'hidden' }, Math.min(G[i + 1]?.[0].start ?? DUR, a.at(-1).end + .45)); tl.fromTo(d, { y: 10, scale: .96 }, { y: 0, scale: 1, duration: .12, ease: 'power2.out' }, a[0].start); }); }
 
 /** Text that leaves the frame or runs into the captions, measured near the end of each scene. */
-function layout() { const bad = []; for (const { s, d, at } of list) for (const e of at) { window.renderFrame(e - .05); for (const el of d.querySelectorAll('.c,.src,.row,.tag')) { const r = document.createRange(); r.selectNodeContents(el); const b = r.getBoundingClientRect(); if (b.width && getComputedStyle(el.querySelector('.tag') || el).opacity > .5 && getComputedStyle(el).opacity > .5 && (b.left < 24 || b.right > 1056 || b.bottom > 1345)) bad.push(`${e.toFixed(1)}s "${el.textContent.trim().slice(0, 30)}" x ${b.left | 0}-${b.right | 0} y ${b.bottom | 0}`); } } return bad; }
+function layout() { const bad = []; for (const { s, d, at } of list) for (const e of at) { window.renderFrame(e - .05); for (const el of d.querySelectorAll('.c,.src,.row,.tag,.ttl,.huge,.h,.sub,.li span,.note')) { const r = document.createRange(); r.selectNodeContents(el); const b = r.getBoundingClientRect(); if (b.width && getComputedStyle(el.querySelector('.tag') || el).opacity > .5 && getComputedStyle(el).opacity > .5 && (b.left < 24 || b.right > 1056 || b.bottom > 1345)) bad.push(`${e.toFixed(1)}s "${el.textContent.trim().slice(0, 30)}" x ${b.left | 0}-${b.right | 0} y ${b.bottom | 0}`); } } return bad; }
 
 /** Call once, after all beats and scenes. */
 export function start(createWorld) {
-  captions(); /* 3D at 720x1280 under full-size text: 2.3x fewer pixels, hard to tell apart on a phone. ?gl=1 for full size */ const gs = +(new URLSearchParams(location.search).get('gl') || 2 / 3), world = createWorld($('#gl'), Math.round(1080 * gs), Math.round(1920 * gs)), dim = $('#dim');
+  captions(); /* 3D at 720x1280 under full-size text: 2.3x fewer pixels, hard to tell apart on a phone. ?gl=1 for full size */ const gs = +(new URLSearchParams(location.search).get('gl') || 2 / 3), fl = $('#flat'), world = createWorld($('#gl'), Math.round(1080 * gs), Math.round(1920 * gs)), dim = $('#dim');
   tl.set({}, {}, DUR); beats.slice(1).forEach(b => snd('cut', b.s, .5));
   window.renderFrame = t => { tl.seek(Math.max(t, .001), false); /* seeking to exactly 0 draws nothing */ ticks.forEach(f => f(t)); let i = beats.length - 1; while (i > 0 && beats[i].s > t + 1e-4) i--;
-    const b = beats[i], e = beats[i + 1]?.s ?? DUR, q = 1 - (1 - clamp((t - b.s) / (e - b.s))) ** 1.6, c = b.c0.map((v, n) => lerp(v, b.c1[n], q));
+    const b = beats[i], e = beats[i + 1]?.s ?? DUR, q = 1 - (1 - clamp((t - b.s) / (e - b.s))) ** 1.6, c = b.c0?.map((v, n) => lerp(v, b.c1[n], q));
+    $('#root').classList.toggle('is-flat', !!b.flat); if (b.flat) { fl.style.setProperty('--gx', b.flat[0] + '%'); fl.style.setProperty('--gy', b.flat[1] + '%'); dim.style.opacity = 0; return; }
     world.render({ t, ...b.f(t, b.s), cam: { p: c.slice(0, 3), l: c.slice(3, 6), fov: c[6] } }); dim.style.opacity = (b.dim || 0) * S(b.s - .01, b.s + .18, t); };
   window.DUR = DUR;
   window.cues = () => ({ dur: DUR, sfx, beats: beats.map(b => b.s), hits: [...hits, ...beats.map(b => b.s)].sort((a, b) => a - b), firstBig: Math.min(...bigs), progress, layout: layout(),

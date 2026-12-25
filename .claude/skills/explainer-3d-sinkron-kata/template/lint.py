@@ -15,7 +15,7 @@ if cfg.get('format') == 'loop':  # a chain of questions: the tips may come late,
     q = [0] + [l['start'] for l in m['lines'] if l.get('voice')]; bad += [f'{y - x:.1f} dtk tanpa pertanyaan baru di {x:.0f}' for x, y in zip(q, q[1:]) if y - x > cfg.get('question_gap', 9)]
     if len(q) < 5: bad.append('format loop butuh minimal 4 pertanyaan')
 elif t1 is None: bad.append('langkah pertama harus punya id "t1"')
-elif t1 > 30: bad.append(f'langkah pertama baru di {t1:.0f} dtk (maks 30)')
+elif t1 > cfg.get('t1_max', 30): bad.append(f"langkah pertama baru di {t1:.0f} dtk (maks {cfg.get('t1_max', 30)})")
 said = ' '.join(w['text'] for w in W); num = lambda s: {n.strip('.') for n in re.findall(r'\d[\d.]*', s)}
 bad += [f'angka di layar tidak diucapkan: {n}' for n in sorted(num(c['text']) - num(said) - set(cfg['numbers_ok']))]
 bad += ['teks keluar batas: ' + x for x in c['layout']]

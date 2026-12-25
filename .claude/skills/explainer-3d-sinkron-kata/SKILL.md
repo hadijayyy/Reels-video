@@ -65,6 +65,16 @@ Cocok kalau kasusnya punya misteri. Tiap jawaban memancing pertanyaan baru, dan 
 
 Pakai skill [`explainer-3d-kuis-90-detik`](../explainer-3d-kuis-90-detik/SKILL.md): satu pertanyaan besar ditahan di layar, kuis, dan dua suara. Mesinnya template ini juga.
 
+### Gaya "cek dulu" dengan presenter (60-70 detik)
+
+Untuk topik tips dan checklist, terutama kerja dan karir. Contoh lengkap: `kontrak-cek/`, `ktp-cek/`, `cv-cek/`. Datanya di `riset/analisis-reel-interview-palsu.md`.
+
+- Hook 3D 7-10 detik, lalu latar gelap dengan presenter kartun. `src/office.js` berisi kantor, empat orang berekspresi, brankas, laptop, HP, robot, KTP, dan tumpukan CV: `import { createWorld } from './office.js'`.
+- `src/flat.js`: `flat(detik)` ganti tampilan 2D (dihitung potongan, maks 4,5 detik), `step(1, 4, 'SIMPEN', 'IJAZAH LU.', [t, t, t], akhir)`, `board(...)` teks dan daftar, `art(...)` kertas atau kartu, `comment(...)`, `outro(...)`, dan `host([[detik, { x, y, s, l, r, face }], ...])` untuk presenter. Mulutnya ikut volume suara.
+- Di `config.json`: `"brand": "cek dulu"`, `"t1_max": 12`, `"tail": 0.7`.
+- Pertanyaan komentar di tengah, bukan di akhir. Hook menjanjikan satu hal yang baru dijawab di langkah keempat. Tanpa rekap.
+- Kamera 3D: teks di atas, jadi wajah harus di tengah layar. Arahkan kamera sedikit di atas kepala, jarak minimal 1,2 meter.
+
 ## API engine
 
 ```js

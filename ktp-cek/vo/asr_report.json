@@ -1,0 +1,213 @@
+{
+ "h1": [
+  {
+   "file": "h1.11a.wav",
+   "match": 1.0,
+   "sec": 2.08,
+   "heard": "Lu ditolak kerja gara-gara utang",
+   "mtime": 1798222141.5336678
+  },
+  {
+   "file": "h1.11b.wav",
+   "match": 1.0,
+   "sec": 2.08,
+   "heard": "Lu ditolak kerja gara-gara utang",
+   "mtime": 1798222141.5361083
+  },
+  {
+   "file": "h1.11c.wav",
+   "match": 1.0,
+   "sec": 2.88,
+   "heard": "Lu ditolak kerja, gara-gara utang",
+   "mtime": 1798222141.5366504
+  }
+ ],
+ "h2": [
+  {
+   "file": "h2.11a.wav",
+   "match": 0.958,
+   "sec": 1.44,
+   "heard": "Padahal lo gak pernah minjem",
+   "mtime": 1798222141.54152
+  },
+  {
+   "file": "h2.11c.wav",
+   "match": 0.958,
+   "sec": 1.6,
+   "heard": "Padahal lo gak pernah minjem",
+   "mtime": 1798222141.544879
+  },
+  {
+   "file": "h2.11b.wav",
+   "match": 0.833,
+   "sec": 1.28,
+   "heard": "Padahal belum pernah minjim",
+   "mtime": 1798222141.543243
+  }
+ ],
+ "h3": [
+  {
+   "file": "h3.11a.wav",
+   "match": 0.946,
+   "sec": 4.8,
+   "heard": "Modelnya cuma ktp sama selfie lu Dan itu yang lu kirim pas ngelamar",
+   "mtime": 1798222141.5484135
+  }
+ ],
+ "t1": [
+  {
+   "file": "t1.11a.wav",
+   "match": 1.0,
+   "sec": 2.08,
+   "heard": "Satu, Cek Nama Lu",
+   "mtime": 1798222141.5486505
+  }
+ ],
+ "a1": [
+  {
+   "file": "a1.11a.wav",
+   "match": 0.931,
+   "sec": 8.64,
+   "heard": "Buka idepku, titik OJK, titik GO, titik IDE Gratis! Isi datanya, upload KTP sama foto diri",
+   "mtime": 1798222141.555318
+  }
+ ],
+ "a2": [
+  {
+   "file": "a2.11a.wav",
+   "match": 0.938,
+   "sec": 3.36,
+   "heard": "hasilnya masuk email, paling lama satu hari kerja",
+   "mtime": 1798222141.5566504
+  }
+ ],
+ "a3": [
+  {
+   "file": "a3.12b.wav",
+   "match": 0.941,
+   "sec": 4.64,
+   "heard": "Ada pinjaman yang gak lu kenal Bisa jadi KTP lu dipake orang",
+   "mtime": 1798222193.6601648
+  },
+  {
+   "file": "a3.12a.wav",
+   "match": 0.931,
+   "sec": 4.16,
+   "heard": "Ada pinjaman yang ga lu kenal, bisa jadi KTP lu dipake orang",
+   "mtime": 1798222193.6570835
+  },
+  {
+   "file": "a3.12c.wav",
+   "match": 0.931,
+   "sec": 4.0,
+   "heard": "ada pinjaman yang ga lu kenal bisa jadi KTP lu dipake orang",
+   "mtime": 1798222193.6606536
+  },
+  {
+   "file": "a3.11a.wav",
+   "match": 0.887,
+   "sec": 3.84,
+   "heard": "Belah ada pinjaman yang ga lu kenal, bisa jadi KTP lu dipake orang",
+   "mtime": 1798222141.561234
+  }
+ ],
+ "a4": [
+  {
+   "file": "a4.11a.wav",
+   "match": 1.0,
+   "sec": 2.4,
+   "heard": "tapi pinjol ilegal gak muncul disitu",
+   "mtime": 1798222141.5639465
+  }
+ ],
+ "c2": [
+  {
+   "file": "c2.11a.wav",
+   "match": 0.938,
+   "sec": 3.36,
+   "heard": "Nama lu aman apa engga? Tulis di komentar",
+   "mtime": 1798222141.5646505
+  }
+ ],
+ "t2": [
+  {
+   "file": "t2.11a.wav",
+   "match": 0.9,
+   "sec": 2.56,
+   "heard": "2. Tahan Selfie KTP-LU",
+   "mtime": 1798222141.5686755
+  }
+ ],
+ "b1": [
+  {
+   "file": "b1.11a.wav",
+   "match": 0.936,
+   "sec": 6.4,
+   "heard": "26 lamar kerja di Jakarta Timur di minta KTP sama selfie. Katanya buat kerja di counter HP.",
+   "mtime": 1798222141.5722573
+  }
+ ],
+ "b2": [
+  {
+   "file": "b2.11a.wav",
+   "match": 0.964,
+   "sec": 4.16,
+   "heard": "Datanya diduga dipakai buat pinjol. Tagihannya 1,1 miliar.",
+   "mtime": 1798222141.5726504
+  }
+ ],
+ "t3": [
+  {
+   "file": "t3.11a.wav",
+   "match": 1.0,
+   "sec": 2.56,
+   "heard": "Tiga, tulisin fotonya",
+   "mtime": 1798222141.5766788
+  }
+ ],
+ "d1": [
+  {
+   "file": "d1.11a.wav",
+   "match": 0.967,
+   "sec": 4.64,
+   "heard": "tulis tanggalnya sama dikirim kesiapa jadi kalo bocor, lu tau dari mana",
+   "mtime": 1798222141.5791116
+  }
+ ],
+ "t4": [
+  {
+   "file": "t4.11a.wav",
+   "match": 0.978,
+   "sec": 2.24,
+   "heard": "M4 kalau udah kejadian",
+   "mtime": 1798222141.580926
+  }
+ ],
+ "e1": [
+  {
+   "file": "e1.11a.wav",
+   "match": 0.971,
+   "sec": 7.04,
+   "heard": "Lapor Kepinjolnya, terus ke OJK, Telefon 157, Simpan bukti laporannya.",
+   "mtime": 1798222141.5847392
+  }
+ ],
+ "e2": [
+  {
+   "file": "e2.11a.wav",
+   "match": 0.963,
+   "sec": 5.28,
+   "heard": "emang semua kantor ngecek utang? engga tapi oj kanyaranin lu cek sebelum ngelamar",
+   "mtime": 1798222141.5874836
+  }
+ ],
+ "c1": [
+  {
+   "file": "c1.11a.wav",
+   "match": 1.0,
+   "sec": 2.72,
+   "heard": "Kirim ini ke temen lu yang lagi nyebar lamaran",
+   "mtime": 1798222141.5897727
+  }
+ ]
+}

@@ -1,0 +1,204 @@
+{
+ "h1": [
+  {
+   "file": "h1.11a.wav",
+   "match": 1.0,
+   "sec": 3.68,
+   "heard": "Udah 50 lamaran. Nggak ada yang bales.",
+   "mtime": 1798222335.792662
+  },
+  {
+   "file": "h1.11c.wav",
+   "match": 1.0,
+   "sec": 3.04,
+   "heard": "Udah 50 lamaran. Gak ada yang bales.",
+   "mtime": 1798222335.796662
+  },
+  {
+   "file": "h1.11b.wav",
+   "match": 0.958,
+   "sec": 2.56,
+   "heard": "Udah 50 lah marah, nggak ada yang bales",
+   "mtime": 1798222335.7963185
+  }
+ ],
+ "h2": [
+  {
+   "file": "h2.11b.wav",
+   "match": 0.946,
+   "sec": 3.84,
+   "heard": "Katanya CV lu ditolak robot Ternyata bukan",
+   "mtime": 1798222335.800662
+  },
+  {
+   "file": "h2.11a.wav",
+   "match": 0.935,
+   "sec": 3.36,
+   "heard": "Katanya si Philo ditolak robot Ternyata bukan",
+   "mtime": 1798222335.7996955
+  },
+  {
+   "file": "h2.11c.wav",
+   "match": 0.907,
+   "sec": 3.84,
+   "heard": "Katanya CV lu ditolak robot Kerenyata bukan",
+   "mtime": 1798222335.8045888
+  }
+ ],
+ "h3": [
+  {
+   "file": "h3.11a.wav",
+   "match": 0.97,
+   "sec": 5.76,
+   "heard": "Satu lokar, rata-rata dapat 500 lemaran. Cek empat ini biar punya lu kebaca.",
+   "mtime": 1798222335.8079586
+  }
+ ],
+ "t1": [
+  {
+   "file": "t1.12c.wav",
+   "match": 1.0,
+   "sec": 2.88,
+   "heard": "Satu, tes kopi pes",
+   "mtime": 1798222374.7827144
+  },
+  {
+   "file": "t1.12b.wav",
+   "match": 0.929,
+   "sec": 2.4,
+   "heard": "Satu, pes kopi pes.",
+   "mtime": 1798222374.781105
+  },
+  {
+   "file": "t1.12a.wav",
+   "match": 0.897,
+   "sec": 2.56,
+   "heard": "Satu, TESKOPI PASS",
+   "mtime": 1798222374.7797055
+  },
+  {
+   "file": "t1.11a.wav",
+   "match": 0.69,
+   "sec": 1.76,
+   "heard": "Satu, Tascopy Pass.",
+   "mtime": 1798222335.8093407
+  }
+ ],
+ "a1": [
+  {
+   "file": "a1.11a.wav",
+   "match": 0.947,
+   "sec": 3.04,
+   "heard": "buka CV-LU, blok semua terus tempel di catatan",
+   "mtime": 1798222335.8110561
+  }
+ ],
+ "a2": [
+  {
+   "file": "a2.11a.wav",
+   "match": 0.973,
+   "sec": 4.8,
+   "heard": "Kosong, berarti si willu cuma gambar, urutannya ngacak, rapihin dulu",
+   "mtime": 1798222335.8135557
+  }
+ ],
+ "t2": [
+  {
+   "file": "t2.11a.wav",
+   "match": 1.0,
+   "sec": 2.4,
+   "heard": "2. Samain bahasanya",
+   "mtime": 1798222335.815209
+  }
+ ],
+ "b1": [
+  {
+   "file": "b1.11a.wav",
+   "match": 0.971,
+   "sec": 4.64,
+   "heard": "diloker tulisannya atmin gudang, di siviluh staf operasional.",
+   "mtime": 1798222335.8176634
+  }
+ ],
+ "b2": [
+  {
+   "file": "b2.11a.wav",
+   "match": 0.964,
+   "sec": 4.64,
+   "heard": "Kalau kerjaannya emang sama, pake kata mereka, tapi jangan garang.",
+   "mtime": 1798222335.8200605
+  }
+ ],
+ "t3": [
+  {
+   "file": "t3.11a.wav",
+   "match": 0.941,
+   "sec": 1.28,
+   "heard": "3. Cek nomor HP-LU",
+   "mtime": 1798222335.8211372
+  }
+ ],
+ "d1": [
+  {
+   "file": "d1.11a.wav",
+   "match": 0.984,
+   "sec": 4.96,
+   "heard": "Jangan ditaruh di header, disitu bisa enggak kebaca Terus coba telpon nomornya",
+   "mtime": 1798222335.8236246
+  }
+ ],
+ "c2": [
+  {
+   "file": "c2.11a.wav",
+   "match": 1.0,
+   "sec": 3.04,
+   "heard": "Lu udah ngirim berapa lamaran? Tulis di komentar.",
+   "mtime": 1798222335.8255417
+  }
+ ],
+ "t4": [
+  {
+   "file": "t4.11a.wav",
+   "match": 0.974,
+   "sec": 3.36,
+   "heard": "4. ini yang beneran bisa nolak lo otomatis",
+   "mtime": 1798222335.827419
+  }
+ ],
+ "e1": [
+  {
+   "file": "e1.11a.wav",
+   "match": 0.984,
+   "sec": 6.72,
+   "heard": "Pertanyaan ya atau nggak di formulernya kayak punya sim bersedia pindah kota",
+   "mtime": 1798222335.828662
+  }
+ ],
+ "e2": [
+  {
+   "file": "e2.11a.wav",
+   "match": 1.0,
+   "sec": 4.64,
+   "heard": "25 rekruter di Amerika ditanya soal ini, semuanya pakai",
+   "mtime": 1798222335.8337126
+  }
+ ],
+ "e3": [
+  {
+   "file": "e3.11a.wav",
+   "match": 0.967,
+   "sec": 5.6,
+   "heard": "Salah klik satu, lu bisa gugur sebelum CV lu dibuka, jadi baca pelan-pelan",
+   "mtime": 1798222335.8369157
+  }
+ ],
+ "c1": [
+  {
+   "file": "c1.11a.wav",
+   "match": 1.0,
+   "sec": 1.76,
+   "heard": "Simpan ini buat lamaran berikutnya",
+   "mtime": 1798222335.8384922
+  }
+ ]
+}

@@ -1,0 +1,99 @@
+[
+ {
+  "id": "h1",
+  "text": "Udah 50 lamaran. Nggak ada yang bales.",
+  "say": "Udah lima puluh lamaran. Nggak ada yang bales.",
+  "gap": 0.12
+ },
+ {
+  "id": "h2",
+  "text": "Katanya CV lu ditolak robot. Ternyata bukan.",
+  "say": "Katanya si vi lu ditolak robot. Ternyata bukan.",
+  "gap": 0.2
+ },
+ {
+  "id": "h3",
+  "text": "Satu loker rata-rata dapat 500 lamaran. Cek 4 ini biar punya lu kebaca.",
+  "say": "Satu loker rata-rata dapat lima ratus lamaran. Cek empat ini biar punya lu kebaca.",
+  "gap": 0.3
+ },
+ {
+  "id": "t1",
+  "text": "Satu. Tes copy paste.",
+  "say": "Satu. Tes kopi pes.",
+  "gap": 0.14
+ },
+ {
+  "id": "a1",
+  "text": "Buka CV lu, blok semua, terus tempel di catatan.",
+  "say": "Buka si vi lu, blok semua, terus tempel di catatan.",
+  "gap": 0.2
+ },
+ {
+  "id": "a2",
+  "text": "Kosong? Berarti CV lu cuma gambar. Urutannya ngacak? Rapihin dulu.",
+  "say": "Kosong? Berarti si vi lu cuma gambar. Urutannya ngacak? Rapihin dulu.",
+  "gap": 0.3
+ },
+ {
+  "id": "t2",
+  "text": "Dua. Samain bahasanya.",
+  "gap": 0.14
+ },
+ {
+  "id": "b1",
+  "text": "Di loker tulisannya admin gudang. Di CV lu, staf operasional.",
+  "say": "Di loker tulisannya admin gudang. Di si vi lu, staf operasional.",
+  "gap": 0.2
+ },
+ {
+  "id": "b2",
+  "text": "Kalau kerjaannya emang sama, pakai kata mereka. Tapi jangan ngarang.",
+  "gap": 0.3
+ },
+ {
+  "id": "t3",
+  "text": "Tiga. Cek nomor HP lu.",
+  "say": "Tiga. Cek nomor ha pe lu.",
+  "gap": 0.14
+ },
+ {
+  "id": "d1",
+  "text": "Jangan ditaruh di header, di situ bisa nggak kebaca. Terus coba telepon nomornya.",
+  "say": "Jangan ditaruh di heder, di situ bisa nggak kebaca. Terus coba telepon nomornya.",
+  "gap": 0.3
+ },
+ {
+  "id": "c2",
+  "text": "Lu udah ngirim berapa lamaran? Tulis di komentar.",
+  "gap": 0.3
+ },
+ {
+  "id": "t4",
+  "text": "Empat. Ini yang beneran bisa nolak lu otomatis.",
+  "gap": 0.16
+ },
+ {
+  "id": "e1",
+  "text": "Pertanyaan ya atau nggak di formulirnya. Kayak, punya SIM? Bersedia pindah kota?",
+  "say": "Pertanyaan ya atau nggak di formulirnya. Kayak, punya sim? Bersedia pindah kota?",
+  "gap": 0.2
+ },
+ {
+  "id": "e2",
+  "text": "25 rekruter di Amerika ditanya soal ini. Semuanya pakai.",
+  "say": "Dua puluh lima rekruter di Amerika ditanya soal ini. Semuanya pakai.",
+  "gap": 0.24
+ },
+ {
+  "id": "e3",
+  "text": "Salah klik satu, lu bisa gugur sebelum CV lu dibuka. Jadi baca pelan-pelan.",
+  "say": "Salah klik satu, lu bisa gugur sebelum si vi lu dibuka. Jadi baca pelan-pelan.",
+  "gap": 0.3
+ },
+ {
+  "id": "c1",
+  "text": "Simpan ini buat lamaran berikutnya.",
+  "gap": 0
+ }
+]

@@ -1,0 +1,102 @@
+[
+ {
+  "id": "h1",
+  "text": "Lu keterima kerja. Ijazah asli lu diminta.",
+  "gap": 0.12
+ },
+ {
+  "id": "h2",
+  "text": "Sekarang itu dilarang undang-undang.",
+  "gap": 0.2
+ },
+ {
+  "id": "h3",
+  "text": "Tapi ada satu pasal yang bisa bikin lu yang bayar. Cek 4 ini sebelum tanda tangan.",
+  "say": "Tapi ada satu pasal yang bisa bikin lu yang bayar. Cek empat ini sebelum tanda tangan.",
+  "gap": 0.3
+ },
+ {
+  "id": "t1",
+  "text": "Satu. Ijazah.",
+  "gap": 0.14
+ },
+ {
+  "id": "a1",
+  "text": "Sejak Oktober 2026, kantor dilarang nahan ijazah asli buat jaminan. Paspor, buku nikah, BPKB, sama aja.",
+  "say": "Sejak Oktober dua ribu dua puluh enam, kantor dilarang nahan ijazah asli buat jaminan. Paspor, buku nikah, be pe ka be, sama aja.",
+  "gap": 0.2
+ },
+ {
+  "id": "a2",
+  "text": "Kecuali ijazah dari pendidikan yang mereka biayain.",
+  "gap": 0.3
+ },
+ {
+  "id": "c2",
+  "text": "Ijazah lu pernah ditahan? Tulis di komentar.",
+  "gap": 0.3
+ },
+ {
+  "id": "t2",
+  "text": "Dua. Masa percobaan.",
+  "gap": 0.14
+ },
+ {
+  "id": "b1",
+  "text": "Kalau lu karyawan kontrak, masa percobaan itu nggak boleh. Ditulis pun, batal demi hukum.",
+  "gap": 0.2
+ },
+ {
+  "id": "b2",
+  "text": "Karyawan tetap boleh, maksimal 3 bulan. Gajinya nggak boleh di bawah upah minimum.",
+  "say": "Karyawan tetap boleh, maksimal tiga bulan. Gajinya nggak boleh di bawah upah minimum.",
+  "gap": 0.3
+ },
+ {
+  "id": "t3",
+  "text": "Tiga. Lama kontraknya.",
+  "gap": 0.14
+ },
+ {
+  "id": "d1",
+  "text": "Paling lama 2 tahun. Cuma boleh diperpanjang dua kali, masing-masing setahun.",
+  "say": "Paling lama dua tahun. Cuma boleh diperpanjang dua kali, masing-masing setahun.",
+  "gap": 0.2
+ },
+ {
+  "id": "d2",
+  "text": "Pas kontraknya habis, lu wajib dikasih uang kompensasi.",
+  "gap": 0.3
+ },
+ {
+  "id": "t4",
+  "text": "Empat. Ini pasal yang tadi.",
+  "gap": 0.16
+ },
+ {
+  "id": "e1",
+  "text": "Lu keluar sebelum kontraknya habis? Lu bisa diwajibin ganti rugi, sebesar gaji lu sampai kontraknya selesai.",
+  "gap": 0.2
+ },
+ {
+  "id": "e2",
+  "text": "Sisa 6 bulan, berarti 6 bulan gaji.",
+  "say": "Sisa enam bulan, berarti enam bulan gaji.",
+  "gap": 0.26
+ },
+ {
+  "id": "e3",
+  "text": "Tapi ini berlaku dua arah. Kantor yang mutusin duluan, mereka yang bayar lu.",
+  "gap": 0.24
+ },
+ {
+  "id": "e4",
+  "text": "Mau keluar duluan? Minta kesepakatan tertulis dulu.",
+  "gap": 0.3
+ },
+ {
+  "id": "c1",
+  "text": "Simpan ini, buka lagi pas kontraknya dikasih.",
+  "gap": 0
+ }
+]

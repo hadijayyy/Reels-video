@@ -1,0 +1,29 @@
+{
+ "name": "ditolak-gara-gara-utang",
+ "title": "Cek dulu: KTP yang lu kirim pas ngelamar",
+ "handle": "@ryanhadiii",
+ "brand": "cek dulu",
+ "t1_max": 12,
+ "style": "(ngobrol santai tapi serius, tempo agak cepat)",
+ "music_mute": [
+  "b2"
+ ],
+ "wind": 0,
+ "numbers_ok": [
+  "01",
+  "02",
+  "03",
+  "04",
+  "1",
+  "1,1",
+  "157",
+  "2",
+  "2024",
+  "2026",
+  "25",
+  "26",
+  "3",
+  "4"
+ ],
+ "tail": 0.7
+}
