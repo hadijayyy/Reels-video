@@ -1,8 +1,9 @@
-// Ready-made sets: open field, house with garage, closed room, mosque, shophouse, blood cells. Props: generator, phones, sleepers, gas, fan, cord.
+// Ready-made sets: open field, house with garage, closed room, mosque, shophouse, blood cells; well, hill, clutch and beach are in sets-outdoor.js. Props: generator, phones, sleepers, gas, fan, cord.
 // Use it instead of world.js:  import { createWorld } from './world-kit.js'   Example scenes: genset-co/src/main.js
 // Everything is a pure function of p, so any frame can be drawn alone and in any order. Parameters are listed above render().
 import * as THREE from 'three';
 import { RoundedBoxGeometry } from 'three/examples/jsm/geometries/RoundedBoxGeometry.js';
+import { outdoorSets } from './sets-outdoor.js';
 import { mergeGeometries } from 'three/examples/jsm/utils/BufferGeometryUtils.js';
 
 const V = (x, y, z) => new THREE.Vector3(x, y, z);
@@ -60,16 +61,17 @@ export function createWorld(canvas, w, h) {
   const gnd = new THREE.PlaneGeometry(120, 90, 70, 54); gnd.rotateX(-Math.PI / 2);
   { const p = gnd.attributes.position; for (let i = 0; i < p.count; i++) { const x = p.getX(i), z = p.getZ(i), d = Math.hypot(x, z); p.setY(i, (Math.sin(x * .33) * Math.cos(z * .27) * .5 + Math.sin(x * .9 + z * .6) * .1) * smooth(5, 18, d) - .02); } gnd.computeVertexNormals(); }
   const gm = mesh(gnd, std(0x3f5a38, { flatShading: true, roughness: 1 })); gm.castShadow = false; camp.add(gm);
+  let tufts, trees; const rocks = new THREE.Group(); camp.add(rocks);
   { // grass tufts
     const g = new THREE.ConeGeometry(.02, .2, 3); g.translate(0, .09, 0); const N = 4200, im = new THREE.InstancedMesh(g, std(0x5d7d47, { roughness: 1 }), N), M = new THREE.Object3D(); let i = 0;
     while (i < N) { const a = R() * 6.283, d = 3.6 + Math.pow(R(), 1.4) * 15, x = Math.cos(a) * d, z = Math.sin(a) * d; if (Math.abs(x) < 3.2 && z > -4 && z < 4.9) continue; M.position.set(x, -.03, z); M.rotation.set((R() - .5) * .5, R() * 3, (R() - .5) * .5); M.scale.setScalar(.5 + R() * 1.1); M.updateMatrix(); im.setMatrixAt(i++, M.matrix); }
-    im.receiveShadow = true; camp.add(im); }
+    im.receiveShadow = true; camp.add(im); tufts = im; }
   { // pines
     const parts = [[1.25, 1.9, 1.5], [1.0, 1.7, 2.6], [.7, 1.5, 3.6]].map(([r, hh, y]) => { const c = new THREE.ConeGeometry(r, hh, 8); c.translate(0, y, 0); return c; }); const leaf = mergeGeometries(parts), trunk = new THREE.CylinderGeometry(.13, .18, 1.2, 6); trunk.translate(0, .5, 0);
     const N = 46, a = new THREE.InstancedMesh(leaf, std(0x24452f, { flatShading: true }), N), b = new THREE.InstancedMesh(trunk, std(0x4b3524), N), M = new THREE.Object3D();
     for (let i = 0; i < N; i++) { const side = i % 2 ? 1 : -1, x = side * (4.8 + R() * 13), z = i < 34 ? -3 - R() * 20 + (Math.abs(x) > 8 ? 6 : 0) : 26 + R() * 14; M.position.set(x, 0, z); M.rotation.y = R() * 6; M.scale.setScalar(.9 + R() * 1.1); M.updateMatrix(); a.setMatrixAt(i, M.matrix); b.setMatrixAt(i, M.matrix); }
-    a.castShadow = true; camp.add(a, b); }
-  { const m = std(0x6b7280, { flatShading: true }); for (let i = 0; i < 10; i++) { const s = .16 + R() * .3, o = mesh(new THREE.IcosahedronGeometry(s, 0), m, (R() < .5 ? -1 : 1) * (3.2 + R() * 4), s * .4, 1 + R() * 6); o.rotation.set(R() * 3, R() * 3, 0); camp.add(o); } }
+    a.castShadow = true; camp.add(a, b); trees = [a, b]; }
+  { const m = std(0x6b7280, { flatShading: true }); for (let i = 0; i < 10; i++) { const s = .16 + R() * .3, o = mesh(new THREE.IcosahedronGeometry(s, 0), m, (R() < .5 ? -1 : 1) * (3.2 + R() * 4), s * .4, 1 + R() * 6); o.rotation.set(R() * 3, R() * 3, 0); rocks.add(o); } }
 
   // ---------- shared builders ----------
   const quadBox = (w, hh, d, m, x, y, z, p) => { const o = mesh(new THREE.BoxGeometry(w, hh, d), m, x, y, z); p.add(o); return o; };
@@ -182,16 +184,19 @@ export function createWorld(canvas, w, h) {
     gasG.attributes.position.needsUpdate = gasG.attributes.color.needsUpdate = true;
   }
 
+  const more = outdoorSets({ scene, std, mesh, canvasTex, softDot, rng, sky });
+
   // ---------- frame ----------
+  const day = { top: 0x3f83c6, bot: 0xcfe4ee, fog: 0xc3d8e2 };
   const night = { top: 0x071022, bot: 0x24406e, fog: 0x122036 }, dawn = { top: 0x5f86b4, bot: 0xf0c39c, fog: 0x9fb0bd }, c1 = new THREE.Color(), c2 = new THREE.Color();
   const mix = (a, b, k, out) => out.copy(c1.set(a)).lerp(c2.set(b), k), mCol = [[0x1c2c4a, 0x8ea6bd], [0x14233c, 0x6d879e], [0x0e1b2e, 0x4c6678]];
   const xr = (o, x) => { o.ms.forEach(m => { m.opacity = lerp(1, .07, x); m.depthWrite = x < .5; }); o.traverse(c => { if (c.isMesh && o.ms.includes(c.material)) c.castShadow = x < .5; }); o.ed.visible = x > .02; edgeM.opacity = x * .95; };
   /** p: { set: open|house|mosque|ruko|room|blood, t, dawn, gen: { x,y,z,ry,s,on,phone } | null, gas, xray, lit, phones[5], away 0..1, beds 0..3, fan, swap, cam } */
   let shKey;
   function render(p) {
-    const { set = 'open', t = 0 } = p, blo = set === 'blood', inr = set === 'room', out = !blo && !inr, dn = p.dawn || 0, x = p.xray || 0;
-    camp.visible = sky.visible = out; studio.visible = blood.visible = blo; room.visible = inr; house.visible = set === 'house'; mosque.visible = set === 'mosque'; ruko.visible = set === 'ruko';
-    mix(night.top, dawn.top, dn, skyU.top.value); mix(night.bot, dawn.bot, dn, skyU.bot.value); mix(night.fog, dawn.fog, dn, scene.fog.color); mtn.forEach((m, i) => mix(mCol[i][0], mCol[i][1], dn, m.material.color)); camp.stars.material.opacity = 1 - dn;
+    const { set = 'open', t = 0 } = p, blo = set === 'blood', inr = set === 'room', stu = set === 'clutch', out = !blo && !inr && !stu, dn = p.day ? 1 : p.dawn || 0, D = p.day ? day : dawn, x = p.xray || 0;
+    camp.visible = out && set !== 'beach'; sky.visible = out; gm.visible = tufts.visible = trees[0].visible = trees[1].visible = set !== 'well' && set !== 'hill'; rocks.visible = gm.visible; studio.visible = blood.visible = blo; room.visible = inr; house.visible = set === 'house'; mosque.visible = set === 'mosque'; ruko.visible = set === 'ruko';
+    mix(night.top, D.top, dn, skyU.top.value); mix(night.bot, D.bot, dn, skyU.bot.value); mix(night.fog, D.fog, dn, scene.fog.color); mtn.forEach((m, i) => mix(mCol[i][0], mCol[i][1], dn, m.material.color)); camp.stars.material.opacity = 1 - dn;
     scene.background = out ? null : new THREE.Color(blo ? 0x3a0a10 : 0x0a1220); scene.fog.near = blo ? 5 : 14; scene.fog.far = blo ? 17 : 70; if (blo) scene.fog.color.set(0x3a0a10);
     hemi.intensity = (blo ? 1.1 : inr ? lerp(.75, 1.7, dn) : lerp(1.05, 1.9, dn)) * (p.dim ?? 1); hemi.color.set(blo ? 0xffffff : dn > .5 ? 0xe6e4e0 : 0x7f9cd6); moon.intensity = (blo ? 1.2 : inr ? lerp(.55, 1.5, dn) : lerp(1.8, 2.3, dn)) * (p.dim ?? 1); moon.color.set(blo ? 0xffffff : dn > .5 ? 0xffe2c4 : 0xa9c4ff); key.intensity = blo ? 26 : 0; rim.intensity = 0;
     const g = p.gen; gen.visible = !!g && !blo; if (g) { const on = g.on ?? 1; gen.position.set(g.x || 0, g.y || 0, g.z || 0); gen.rotation.y = g.ry || 0; gen.scale.setScalar(g.s || 1); genB.position.set(Math.sin(t * 61) * .006 * on, Math.abs(Math.sin(t * 47)) * .008 * on, 0); gen.lamp.emissiveIntensity = 2.5 * on; heroSet.visible = !!g.phone; setPhone(heroPhone, on * (.92 + .08 * Math.sin(t * 5))); }
@@ -199,7 +204,8 @@ export function createWorld(canvas, w, h) {
     if (set === 'ruko') xr(ruko, x);
     if (set === 'mosque') { const l = p.lit ?? 1; mosque.lit.color.setHex(0xffcf86).multiplyScalar(lerp(.09, 1, l)); mosque.gl.material.opacity = .55 * l * (1 - dn * .7); mosque.L.intensity = 14 * l; }
     if (inr) { strip.visible = !!p.gen; const ph = p.phones || [1, 1, 1, 1, 1], aw = p.away || 0; phones.forEach((q, i) => { const go = i === 0 || i === 4; setPhone(q.p, ph[i]); q.visible = !(go && aw >= 1); q.position.set(go ? (i ? 1 : -1) * aw * 1.6 : 0, 0, go ? aw * 3.2 : 0); }); phoneL.intensity = 1.1 * ph.reduce((a, b) => a + b); roomL.intensity = (p.lamp ?? .8) * 8; room.win.color.setHex(dn > .5 ? 0xf0d2b0 : 0x24406e); beds.forEach((b, i) => { b.visible = i < (p.beds ?? 3); b.bl.scale.y = .25 * (1 + (p.breath ?? 1) * .07 * Math.sin(t * 2.1 + i)); }); fan.visible = !!p.fan; blades.rotation.z = t * 17; }
-    gas.visible = !!p.gas && !!g; if (gas.visible) { gen.updateMatrixWorld(true); const s = EXH.clone().applyMatrix4(gen.matrixWorld), d = V(1, 0, 0).applyAxisAngle(V(0, 1, 0), gen.rotation.y); gasM.size = p.gas.size || .24; setGas(s, d, p.gas, t); }
+    more.update(p);
+    gas.visible = !!p.gas && (!!g || !!p.gas.src); if (gas.visible) { gen.updateMatrixWorld(true); const s = p.gas.src ? V(...p.gas.src) : EXH.clone().applyMatrix4(gen.matrixWorld), d = V(1, 0, 0).applyAxisAngle(V(0, 1, 0), p.gas.src ? 0 : gen.rotation.y); gasM.size = p.gas.size || .24; setGas(s, d, p.gas, t); }
     if (blo) { gas.visible = false; hero.rotation.set(.62, 0, Math.sin(t * .6) * .08); hero.position.y = Math.sin(t * 1.1) * .06;
       minis.forEach((m, i) => { const [a, b, c, d] = m.u, z = -12 + ((a * 16 + t * (1.6 + b)) % 16), an = c * 6.28, r = 1.9 + d * 1.9; m.position.set(Math.cos(an) * r, Math.sin(an) * r, z); m.rotation.set(t * (.4 + a) + i, t * .5 + i * 2, 0); });
       const S = 1.45, e = new THREE.Euler(.62, 0, Math.sin(t * .6) * .08);
@@ -208,7 +214,7 @@ export function createWorld(canvas, w, h) {
         s.o2.visible = k < 1; s.co.visible = k > 0; s.co.position.copy(V(Math.sign(s.x) * -.6, 3.4, 2.2)).lerp(seat, k2); s.co.rotation.set((1 - k2) * 5, .4 * s.i, 0); }); }
     const c = p.cam; cam.fov = c.fov || 42; cam.position.set(...c.p); cam.up.set(0, 1, 0); cam.lookAt(...c.l); cam.updateProjectionMatrix();
     // the light never moves, so shadows are redrawn only when an object does
-    const now = p.fan ? NaN : JSON.stringify({ ...p, t: 0, cam: 0, gas: 0, lamp: 0, dawn: 0, lit: 0, phones: 0, breath: 0 }); renderer.shadowMap.autoUpdate = false; renderer.shadowMap.needsUpdate = now !== shKey; shKey = now;
+    const now = p.fan ? NaN : JSON.stringify({ ...p, t: 0, cam: 0, gas: 0, lamp: 0, dawn: 0, lit: 0, phones: 0, breath: 0, heat: 0, smoke: 0, light: 0, wave: 0, flow: 0, feed: 0, side: 0 }); renderer.shadowMap.autoUpdate = false; renderer.shadowMap.needsUpdate = now !== shKey; shKey = now;
     renderer.render(scene, cam);
   }
   return { render };

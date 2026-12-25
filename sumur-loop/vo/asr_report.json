@@ -1,0 +1,210 @@
+{
+ "h1": [
+  {
+   "file": "h1.11b.wav",
+   "match": 1.0,
+   "sec": 2.4,
+   "heard": "Satu orang turun ke sumur di belakang rumahnya",
+   "mtime": 1798173650.7287579
+  },
+  {
+   "file": "h1.11c.wav",
+   "match": 1.0,
+   "sec": 2.24,
+   "heard": "Satu orang turun ke sumur di belakang rumahnya.",
+   "mtime": 1798173650.7302723
+  },
+  {
+   "file": "h1.11a.wav",
+   "match": 0.949,
+   "sec": 2.88,
+   "heard": "Satu orang kerun kesumur di belakang rumahnya",
+   "mtime": 1798173650.727271
+  }
+ ],
+ "h2": [
+  {
+   "file": "h2.11a.wav",
+   "match": 1.0,
+   "sec": 3.04,
+   "heard": "Pagi itu, 5 orang meninggal.",
+   "mtime": 1798173650.732059
+  },
+  {
+   "file": "h2.11b.wav",
+   "match": 1.0,
+   "sec": 2.24,
+   "heard": "Pagi itu, lima orang meninggal.",
+   "mtime": 1798173650.7333603
+  },
+  {
+   "file": "h2.11c.wav",
+   "match": 1.0,
+   "sec": 2.56,
+   "heard": "Pagi itu, 5 orang meninggal.",
+   "mtime": 1798173650.7350514
+  }
+ ],
+ "q1": [
+  {
+   "file": "q1.11a.wav",
+   "match": 0.941,
+   "sec": 2.08,
+   "heard": "Oh, kok jadi lima orang?",
+   "mtime": 1798173650.7370412
+  }
+ ],
+ "a1": [
+  {
+   "file": "a1.11a.wav",
+   "match": 1.0,
+   "sec": 3.04,
+   "heard": "Dia lemas di dalam, terus teriak minta tolong.",
+   "mtime": 1798173650.7386892
+  }
+ ],
+ "q2": [
+  {
+   "file": "q2.11a.wav",
+   "match": 0.976,
+   "sec": 1.12,
+   "heard": "Terus ada yang ngolongin?",
+   "mtime": 1798173650.7397172
+  }
+ ],
+ "a2": [
+  {
+   "file": "a2.11a.wav",
+   "match": 0.991,
+   "sec": 6.24,
+   "heard": "ada temenya turun langsung pingsan satu lagi turun, pingsan juga",
+   "mtime": 1798173650.74078
+  }
+ ],
+ "a3": [
+  {
+   "file": "a3.11a.wav",
+   "match": 1.0,
+   "sec": 2.72,
+   "heard": "dua orang lagi nyusul, gak ada yang naik lagi",
+   "mtime": 1798173650.7441678
+  }
+ ],
+ "q3": [
+  {
+   "file": "q3.11a.wav",
+   "match": 1.0,
+   "sec": 1.44,
+   "heard": "Emang di bawah ada apa?",
+   "mtime": 1798173650.7450733
+  }
+ ],
+ "a4": [
+  {
+   "file": "a4.11a.wav",
+   "match": 1.0,
+   "sec": 4.0,
+   "heard": "polisi menduga gas beracun mereka lemas karena kurang oksigen",
+   "mtime": 1798173650.7469044
+  }
+ ],
+ "q4": [
+  {
+   "file": "q4.11a.wav",
+   "match": 1.0,
+   "sec": 1.28,
+   "heard": "Nggak ada yang curiga?",
+   "mtime": 1798173650.7477891
+  }
+ ],
+ "a5": [
+  {
+   "file": "a5.11a.wav",
+   "match": 0.97,
+   "sec": 4.16,
+   "heard": "ada orang kanam udah turun setengah jalan, terus balik naik",
+   "mtime": 1798173650.74878
+  }
+ ],
+ "q5": [
+  {
+   "file": "q5.11a.wav",
+   "match": 1.0,
+   "sec": 1.28,
+   "heard": "dia ninggalin mereka",
+   "mtime": 1798173650.751018
+  }
+ ],
+ "a6": [
+  {
+   "file": "a6.11a.wav",
+   "match": 0.926,
+   "sec": 4.64,
+   "heard": "dia menggil warga kurbannya ditarik pake tali dari atas",
+   "mtime": 1798173650.7531648
+  }
+ ],
+ "q8": [
+  {
+   "file": "q8.11a.wav",
+   "match": 1.0,
+   "sec": 1.28,
+   "heard": "Emang sering kejadian?",
+   "mtime": 1798174002.015721
+  }
+ ],
+ "a7": [
+  {
+   "file": "a7.11a.wav",
+   "match": 1.0,
+   "sec": 5.12,
+   "heard": "Data Amerika bilang lebih dari 60 persen korban ruang sempit justru yang mau nolongin.",
+   "mtime": 1798173650.7556627
+  }
+ ],
+ "q6": [
+  {
+   "file": "q6.11a.wav",
+   "match": 1.0,
+   "sec": 1.12,
+   "heard": "Jadi harusnya gimana?",
+   "mtime": 1798173650.7565832
+  }
+ ],
+ "t1": [
+  {
+   "file": "t1.11a.wav",
+   "match": 0.972,
+   "sec": 4.16,
+   "heard": "jangan ikut turun, panggil warga, telefon basarna 115",
+   "mtime": 1798173650.7567801
+  }
+ ],
+ "q7": [
+  {
+   "file": "q7.11a.wav",
+   "match": 1.0,
+   "sec": 1.28,
+   "heard": "kalau dia masih sadar",
+   "mtime": 1798173650.7595193
+  }
+ ],
+ "t2": [
+  {
+   "file": "t2.11a.wav",
+   "match": 0.935,
+   "sec": 3.04,
+   "heard": "Ulurin tali dari atas Lu tetep di atas",
+   "mtime": 1798173650.760996
+  }
+ ],
+ "c1": [
+  {
+   "file": "c1.11a.wav",
+   "match": 1.0,
+   "sec": 2.24,
+   "heard": "Kirim ini ke orang yang punya sumur di rumah",
+   "mtime": 1798173650.762084
+  }
+ ]
+}

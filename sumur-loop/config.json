@@ -1,0 +1,26 @@
+{
+ "name": "lima-orang-satu-sumur",
+ "title": "Dikira aman: Lima orang di satu sumur",
+ "handle": "@ryanhadiii",
+ "format": "loop",
+ "style": "(cerita pelan tapi tegang, serius, ngobrol santai)",
+ "voices": {
+  "q": {
+   "ref": "vo/ref-voice-q.wav",
+   "style": "(penasaran, nada bertanya, ngobrol santai)"
+  }
+ },
+ "music_mute": [
+  "a3"
+ ],
+ "wind": 0.05,
+ "numbers_ok": [
+  "1",
+  "2",
+  "5",
+  "6",
+  "8",
+  "60",
+  "115"
+ ]
+}

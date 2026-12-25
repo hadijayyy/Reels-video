@@ -27,7 +27,7 @@ Butuh Node, ffmpeg, Python 3, dan Playwright + Chromium. Jalankan dari sesi yang
 1. **Riset.** Cari kejadian nyata terbaru di Indonesia. Buka sumber asli untuk tiap klaim: polisi, kementerian, media besar, jurnal. Ringkasan hasil pencarian belum dihitung sebagai bukti. Klaim yang tidak terbukti dibuang. Dugaan tetap ditulis "diduga".
 2. **Script** di `script.json`: `id`, `text` (caption), `say` (ucapan, angka ditulis sebagai kata), `gap` (jeda setelahnya). Langkah pertama harus ber-`id` `t1`. Minta user cek script sebelum lanjut kalau dia ingin ikut menentukan.
 3. **Rencana adegan.** Tabel singkat sebelum koding: kata pemicu, gambar, teks. Satu adegan satu objek utama. Tulis `src/main.js` selagi suara direkam (langkah 5 bisa jalan di background).
-4. **Pakai set yang sudah ada.** `src/world-kit.js` berisi lapangan, rumah + garasi, ruangan tertutup, masjid, ruko, sel darah, plus genset, HP, orang tidur, kipas, kabel, dan gas. Impor itu dulu, tambah benda baru di file yang sama hanya kalau perlu. Contoh pemakaian: `genset-co/src/main.js`.
+4. **Pakai set yang sudah ada.** `src/world-kit.js` berisi lapangan, rumah + garasi, ruangan tertutup, masjid, ruko, sel darah, plus genset, HP, orang tidur, kipas, kabel, dan gas. Impor itu dulu, tambah benda baru di file yang sama hanya kalau perlu. Contoh pemakaian: `genset-co/src/main.js`. Di `src/sets-outdoor.js` ada potongan sumur, motor matic di turunan, kopling mesin dan roda, pantai dengan arus balik, serta orang yang bisa berdiri, duduk, memanjat, dan berenang. Contohnya `sumur-loop/`, `matic-loop/`, `pantai-loop/`.
 5. **`./make.sh`** di background. Satu perintah: merekam semua kalimat sekaligus, mencek transkrip, mengulang yang lemah, mengunci waktu kata, lint, dan membuat `out/draft.mp4` (540p). Kalau dijalankan lagi, hanya kalimat yang berubah yang direkam.
 6. **Cek murah dulu.** `./build.sh check` sampai lint bersih, lalu `./sheet.sh out/sheet.jpg` (beberapa detik) dan lihat gambarnya sendiri.
 7. **Render.** `./build.sh` di background, sekali saja di akhir. Untuk melihat tempo pakai `./build.sh draft`.
@@ -54,7 +54,7 @@ Kalimat pendek, bahasa sehari-hari, sekitar 2,8 sampai 3 kata per detik. Total 6
 
 ### Alternatif: rantai pertanyaan (45-60 detik)
 
-Cocok kalau kasusnya punya misteri. Tiap jawaban memancing pertanyaan baru, dan suara kedua mengucapkan pertanyaan penonton. Penyebabnya baru disebut di tengah, tips singkat menyusul. Semua pertanyaan soal keselamatan harus terjawab. Contoh lengkap: `genset-co-loop/`. Belum ada data retention yang membuktikan pola ini lebih baik.
+Cocok kalau kasusnya punya misteri. Tiap jawaban memancing pertanyaan baru, dan suara kedua mengucapkan pertanyaan penonton. Penyebabnya baru disebut di tengah, tips singkat menyusul. Semua pertanyaan soal keselamatan harus terjawab. Contoh lengkap: `genset-co-loop/`, `sumur-loop/`, `matic-loop/`, `pantai-loop/`. Belum ada data retention yang membuktikan pola ini lebih baik.
 
 - `config.json`: `"format": "loop"` dan `"voices": {"q": {"ref": "vo/ref-voice-q.wav", "style": "(penasaran, nada bertanya)"}}`.
 - `script.json`: tambahkan `"voice": "q"` di baris pertanyaan. Caption-nya otomatis jadi balon chat.
