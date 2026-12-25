@@ -219,10 +219,10 @@
  "a11": [
   {
    "file": "a11.11a.wav",
-   "match": 0.989,
-   "sec": 3.84,
-   "heard": "Diduga ga tahu, motornya ada di titik buta sebelah kiri",
-   "mtime": 1798177323.1750731
+   "match": 1.0,
+   "sec": 4.32,
+   "heard": "Dia diduga gak tahu, motornya ada di titik buta sebelah kiri.",
+   "mtime": 1798178548.7572267
   }
  ],
  "q8": [
