@@ -26,11 +26,11 @@ Butuh Node, ffmpeg, Python 3, dan Playwright + Chromium. Jalankan dari sesi yang
 
 1. **Riset.** Cari kejadian nyata terbaru di Indonesia. Buka sumber asli untuk tiap klaim: polisi, kementerian, media besar, jurnal. Ringkasan hasil pencarian belum dihitung sebagai bukti. Klaim yang tidak terbukti dibuang. Dugaan tetap ditulis "diduga".
 2. **Script** di `script.json`: `id`, `text` (caption), `say` (ucapan, angka ditulis sebagai kata), `gap` (jeda setelahnya). Langkah pertama harus ber-`id` `t1`. Minta user cek script sebelum lanjut kalau dia ingin ikut menentukan.
-3. **Suara.** `$VOX make_vo.py 11`, lalu `$ASR pick_takes.py`. Baris di bawah 0,9 dibuat ulang dengan seed lain (`$VOX make_vo.py 12 h1 k2`) atau diganti katanya. Lalu `$VOX align.py`.
-4. **Rencana adegan.** Tabel singkat sebelum koding: kata pemicu, gambar, teks. Satu adegan satu objek utama.
-5. **Bangun** `src/world.js` (benda 3D) dan `src/main.js` (kamera, teks). `src/engine.js` biasanya tidak perlu disentuh.
-6. **Cek murah dulu.** `./build.sh check` sampai lint bersih, lalu `./sheet.sh out/sheet.jpg` dan lihat gambarnya sendiri.
-7. **Render.** `./build.sh` di background. Di CPU 4 core, video 95 detik butuh beberapa menit.
+3. **Rencana adegan.** Tabel singkat sebelum koding: kata pemicu, gambar, teks. Satu adegan satu objek utama. Tulis `src/main.js` selagi suara direkam (langkah 5 bisa jalan di background).
+4. **Pakai set yang sudah ada.** `src/world-kit.js` berisi lapangan, rumah + garasi, ruangan tertutup, masjid, ruko, sel darah, plus genset, HP, orang tidur, kipas, kabel, dan gas. Impor itu dulu, tambah benda baru di file yang sama hanya kalau perlu. Contoh pemakaian: `genset-co/src/main.js`.
+5. **`./make.sh`** di background. Satu perintah: merekam semua kalimat sekaligus, mencek transkrip, mengulang yang lemah, mengunci waktu kata, lint, dan membuat `out/draft.mp4` (540p). Kalau dijalankan lagi, hanya kalimat yang berubah yang direkam.
+6. **Cek murah dulu.** `./build.sh check` sampai lint bersih, lalu `./sheet.sh out/sheet.jpg` (beberapa detik) dan lihat gambarnya sendiri.
+7. **Render.** `./build.sh` di background, sekali saja di akhir. Untuk melihat tempo pakai `./build.sh draft`.
 8. **Cek hasil.** `./qa.sh`, buka `out/qa.jpg`. Bagian yang salah dirender ulang saja: `./build.sh patch 4.2 5.1`.
 9. **Kirim** MP4 dan `CAPTION.md` (caption, sumber tiap klaim, catatan posting).
 
@@ -74,6 +74,8 @@ Frame pertama tanpa teks besar, potongan pertama lewat 2 detik, tidak ada penand
 
 ## Jebakan
 
+- `world.js` buatan sendiri: pakai `MeshLambertMaterial`, bukan `MeshStandardMaterial`. Untuk benda doff hasilnya mirip dan rendernya jauh lebih ringan di CPU.
+- Kalau `beginFrame` gagal, `render.mjs` otomatis pindah ke cara biasa. Paksa dengan `SLOW=1`.
 - Kamera di dalam ruangan gampang menembus dinding dan hasilnya layar polos. Lint tidak menangkap ini, jadi lihat contact sheet.
 - `render(p)` di `world.js` harus murni dari parameternya. Tanpa `Math.random()`, `Date.now()`, atau state antar frame.
 - Sembunyikan elemen di dalam scene dengan `hide()`, jangan `visibility`.

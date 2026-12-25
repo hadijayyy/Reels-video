@@ -60,7 +60,7 @@ function layout() { const bad = []; for (const { s, e, d } of list) { window.ren
 
 /** Call once, after all beats and scenes. */
 export function start(createWorld) {
-  captions(); const world = createWorld($('#gl'), 1080, 1920), dim = $('#dim');
+  captions(); /* 3D at 720x1280 under full-size text: 2.3x fewer pixels, hard to tell apart on a phone. ?gl=1 for full size */ const gs = +(new URLSearchParams(location.search).get('gl') || 2 / 3), world = createWorld($('#gl'), Math.round(1080 * gs), Math.round(1920 * gs)), dim = $('#dim');
   tl.set({}, {}, DUR); beats.slice(1).forEach(b => snd('cut', b.s, .5));
   window.renderFrame = t => { tl.seek(Math.max(t, .001), false); /* seeking to exactly 0 draws nothing */ ticks.forEach(f => f(t)); let i = beats.length - 1; while (i > 0 && beats[i].s > t + 1e-4) i--;
     const b = beats[i], e = beats[i + 1]?.s ?? DUR, q = 1 - (1 - clamp((t - b.s) / (e - b.s))) ** 1.6, c = b.c0.map((v, n) => lerp(v, b.c1[n], q));

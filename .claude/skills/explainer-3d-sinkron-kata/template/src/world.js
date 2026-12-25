@@ -1,9 +1,9 @@
 // Starter 3D world: night camp with a tent and a charcoal brazier. Replace the objects for your topic.
 // Rule: render(p) is a pure function of p, so any frame can be drawn alone and in any order. Seeded random only.
-// Bigger example with interiors, blood cells and a bathroom: glamping-co/src/world.js
+// Ready-made sets (house, room, mosque, shophouse, blood cells, generator): world-kit.js
 import * as THREE from 'three';
 const lerp = (a, b, k) => a + (b - a) * k, frac = x => x - Math.floor(x), rnd = i => frac(Math.sin(i * 127.1 + 11.7) * 43758.5453);
-const std = (color, o = {}) => new THREE.MeshStandardMaterial({ color, roughness: .85, ...o });
+const std = (color, o = {}) => new THREE.MeshLambertMaterial({ color, ...o });
 export function createWorld(canvas, w, h) {
   const r = new THREE.WebGLRenderer({ canvas, antialias: true, preserveDrawingBuffer: true }); r.setPixelRatio(1); r.setSize(w, h, false);
   r.shadowMap.enabled = true; r.toneMapping = THREE.ACESFilmicToneMapping; r.toneMappingExposure = 1.2;
