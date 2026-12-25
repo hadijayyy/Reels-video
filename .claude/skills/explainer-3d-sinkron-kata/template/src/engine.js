@@ -50,9 +50,11 @@ export function meter(unit, pts, { min = 0, max = Math.max(...pts.map(p => p[1])
 export function steps(at) { const h = $('#hud'); h.innerHTML = '<i><b></b></i>'.repeat(at.length - 1); progress = Math.min(progress ?? 1e9, at[0]); tl.set(h, { visibility: 'visible' }, at[0]).set(h, { visibility: 'hidden' }, at.at(-1)); h.querySelectorAll('b').forEach((e, i) => tl.fromTo(e, { scaleX: 0 }, { scaleX: 1, duration: at[i + 1] - at[i] - .05, ease: 'none' }, at[i])); }
 
 // ---------- captions: 2-4 words, current word in amber ----------
+/** A second speaker's captions get the class v-<voice>, drawn as a speech bubble. */
+const VOICE = Object.fromEntries(META.lines.map(l => [l.id, l.voice]));
 function captions() { const cap = $('#cap'), G = []; let g = []; const flush = () => { if (g.length) G.push(g); g = []; };
   W.forEach(w => { const len = [...g, w].map(x => x.text).join(' ').length; if (g.length && (g[0].line !== w.line || len > 24 || g.length >= 4)) flush(); g.push(w); if (/[.?!,]$/.test(w.text)) flush(); }); flush();
-  G.forEach((a, i) => { const d = document.createElement('div'); d.className = 'g0'; a.forEach((w, j) => { const s = document.createElement('span'), last = j === a.length - 1; s.textContent = w.text.replace(/[.,]$/, ''); d.append(s, last ? '' : ' '); tl.set(s, { className: 'on' }, w.start).set(s, { className: '' }, last ? w.end + .05 : a[j + 1].start); });
+  G.forEach((a, i) => { const d = document.createElement('div'); d.className = 'g0' + (VOICE[a[0].line] ? ' v-' + VOICE[a[0].line] : ''); a.forEach((w, j) => { const s = document.createElement('span'), last = j === a.length - 1; s.textContent = w.text.replace(/[.,]$/, ''); d.append(s, last ? '' : ' '); tl.set(s, { className: 'on' }, w.start).set(s, { className: '' }, last ? w.end + .05 : a[j + 1].start); });
     cap.append(d); tl.set(d, { visibility: 'visible' }, i ? a[0].start : 0).set(d, { visibility: 'hidden' }, Math.min(G[i + 1]?.[0].start ?? DUR, a.at(-1).end + .45)); tl.fromTo(d, { y: 10, scale: .96 }, { y: 0, scale: 1, duration: .12, ease: 'power2.out' }, a[0].start); }); }
 
 /** Text that leaves the frame or runs into the captions, measured near the end of each scene. */

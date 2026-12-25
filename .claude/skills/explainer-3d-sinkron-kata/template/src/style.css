@@ -23,6 +23,8 @@ html,body{background:#000}
 #cap .g0{position:absolute;left:0;right:0;visibility:hidden}
 #cap span{paint-order:stroke fill;-webkit-text-stroke:14px #060a12;text-shadow:0 6px 22px #000c}
 #cap span.on{color:var(--amber)}
+#cap [class*=v-]{left:auto;right:0;width:fit-content;max-width:900px;padding:16px 38px 22px;border-radius:44px 44px 10px 44px;background:#f4f1ea;box-shadow:0 14px 40px #0008}
+#cap [class*=v-] span{-webkit-text-stroke:0;text-shadow:none;color:#4a5360}#cap [class*=v-] span.on{color:#101418}
 .clock{display:inline-block;font-size:62px;padding:10px 34px 14px;border-radius:20px;background:#060a12d9;border:3px solid #ffffff30;font-variant-numeric:tabular-nums;letter-spacing:.01em}
 .row{display:flex;align-items:center;gap:30px;width:800px;margin:0 auto 26px;padding:28px 36px;border-radius:26px;background:#0f1828f2;border:3px solid #ffffff26;font-size:56px;text-align:left}
 .num{flex:none;width:84px;height:84px;border-radius:50%;background:var(--amber);color:#241300;display:grid;place-items:center;font-size:52px;letter-spacing:0}

@@ -38,7 +38,7 @@ for l in json.load(open('script.json')):
             if i2 - i1 == j2 - j1: s, e = sw[j1 + n][1:]  # same count: one spoken word per caption word
             else: s0, e0 = sw[j1][1], sw[j2 - 1][2]; q = (e0 - s0) / (i2 - i1); s, e = s0 + n * q, s0 + (n + 1) * q
             words.append({'text': c, 'start': round(t + s, 3), 'end': round(t + e, 3), 'line': l['id']})
-    lines.append({'id': l['id'], 'start': round(t, 3), 'end': round(t + len(a) / SR, 3), 'take': f}); out += [a, np.zeros(int(l['gap'] * SR), 'float32')]; t += len(a) / SR + l['gap']
+    lines.append({'id': l['id'], 'voice': l.get('voice'), 'start': round(t, 3), 'end': round(t + len(a) / SR, 3), 'take': f}); out += [a, np.zeros(int(l['gap'] * SR), 'float32')]; t += len(a) / SR + l['gap']
 w = np.concatenate(out); sf.write('vo/vo.wav', w, SR)
 json.dump({'duration': round(len(w) / SR, 3), 'lines': lines, 'words': words}, open('audio_meta.json', 'w'), indent=1, ensure_ascii=False)
 print('durasi', round(len(w) / SR, 2), '| kata', len(words), '| kata/dtk', round(len(words) / (len(w) / SR), 2), '| jeda dipotong', round(trimmed, 1), 'dtk')

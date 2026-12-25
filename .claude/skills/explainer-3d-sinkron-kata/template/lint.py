@@ -10,7 +10,10 @@ if b[1] > 2: bad.append(f'potongan pertama baru di {b[1]:.1f} dtk (maks 2)')
 if c['firstBig'] is None or c['firstBig'] > .2: bad.append(f"teks besar pertama di {c['firstBig'] if c['firstBig'] is not None else '-'} dtk, pakai hold() supaya ada di frame pertama")
 if c['progress'] is None or c['progress'] > 5: bad.append('penanda progres (meter/steps) harus muncul sebelum detik ke-5')
 t1 = next((l['start'] for l in m['lines'] if l['id'] == 't1'), None)
-if t1 is None: bad.append('langkah pertama harus punya id "t1"')
+if cfg.get('format') == 'loop':  # a chain of questions: the tips may come late, but the viewer's voice must keep asking
+    q = [0] + [l['start'] for l in m['lines'] if l.get('voice')]; bad += [f'{y - x:.1f} dtk tanpa pertanyaan baru di {x:.0f}' for x, y in zip(q, q[1:]) if y - x > 9]
+    if len(q) < 5: bad.append('format loop butuh minimal 4 pertanyaan')
+elif t1 is None: bad.append('langkah pertama harus punya id "t1"')
 elif t1 > 30: bad.append(f'langkah pertama baru di {t1:.0f} dtk (maks 30)')
 said = ' '.join(w['text'] for w in W); num = lambda s: {n.strip('.') for n in re.findall(r'\d[\d.]*', s)}
 bad += [f'angka di layar tidak diucapkan: {n}' for n in sorted(num(c['text']) - num(said) - set(cfg['numbers_ok']))]

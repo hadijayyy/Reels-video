@@ -7,7 +7,9 @@ import soundfile as sf, torch
 torch.set_num_threads(os.cpu_count() or 4); T0 = time.time(); log = lambda *a: print(f'[{time.time() - T0:.0f}s]', *a, flush=True)
 if not hasattr(torch.jit, 'script'): torch.jit.script = lambda f=None, *a, **k: f  # removed in recent torch, still used by voxcpm
 os.makedirs('vo/takes', exist_ok=True); IDX = 'vo/takes/index.json'; idx = json.load(open(IDX)) if os.path.exists(IDX) else {}
-args = sys.argv[1:]; L = json.load(open('script.json')); style = json.load(open('config.json'))['style']; say = {l['id']: style + l.get('say', l['text']) for l in L}
+args = sys.argv[1:]; L = json.load(open('script.json')); C = json.load(open('config.json'))
+# a second speaker: "voices": {"q": {"ref": "vo/ref-voice-q.wav", "style": "(...)"}} in config.json, "voice": "q" on its lines
+V = {None: {'ref': 'vo/ref-voice.wav', 'style': C['style']}, **C.get('voices', {})}; who = {l['id']: V[l.get('voice')] for l in L}; say = {l['id']: who[l['id']]['style'] + l.get('say', l['text']) for l in L}
 for l in L:  # takes of an older wording are useless
     for f in glob.glob(f"vo/takes/{l['id']}.*.wav"):
         if idx.get(os.path.basename(f), say[l['id']]) != say[l['id']]: os.remove(f)
@@ -29,9 +31,9 @@ if args[:1] == ['design']:
 def record(ids, seed, takes):
     global REF
     import voxbatch
-    if M is None: load(); REF = M.tts_model._encode_wav('vo/ref-voice.wav')
+    if M is None: load(); REF = {v['ref']: M.tts_model._encode_wav(v['ref']) for v in V.values()}
     rows = [(i, k) for i in ids for k in range(takes(i))]; log(len(rows), 'take, seed', seed)
-    for (i, k), w in zip(rows, voxbatch.speak(M.tts_model, [say[i] for i, _ in rows], REF, seed)):
+    for (i, k), w in zip(rows, voxbatch.speak(M.tts_model, [(say[i], REF[who[i]['ref']]) for i, _ in rows], seed)):
         if w is None: log('dibuang, tidak berhenti:', i); continue
         f = f"{i}.{seed}{'abc'[k]}.wav"; sf.write('vo/takes/' + f, w, M.tts_model.sample_rate); idx[f] = say[i]
     json.dump(idx, open(IDX, 'w')); log('suara jadi')
