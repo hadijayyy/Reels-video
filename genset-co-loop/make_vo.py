@@ -31,7 +31,9 @@ if args[:1] == ['design']:
 def record(ids, seed, takes):
     global REF
     import voxbatch
-    if M is None: load(); REF = {v['ref']: M.tts_model._encode_wav(v['ref']) for v in V.values()}
+    if M is None:
+        load()
+        with torch.inference_mode(): REF = {v['ref']: M.tts_model._encode_wav(v['ref']) for v in V.values()}  # without this, gradients fill the RAM
     rows = [(i, k) for i in ids for k in range(takes(i))]; log(len(rows), 'take, seed', seed)
     for (i, k), w in zip(rows, voxbatch.speak(M.tts_model, [(say[i], REF[who[i]['ref']]) for i, _ in rows], seed)):
         if w is None: log('dibuang, tidak berhenti:', i); continue

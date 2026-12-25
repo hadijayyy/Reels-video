@@ -52,6 +52,15 @@ Jangan jalankan VoxCPM2 bersamaan dengan proses torch lain atau render. CPU-nya 
 
 Kalimat pendek, bahasa sehari-hari, sekitar 2,8 sampai 3 kata per detik. Total 60 sampai 80 detik lebih aman daripada 95.
 
+### Alternatif: rantai pertanyaan (45-60 detik)
+
+Cocok kalau kasusnya punya misteri. Tiap jawaban memancing pertanyaan baru, dan suara kedua mengucapkan pertanyaan penonton. Penyebabnya baru disebut di tengah, tips singkat menyusul. Semua pertanyaan soal keselamatan harus terjawab. Contoh lengkap: `genset-co-loop/`. Belum ada data retention yang membuktikan pola ini lebih baik.
+
+- `config.json`: `"format": "loop"` dan `"voices": {"q": {"ref": "vo/ref-voice-q.wav", "style": "(penasaran, nada bertanya)"}}`.
+- `script.json`: tambahkan `"voice": "q"` di baris pertanyaan. Caption-nya otomatis jadi balon chat.
+- Lint menolak jarak antar pertanyaan di atas 9 detik. Aturan langkah pertama `t1` tidak dicek di format ini.
+- Kalimat tanya satu atau dua kata sering salah baca. Pakai minimal dua kata yang jelas, misalnya "Mesinnya apa?".
+
 ## API engine
 
 ```js

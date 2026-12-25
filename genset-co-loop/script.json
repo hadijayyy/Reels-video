@@ -1,9 +1,9 @@
 [
  {
   "id": "h1",
-  "text": "Lima remaja numpang ngecas HP di masjid.",
-  "say": "Lima remaja numpang ngecas ha pe di masjid.",
-  "gap": 0.12
+  "text": "Lima remaja lagi ngecas HP di masjid.",
+  "gap": 0.12,
+  "say": "Lima remaja lagi ngecas ha pe di masjid."
  },
  {
   "id": "h2",
@@ -56,18 +56,18 @@
  },
  {
   "id": "q5",
-  "text": "Mesin apa?",
+  "text": "Mesinnya apa?",
   "voice": "q",
   "gap": 0.22
  },
  {
   "id": "a5",
-  "text": "Genset. Dipakai buat ngecas, karena lagi mati lampu.",
+  "text": "Mesin genset. Dipakai buat ngecas, karena lagi mati lampu.",
   "gap": 0.26
  },
  {
   "id": "q6",
-  "text": "Emang genset bisa bikin meninggal?",
+  "text": "Genset bisa bikin meninggal?",
   "voice": "q",
   "gap": 0.2
  },
@@ -88,10 +88,15 @@
   "gap": 0.2
  },
  {
+  "id": "t0",
+  "text": "Itu nggak cukup.",
+  "gap": 0.18
+ },
+ {
   "id": "t1",
-  "text": "Nggak cukup. Genset cuma boleh nyala di luar, minimal 6 meter dari pintu dan jendela.",
-  "say": "Nggak cukup. Genset cuma boleh nyala di luar, minimal enam meter dari pintu dan jendela.",
-  "gap": 0.22
+  "text": "Genset cuma boleh nyala di luar, minimal 6 meter dari pintu dan jendela.",
+  "gap": 0.22,
+  "say": "Genset cuma boleh nyala di luar, minimal enam meter dari pintu dan jendela."
  },
  {
   "id": "q8",
