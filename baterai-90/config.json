@@ -1,0 +1,33 @@
+{
+ "name": "apinya-di-lantai-satu",
+ "title": "Dikira aman: Apinya di lantai satu",
+ "handle": "@ryanhadiii",
+ "format": "loop",
+ "style": "(cerita pelan tapi tegang, serius, ngobrol santai)",
+ "voices": {
+  "q": {
+   "ref": "vo/ref-voice-q.wav",
+   "style": "(penasaran, nada bertanya, ngobrol santai)"
+  }
+ },
+ "music_mute": [
+  "a2"
+ ],
+ "wind": 0.05,
+ "numbers_ok": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "9",
+  "22",
+  "30",
+  "113",
+  "2025",
+  "2026",
+  "01.12"
+ ],
+ "question_gap": 13
+}

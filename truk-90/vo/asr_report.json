@@ -1,0 +1,318 @@
+{
+ "h1": [
+  {
+   "file": "h1.11a.wav",
+   "match": 1.0,
+   "sec": 3.36,
+   "heard": "Lampu Merah, lo berhenti di sebelah kiri truk",
+   "mtime": 1798177323.1321976
+  },
+  {
+   "file": "h1.11b.wav",
+   "match": 1.0,
+   "sec": 3.36,
+   "heard": "Lampu merah, lo berhenti di sebelah kiri truk",
+   "mtime": 1798177323.13438
+  },
+  {
+   "file": "h1.11c.wav",
+   "match": 1.0,
+   "sec": 3.36,
+   "heard": "Lampu Merah, lo berhenti di sebelah kiri truk",
+   "mtime": 1798177323.1360612
+  }
+ ],
+ "h2": [
+  {
+   "file": "h2.11b.wav",
+   "match": 0.988,
+   "sec": 3.36,
+   "heard": "lo diem, nggak nyalip, tapi sopirnya bisa nggak tau lo ada",
+   "mtime": 1798177323.140239
+  },
+  {
+   "file": "h2.11a.wav",
+   "match": 0.977,
+   "sec": 3.84,
+   "heard": "lo diam, enggak nyalip tapi sopirnya bisa enggak tahu lo ada",
+   "mtime": 1798177323.1378083
+  },
+  {
+   "file": "h2.11c.wav",
+   "match": 0.941,
+   "sec": 3.52,
+   "heard": "Lu diem, gak nyalip, tapi sopirnya bisa gak tau lu ada.",
+   "mtime": 1798177323.14197
+  }
+ ],
+ "q1": [
+  {
+   "file": "q1.11a.wav",
+   "match": 1.0,
+   "sec": 2.4,
+   "heard": "Masa segede gue ngga kelihatan",
+   "mtime": 1798177323.1431987
+  }
+ ],
+ "h3": [
+  {
+   "file": "h3.11a.wav",
+   "match": 0.943,
+   "sec": 4.64,
+   "heard": "Bisa, ada yang ngeceknya cuma butuh 1 detik, nanti gue kasih tau caranya",
+   "mtime": 1798177323.1453583
+  }
+ ],
+ "a1": [
+  {
+   "file": "a1.11a.wav",
+   "match": 1.0,
+   "sec": 4.64,
+   "heard": "Sekarang naik dulu ke Kursi Sopirnya, dari kaca depan, jalanannya kosong kan",
+   "mtime": 1798177323.1481102
+  }
+ ],
+ "q2": [
+  {
+   "file": "q2.11a.wav",
+   "match": 1.0,
+   "sec": 1.44,
+   "heard": "iya kosong banget",
+   "mtime": 1798177323.14925
+  }
+ ],
+ "a2": [
+  {
+   "file": "a2.11a.wav",
+   "match": 0.912,
+   "sec": 1.92,
+   "heard": "padahal di depan bumper ini ada 2 motor",
+   "mtime": 1798177323.150431
+  }
+ ],
+ "q3": [
+  {
+   "file": "q3.11a.wav",
+   "match": 1.0,
+   "sec": 1.6,
+   "heard": "lah dari mana munculnya",
+   "mtime": 1798177323.1513503
+  }
+ ],
+ "a3": [
+  {
+   "file": "a3.11a.wav",
+   "match": 0.973,
+   "sec": 5.28,
+   "heard": "Dari tadi di situ, kursinya tinggi, jadi yang map di depan ketutup bisa sampai 6 meter.",
+   "mtime": 1798177323.1534579
+  }
+ ],
+ "a4": [
+  {
+   "file": "a4.11a.wav",
+   "match": 1.0,
+   "sec": 7.84,
+   "heard": "sekarang tebak di sekeliling truk ini ada 6 motor sopirnya bisa lihat berapa",
+   "mtime": 1798177323.1566405
+  }
+ ],
+ "q4": [
+  {
+   "file": "q4.11a.wav",
+   "match": 0.955,
+   "sec": 1.28,
+   "heard": "paling gas tengahnya lah",
+   "mtime": 1798177323.1574507
+  }
+ ],
+ "a5": [
+  {
+   "file": "a5.11a.wav",
+   "match": 0.966,
+   "sec": 4.0,
+   "heard": "Satu, cuman yang agak jauh di belakang, yang masuk spyon.",
+   "mtime": 1798177323.159108
+  }
+ ],
+ "a6": [
+  {
+   "file": "a6.11a.wav",
+   "match": 1.0,
+   "sec": 6.4,
+   "heard": "5 lainnya di titik buta, depan, belakang, kanan, dan yang paling luas, kiri",
+   "mtime": 1798177323.1616204
+  }
+ ],
+ "q5": [
+  {
+   "file": "q5.11a.wav",
+   "match": 1.0,
+   "sec": 1.6,
+   "heard": "Kenapa yang kiri paling luas?",
+   "mtime": 1798177323.1626859
+  }
+ ],
+ "a7": [
+  {
+   "file": "a7.11a.wav",
+   "match": 1.0,
+   "sec": 5.28,
+   "heard": "karena sopirnya duduk di kanan kata instruktur keselamatan bisa belasan meter",
+   "mtime": 1798177323.1650722
+  }
+ ],
+ "q6": [
+  {
+   "file": "q6.11a.wav",
+   "match": 1.0,
+   "sec": 1.44,
+   "heard": "Emang udah pernah kejadian",
+   "mtime": 1798177323.1658986
+  }
+ ],
+ "a8": [
+  {
+   "file": "a8.11a.wav",
+   "match": 0.994,
+   "sec": 6.4,
+   "heard": "Juni 2026. Lampu merah cengkareng. Sorang ayah boncengin anak perempuannya.",
+   "mtime": 1798177323.1683512
+  }
+ ],
+ "q6b": [
+  {
+   "file": "q6b.11a.wav",
+   "match": 0.971,
+   "sec": 1.12,
+   "heard": "motornya lagi nylip",
+   "mtime": 1798177667.2537382
+  }
+ ],
+ "a9": [
+  {
+   "file": "a9.11a.wav",
+   "match": 0.959,
+   "sec": 5.28,
+   "heard": "Mereka berhenti di kiri truk container. Lampunya hijau, dua-duanya jalan.",
+   "mtime": 1798177667.256052
+  }
+ ],
+ "a10": [
+  {
+   "file": "a10.11a.wav",
+   "match": 1.0,
+   "sec": 4.32,
+   "heard": "Sisi truknya nyenggol, anaknya jatuh dan meninggal di tempat.",
+   "mtime": 1798177323.1724029
+  }
+ ],
+ "q7": [
+  {
+   "file": "q7.11a.wav",
+   "match": 0.976,
+   "sec": 1.28,
+   "heard": "Emang sopirnya nggak liat?",
+   "mtime": 1798177323.1732938
+  }
+ ],
+ "a11": [
+  {
+   "file": "a11.11a.wav",
+   "match": 0.989,
+   "sec": 3.84,
+   "heard": "Diduga ga tahu, motornya ada di titik buta sebelah kiri",
+   "mtime": 1798177323.1750731
+  }
+ ],
+ "q8": [
+  {
+   "file": "q8.11a.wav",
+   "match": 1.0,
+   "sec": 1.6,
+   "heard": "terus cara ngeceknya gimana",
+   "mtime": 1798177323.1762056
+  }
+ ],
+ "a12": [
+  {
+   "file": "a12.11a.wav",
+   "match": 0.927,
+   "sec": 5.92,
+   "heard": "cari spionnya kalo lu ga bisa liat muka sopirnya dia juga ga bisa liat lo",
+   "mtime": 1798177323.1785169
+  }
+ ],
+ "q9": [
+  {
+   "file": "q9.11a.wav",
+   "match": 0.949,
+   "sec": 1.6,
+   "heard": "Kalo udah terlanjur disampingnya",
+   "mtime": 1798177323.179509
+  }
+ ],
+ "a13": [
+  {
+   "file": "a13.11a.wav",
+   "match": 0.98,
+   "sec": 7.04,
+   "heard": "Jangan nunggu disitu, pindah ke belakangnya sisain jarak, pasti jauh biarin dia jalan duluan",
+   "mtime": 1798177323.1823678
+  }
+ ],
+ "q10": [
+  {
+   "file": "q10.11a.wav",
+   "match": 0.936,
+   "sec": 1.44,
+   "heard": "kalau truknya mau belakiri",
+   "mtime": 1798177323.1832452
+  }
+ ],
+ "a14": [
+  {
+   "file": "a14.11a.wav",
+   "match": 1.0,
+   "sec": 5.12,
+   "heard": "Ini jebakannya, truk ambil kanan dulu, jadi celah dikirinya kelihatan lebar.",
+   "mtime": 1798177323.1851988
+  }
+ ],
+ "a15": [
+  {
+   "file": "a15.11a.wav",
+   "match": 1.0,
+   "sec": 4.16,
+   "heard": "Begitu belok, badannya motong ke dalam, celahnya hilang.",
+   "mtime": 1798177323.1868365
+  }
+ ],
+ "q11": [
+  {
+   "file": "q11.11a.wav",
+   "match": 1.0,
+   "sec": 1.12,
+   "heard": "Kalau gue mau nyalip",
+   "mtime": 1798177323.1875696
+  }
+ ],
+ "a16": [
+  {
+   "file": "a16.11a.wav",
+   "match": 1.0,
+   "sec": 6.88,
+   "heard": "lewat kanan, klakson dan sein dulu begitu aman, langsung menjauh jangan mepet di depannya",
+   "mtime": 1798177323.190058
+  }
+ ],
+ "c1": [
+  {
+   "file": "c1.11a.wav",
+   "match": 0.985,
+   "sec": 5.12,
+   "heard": "Kirim ini ke temen yang suka nyalip di samping truk, satu detik lihat spion, itu aja",
+   "mtime": 1798177323.1920292
+  }
+ ]
+}

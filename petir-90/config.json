@@ -1,0 +1,29 @@
+{
+ "name": "dua-orang-satu-pohon",
+ "title": "Dikira aman: Dua orang, satu pohon",
+ "handle": "@ryanhadiii",
+ "format": "loop",
+ "style": "(cerita pelan tapi tegang, serius, ngobrol santai)",
+ "voices": {
+  "q": {
+   "ref": "vo/ref-voice-q.wav",
+   "style": "(penasaran, nada bertanya, ngobrol santai)"
+  }
+ },
+ "music_mute": [
+  "a14"
+ ],
+ "wind": 0.05,
+ "numbers_ok": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "10",
+  "30",
+  "119",
+  "2026",
+  "5"
+ ],
+ "question_gap": 12
+}

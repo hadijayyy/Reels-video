@@ -1,0 +1,1893 @@
+{
+ "duration": 102.935,
+ "lines": [
+  {
+   "id": "h1",
+   "voice": null,
+   "start": 0.0,
+   "end": 1.919,
+   "take": "h1.11a.wav"
+  },
+  {
+   "id": "h2",
+   "voice": null,
+   "start": 2.059,
+   "end": 4.08,
+   "take": "h2.11a.wav"
+  },
+  {
+   "id": "q1",
+   "voice": "q",
+   "start": 4.28,
+   "end": 5.666,
+   "take": "q1.11a.wav"
+  },
+  {
+   "id": "a1",
+   "voice": null,
+   "start": 5.846,
+   "end": 11.545,
+   "take": "a1.11a.wav"
+  },
+  {
+   "id": "a2",
+   "voice": null,
+   "start": 11.705,
+   "end": 14.485,
+   "take": "a2.12b.wav"
+  },
+  {
+   "id": "q2",
+   "voice": "q",
+   "start": 14.705,
+   "end": 15.895,
+   "take": "q2.11a.wav"
+  },
+  {
+   "id": "a3",
+   "voice": null,
+   "start": 16.075,
+   "end": 18.434,
+   "take": "a3.11a.wav"
+  },
+  {
+   "id": "a4",
+   "voice": null,
+   "start": 18.574,
+   "end": 22.097,
+   "take": "a4.11a.wav"
+  },
+  {
+   "id": "q3",
+   "voice": "q",
+   "start": 22.317,
+   "end": 23.911,
+   "take": "q3.11a.wav"
+  },
+  {
+   "id": "a5",
+   "voice": null,
+   "start": 24.091,
+   "end": 28.861,
+   "take": "a5.11a.wav"
+  },
+  {
+   "id": "q4",
+   "voice": "q",
+   "start": 29.081,
+   "end": 30.336,
+   "take": "q4.11a.wav"
+  },
+  {
+   "id": "a6",
+   "voice": null,
+   "start": 30.536,
+   "end": 34.826,
+   "take": "a6.11a.wav"
+  },
+  {
+   "id": "q5",
+   "voice": "q",
+   "start": 35.046,
+   "end": 36.239,
+   "take": "q5.12a.wav"
+  },
+  {
+   "id": "a7",
+   "voice": null,
+   "start": 36.419,
+   "end": 39.779,
+   "take": "a7.11a.wav"
+  },
+  {
+   "id": "q6",
+   "voice": "q",
+   "start": 40.079,
+   "end": 41.957,
+   "take": "q6.11a.wav"
+  },
+  {
+   "id": "a8",
+   "voice": null,
+   "start": 42.197,
+   "end": 48.159,
+   "take": "a8.11a.wav"
+  },
+  {
+   "id": "q7",
+   "voice": "q",
+   "start": 48.379,
+   "end": 49.534,
+   "take": "q7.11a.wav"
+  },
+  {
+   "id": "a9",
+   "voice": null,
+   "start": 49.714,
+   "end": 54.279,
+   "take": "a9.11a.wav"
+  },
+  {
+   "id": "q8",
+   "voice": "q",
+   "start": 54.499,
+   "end": 55.863,
+   "take": "q8.11a.wav"
+  },
+  {
+   "id": "a10",
+   "voice": null,
+   "start": 56.043,
+   "end": 60.672,
+   "take": "a10.11a.wav"
+  },
+  {
+   "id": "q9",
+   "voice": "q",
+   "start": 60.892,
+   "end": 62.312,
+   "take": "q9.11a.wav"
+  },
+  {
+   "id": "a11",
+   "voice": null,
+   "start": 62.492,
+   "end": 66.205,
+   "take": "a11.11a.wav"
+  },
+  {
+   "id": "a12",
+   "voice": null,
+   "start": 66.405,
+   "end": 72.54,
+   "take": "a12.11a.wav"
+  },
+  {
+   "id": "q9b",
+   "voice": "q",
+   "start": 72.74,
+   "end": 74.088,
+   "take": "q9b.11a.wav"
+  },
+  {
+   "id": "a13",
+   "voice": null,
+   "start": 74.268,
+   "end": 79.312,
+   "take": "a13.11a.wav"
+  },
+  {
+   "id": "q10",
+   "voice": "q",
+   "start": 79.552,
+   "end": 80.994,
+   "take": "q10.11a.wav"
+  },
+  {
+   "id": "a14",
+   "voice": null,
+   "start": 81.174,
+   "end": 85.344,
+   "take": "a14.11a.wav"
+  },
+  {
+   "id": "q11",
+   "voice": "q",
+   "start": 85.584,
+   "end": 86.87,
+   "take": "q11.11a.wav"
+  },
+  {
+   "id": "a15",
+   "voice": null,
+   "start": 87.05,
+   "end": 90.903,
+   "take": "a15.11a.wav"
+  },
+  {
+   "id": "q12",
+   "voice": "q",
+   "start": 91.123,
+   "end": 92.972,
+   "take": "q12.11a.wav"
+  },
+  {
+   "id": "a16",
+   "voice": null,
+   "start": 93.152,
+   "end": 99.639,
+   "take": "a16.11a.wav"
+  },
+  {
+   "id": "c1",
+   "voice": null,
+   "start": 99.919,
+   "end": 102.935,
+   "take": "c1.11a.wav"
+  }
+ ],
+ "words": [
+  {
+   "text": "Dua",
+   "start": 0.04,
+   "end": 0.182,
+   "line": "h1"
+  },
+  {
+   "text": "orang",
+   "start": 0.222,
+   "end": 0.404,
+   "line": "h1"
+  },
+  {
+   "text": "neduh",
+   "start": 0.424,
+   "end": 0.707,
+   "line": "h1"
+  },
+  {
+   "text": "di",
+   "start": 0.788,
+   "end": 0.869,
+   "line": "h1"
+  },
+  {
+   "text": "bawah",
+   "start": 0.909,
+   "end": 1.071,
+   "line": "h1"
+  },
+  {
+   "text": "pohon",
+   "start": 1.132,
+   "end": 1.354,
+   "line": "h1"
+  },
+  {
+   "text": "yang",
+   "start": 1.395,
+   "end": 1.496,
+   "line": "h1"
+  },
+  {
+   "text": "sama.",
+   "start": 1.536,
+   "end": 1.799,
+   "line": "h1"
+  },
+  {
+   "text": "Petir",
+   "start": 2.079,
+   "end": 2.341,
+   "line": "h2"
+  },
+  {
+   "text": "nyambar.",
+   "start": 2.361,
+   "end": 2.723,
+   "line": "h2"
+  },
+  {
+   "text": "Cuma",
+   "start": 3.073,
+   "end": 3.234,
+   "line": "h2"
+  },
+  {
+   "text": "satu",
+   "start": 3.315,
+   "end": 3.536,
+   "line": "h2"
+  },
+  {
+   "text": "yang",
+   "start": 3.577,
+   "end": 3.698,
+   "line": "h2"
+  },
+  {
+   "text": "selamat.",
+   "start": 3.718,
+   "end": 4.06,
+   "line": "h2"
+  },
+  {
+   "text": "Kok",
+   "start": 4.321,
+   "end": 4.544,
+   "line": "q1"
+  },
+  {
+   "text": "bisa",
+   "start": 4.814,
+   "end": 5.017,
+   "line": "q1"
+  },
+  {
+   "text": "beda",
+   "start": 5.077,
+   "end": 5.26,
+   "line": "q1"
+  },
+  {
+   "text": "nasib?",
+   "start": 5.321,
+   "end": 5.645,
+   "line": "q1"
+  },
+  {
+   "text": "Jembrana,",
+   "start": 5.906,
+   "end": 6.427,
+   "line": "a1"
+  },
+  {
+   "text": "Bali,",
+   "start": 6.697,
+   "end": 7.037,
+   "line": "a1"
+  },
+  {
+   "text": "10",
+   "start": 7.307,
+   "end": 7.708,
+   "line": "a1"
+  },
+  {
+   "text": "Desember",
+   "start": 7.748,
+   "end": 8.169,
+   "line": "a1"
+  },
+  {
+   "text": "2026.",
+   "start": 8.249,
+   "end": 9.171,
+   "line": "a1"
+  },
+  {
+   "text": "Dua",
+   "start": 9.521,
+   "end": 9.701,
+   "line": "a1"
+  },
+  {
+   "text": "buruh",
+   "start": 9.802,
+   "end": 10.042,
+   "line": "a1"
+  },
+  {
+   "text": "lagi",
+   "start": 10.082,
+   "end": 10.283,
+   "line": "a1"
+  },
+  {
+   "text": "ngusir",
+   "start": 10.323,
+   "end": 10.683,
+   "line": "a1"
+  },
+  {
+   "text": "burung",
+   "start": 10.763,
+   "end": 11.024,
+   "line": "a1"
+  },
+  {
+   "text": "di",
+   "start": 11.044,
+   "end": 11.104,
+   "line": "a1"
+  },
+  {
+   "text": "sawah.",
+   "start": 11.164,
+   "end": 11.505,
+   "line": "a1"
+  },
+  {
+   "text": "Gerimis",
+   "start": 11.765,
+   "end": 12.127,
+   "line": "a2"
+  },
+  {
+   "text": "turun.",
+   "start": 12.187,
+   "end": 12.468,
+   "line": "a2"
+  },
+  {
+   "text": "Mereka",
+   "start": 12.818,
+   "end": 13.099,
+   "line": "a2"
+  },
+  {
+   "text": "neduh",
+   "start": 13.16,
+   "end": 13.401,
+   "line": "a2"
+  },
+  {
+   "text": "di",
+   "start": 13.441,
+   "end": 13.521,
+   "line": "a2"
+  },
+  {
+   "text": "bawah",
+   "start": 13.561,
+   "end": 13.802,
+   "line": "a2"
+  },
+  {
+   "text": "pohon",
+   "start": 13.843,
+   "end": 14.084,
+   "line": "a2"
+  },
+  {
+   "text": "mangga.",
+   "start": 14.124,
+   "end": 14.405,
+   "line": "a2"
+  },
+  {
+   "text": "Wajar",
+   "start": 14.726,
+   "end": 14.988,
+   "line": "q2"
+  },
+  {
+   "text": "dong,",
+   "start": 15.048,
+   "end": 15.25,
+   "line": "q2"
+  },
+  {
+   "text": "kan",
+   "start": 15.391,
+   "end": 15.492,
+   "line": "q2"
+  },
+  {
+   "text": "hujan?",
+   "start": 15.513,
+   "end": 15.775,
+   "line": "q2"
+  },
+  {
+   "text": "Wajar.",
+   "start": 16.095,
+   "end": 16.417,
+   "line": "a3"
+  },
+  {
+   "text": "Tapi",
+   "start": 16.767,
+   "end": 16.947,
+   "line": "a3"
+  },
+  {
+   "text": "petir",
+   "start": 17.008,
+   "end": 17.229,
+   "line": "a3"
+  },
+  {
+   "text": "gampang",
+   "start": 17.289,
+   "end": 17.57,
+   "line": "a3"
+  },
+  {
+   "text": "nyambar",
+   "start": 17.57,
+   "end": 17.852,
+   "line": "a3"
+  },
+  {
+   "text": "yang",
+   "start": 17.892,
+   "end": 18.013,
+   "line": "a3"
+  },
+  {
+   "text": "tinggi.",
+   "start": 18.053,
+   "end": 18.314,
+   "line": "a3"
+  },
+  {
+   "text": "Listriknya",
+   "start": 18.594,
+   "end": 19.036,
+   "line": "a4"
+  },
+  {
+   "text": "turun",
+   "start": 19.096,
+   "end": 19.297,
+   "line": "a4"
+  },
+  {
+   "text": "lewat",
+   "start": 19.337,
+   "end": 19.518,
+   "line": "a4"
+  },
+  {
+   "text": "batang,",
+   "start": 19.558,
+   "end": 19.94,
+   "line": "a4"
+  },
+  {
+   "text": "terus",
+   "start": 20.21,
+   "end": 20.39,
+   "line": "a4"
+  },
+  {
+   "text": "bisa",
+   "start": 20.471,
+   "end": 20.652,
+   "line": "a4"
+  },
+  {
+   "text": "lompat",
+   "start": 20.712,
+   "end": 20.993,
+   "line": "a4"
+  },
+  {
+   "text": "ke",
+   "start": 21.053,
+   "end": 21.113,
+   "line": "a4"
+  },
+  {
+   "text": "orang",
+   "start": 21.214,
+   "end": 21.395,
+   "line": "a4"
+  },
+  {
+   "text": "di",
+   "start": 21.435,
+   "end": 21.495,
+   "line": "a4"
+  },
+  {
+   "text": "dekatnya.",
+   "start": 21.535,
+   "end": 21.977,
+   "line": "a4"
+  },
+  {
+   "text": "Berarti",
+   "start": 22.337,
+   "end": 22.579,
+   "line": "q3"
+  },
+  {
+   "text": "yang",
+   "start": 22.62,
+   "end": 22.721,
+   "line": "q3"
+  },
+  {
+   "text": "satu",
+   "start": 22.721,
+   "end": 22.922,
+   "line": "q3"
+  },
+  {
+   "text": "lagi",
+   "start": 22.943,
+   "end": 23.104,
+   "line": "q3"
+  },
+  {
+   "text": "jauh",
+   "start": 23.165,
+   "end": 23.367,
+   "line": "q3"
+  },
+  {
+   "text": "dari",
+   "start": 23.387,
+   "end": 23.548,
+   "line": "q3"
+  },
+  {
+   "text": "situ?",
+   "start": 23.589,
+   "end": 23.831,
+   "line": "q3"
+  },
+  {
+   "text": "Cuma",
+   "start": 24.111,
+   "end": 24.292,
+   "line": "a5"
+  },
+  {
+   "text": "sekitar",
+   "start": 24.352,
+   "end": 24.653,
+   "line": "a5"
+  },
+  {
+   "text": "dua",
+   "start": 24.713,
+   "end": 24.833,
+   "line": "a5"
+  },
+  {
+   "text": "meter.",
+   "start": 24.893,
+   "end": 25.194,
+   "line": "a5"
+  },
+  {
+   "text": "Dia",
+   "start": 25.544,
+   "end": 25.664,
+   "line": "a5"
+  },
+  {
+   "text": "selamat,",
+   "start": 25.724,
+   "end": 26.125,
+   "line": "a5"
+  },
+  {
+   "text": "tapi",
+   "start": 26.326,
+   "end": 26.526,
+   "line": "a5"
+  },
+  {
+   "text": "kepalanya",
+   "start": 26.586,
+   "end": 26.987,
+   "line": "a5"
+  },
+  {
+   "text": "pusing,",
+   "start": 27.047,
+   "end": 27.428,
+   "line": "a5"
+  },
+  {
+   "text": "dan",
+   "start": 27.698,
+   "end": 27.858,
+   "line": "a5"
+  },
+  {
+   "text": "kaki",
+   "start": 27.939,
+   "end": 28.119,
+   "line": "a5"
+  },
+  {
+   "text": "kirinya",
+   "start": 28.179,
+   "end": 28.46,
+   "line": "a5"
+  },
+  {
+   "text": "sakit.",
+   "start": 28.52,
+   "end": 28.841,
+   "line": "a5"
+  },
+  {
+   "text": "Kenapa",
+   "start": 29.101,
+   "end": 29.466,
+   "line": "q4"
+  },
+  {
+   "text": "malah",
+   "start": 29.527,
+   "end": 29.77,
+   "line": "q4"
+  },
+  {
+   "text": "kakinya?",
+   "start": 29.79,
+   "end": 30.216,
+   "line": "q4"
+  },
+  {
+   "text": "Itu",
+   "start": 30.596,
+   "end": 30.797,
+   "line": "a6"
+  },
+  {
+   "text": "kuncinya,",
+   "start": 31.038,
+   "end": 31.559,
+   "line": "a6"
+  },
+  {
+   "text": "nanti",
+   "start": 31.829,
+   "end": 32.09,
+   "line": "a6"
+  },
+  {
+   "text": "gue",
+   "start": 32.15,
+   "end": 32.25,
+   "line": "a6"
+  },
+  {
+   "text": "jawab.",
+   "start": 32.31,
+   "end": 32.631,
+   "line": "a6"
+  },
+  {
+   "text": "Lo",
+   "start": 32.981,
+   "end": 33.061,
+   "line": "a6"
+  },
+  {
+   "text": "harus",
+   "start": 33.142,
+   "end": 33.382,
+   "line": "a6"
+  },
+  {
+   "text": "tahu",
+   "start": 33.442,
+   "end": 33.643,
+   "line": "a6"
+  },
+  {
+   "text": "dulu",
+   "start": 33.703,
+   "end": 33.904,
+   "line": "a6"
+  },
+  {
+   "text": "larinya",
+   "start": 33.964,
+   "end": 34.265,
+   "line": "a6"
+  },
+  {
+   "text": "ke",
+   "start": 34.325,
+   "end": 34.385,
+   "line": "a6"
+  },
+  {
+   "text": "mana.",
+   "start": 34.425,
+   "end": 34.706,
+   "line": "a6"
+  },
+  {
+   "text": "Emang",
+   "start": 35.106,
+   "end": 35.41,
+   "line": "q5"
+  },
+  {
+   "text": "harus",
+   "start": 35.45,
+   "end": 35.673,
+   "line": "q5"
+  },
+  {
+   "text": "ke",
+   "start": 35.734,
+   "end": 35.795,
+   "line": "q5"
+  },
+  {
+   "text": "mana?",
+   "start": 35.856,
+   "end": 36.119,
+   "line": "q5"
+  },
+  {
+   "text": "Coba",
+   "start": 36.439,
+   "end": 36.6,
+   "line": "a7"
+  },
+  {
+   "text": "tebak.",
+   "start": 36.681,
+   "end": 36.942,
+   "line": "a7"
+  },
+  {
+   "text": "Gubuk",
+   "start": 37.204,
+   "end": 37.445,
+   "line": "a7"
+  },
+  {
+   "text": "sawah,",
+   "start": 37.485,
+   "end": 37.827,
+   "line": "a7"
+  },
+  {
+   "text": "sebelah",
+   "start": 37.888,
+   "end": 38.169,
+   "line": "a7"
+  },
+  {
+   "text": "mobil,",
+   "start": 38.23,
+   "end": 38.572,
+   "line": "a7"
+  },
+  {
+   "text": "atau",
+   "start": 38.813,
+   "end": 39.035,
+   "line": "a7"
+  },
+  {
+   "text": "di",
+   "start": 39.075,
+   "end": 39.135,
+   "line": "a7"
+  },
+  {
+   "text": "dalam",
+   "start": 39.175,
+   "end": 39.377,
+   "line": "a7"
+  },
+  {
+   "text": "mobil?",
+   "start": 39.417,
+   "end": 39.678,
+   "line": "a7"
+  },
+  {
+   "text": "Gubuk",
+   "start": 40.139,
+   "end": 40.421,
+   "line": "q6"
+  },
+  {
+   "text": "aja,",
+   "start": 40.501,
+   "end": 40.763,
+   "line": "q6"
+  },
+  {
+   "text": "kan",
+   "start": 41.033,
+   "end": 41.153,
+   "line": "q6"
+  },
+  {
+   "text": "ada",
+   "start": 41.214,
+   "end": 41.354,
+   "line": "q6"
+  },
+  {
+   "text": "atapnya?",
+   "start": 41.415,
+   "end": 41.837,
+   "line": "q6"
+  },
+  {
+   "text": "Salah.",
+   "start": 42.257,
+   "end": 42.638,
+   "line": "a8"
+  },
+  {
+   "text": "Atap",
+   "start": 42.988,
+   "end": 43.229,
+   "line": "a8"
+  },
+  {
+   "text": "doang",
+   "start": 43.289,
+   "end": 43.489,
+   "line": "a8"
+  },
+  {
+   "text": "nggak",
+   "start": 43.489,
+   "end": 43.609,
+   "line": "a8"
+  },
+  {
+   "text": "cukup.",
+   "start": 43.67,
+   "end": 44.091,
+   "line": "a8"
+  },
+  {
+   "text": "Yang",
+   "start": 44.441,
+   "end": 44.601,
+   "line": "a8"
+  },
+  {
+   "text": "aman",
+   "start": 44.641,
+   "end": 44.862,
+   "line": "a8"
+  },
+  {
+   "text": "itu",
+   "start": 44.942,
+   "end": 45.102,
+   "line": "a8"
+  },
+  {
+   "text": "rumah",
+   "start": 45.142,
+   "end": 45.363,
+   "line": "a8"
+  },
+  {
+   "text": "beneran,",
+   "start": 45.423,
+   "end": 45.864,
+   "line": "a8"
+  },
+  {
+   "text": "atau",
+   "start": 46.134,
+   "end": 46.475,
+   "line": "a8"
+  },
+  {
+   "text": "di",
+   "start": 46.575,
+   "end": 46.655,
+   "line": "a8"
+  },
+  {
+   "text": "dalam",
+   "start": 46.675,
+   "end": 46.896,
+   "line": "a8"
+  },
+  {
+   "text": "mobil",
+   "start": 46.936,
+   "end": 47.197,
+   "line": "a8"
+  },
+  {
+   "text": "yang",
+   "start": 47.217,
+   "end": 47.317,
+   "line": "a8"
+  },
+  {
+   "text": "kacanya",
+   "start": 47.337,
+   "end": 47.658,
+   "line": "a8"
+  },
+  {
+   "text": "ditutup.",
+   "start": 47.718,
+   "end": 48.139,
+   "line": "a8"
+  },
+  {
+   "text": "Karena",
+   "start": 48.399,
+   "end": 48.623,
+   "line": "q7"
+  },
+  {
+   "text": "bannya",
+   "start": 48.683,
+   "end": 48.886,
+   "line": "q7"
+  },
+  {
+   "text": "karet,",
+   "start": 48.947,
+   "end": 49.292,
+   "line": "q7"
+  },
+  {
+   "text": "ya?",
+   "start": 49.333,
+   "end": 49.414,
+   "line": "q7"
+  },
+  {
+   "text": "Bukan.",
+   "start": 49.774,
+   "end": 50.116,
+   "line": "a9"
+  },
+  {
+   "text": "Karena",
+   "start": 50.466,
+   "end": 50.707,
+   "line": "a9"
+  },
+  {
+   "text": "bodinya",
+   "start": 50.767,
+   "end": 51.088,
+   "line": "a9"
+  },
+  {
+   "text": "logam.",
+   "start": 51.128,
+   "end": 51.49,
+   "line": "a9"
+  },
+  {
+   "text": "Listriknya",
+   "start": 51.84,
+   "end": 52.302,
+   "line": "a9"
+  },
+  {
+   "text": "lewat",
+   "start": 52.362,
+   "end": 52.623,
+   "line": "a9"
+  },
+  {
+   "text": "luar,",
+   "start": 52.683,
+   "end": 52.985,
+   "line": "a9"
+  },
+  {
+   "text": "terus",
+   "start": 53.255,
+   "end": 53.476,
+   "line": "a9"
+  },
+  {
+   "text": "turun",
+   "start": 53.576,
+   "end": 53.817,
+   "line": "a9"
+  },
+  {
+   "text": "ke",
+   "start": 53.857,
+   "end": 53.918,
+   "line": "a9"
+  },
+  {
+   "text": "tanah.",
+   "start": 53.958,
+   "end": 54.259,
+   "line": "a9"
+  },
+  {
+   "text": "Kalau",
+   "start": 54.519,
+   "end": 54.723,
+   "line": "q8"
+  },
+  {
+   "text": "nggak",
+   "start": 54.723,
+   "end": 54.906,
+   "line": "q8"
+  },
+  {
+   "text": "ada",
+   "start": 54.906,
+   "end": 55.028,
+   "line": "q8"
+  },
+  {
+   "text": "rumah",
+   "start": 55.089,
+   "end": 55.333,
+   "line": "q8"
+  },
+  {
+   "text": "atau",
+   "start": 55.354,
+   "end": 55.517,
+   "line": "q8"
+  },
+  {
+   "text": "mobil?",
+   "start": 55.557,
+   "end": 55.842,
+   "line": "q8"
+  },
+  {
+   "text": "Jauhi",
+   "start": 56.103,
+   "end": 56.363,
+   "line": "a10"
+  },
+  {
+   "text": "pohon",
+   "start": 56.443,
+   "end": 56.684,
+   "line": "a10"
+  },
+  {
+   "text": "sama",
+   "start": 56.724,
+   "end": 56.925,
+   "line": "a10"
+  },
+  {
+   "text": "tiang.",
+   "start": 57.025,
+   "end": 57.366,
+   "line": "a10"
+  },
+  {
+   "text": "Jangan",
+   "start": 57.716,
+   "end": 57.956,
+   "line": "a10"
+  },
+  {
+   "text": "gerombol,",
+   "start": 57.956,
+   "end": 58.457,
+   "line": "a10"
+  },
+  {
+   "text": "kasih",
+   "start": 58.727,
+   "end": 58.968,
+   "line": "a10"
+  },
+  {
+   "text": "jarak",
+   "start": 58.988,
+   "end": 59.249,
+   "line": "a10"
+  },
+  {
+   "text": "tiga",
+   "start": 59.329,
+   "end": 59.609,
+   "line": "a10"
+  },
+  {
+   "text": "sampai",
+   "start": 59.71,
+   "end": 59.95,
+   "line": "a10"
+  },
+  {
+   "text": "lima",
+   "start": 60.01,
+   "end": 60.191,
+   "line": "a10"
+  },
+  {
+   "text": "meter.",
+   "start": 60.251,
+   "end": 60.572,
+   "line": "a10"
+  },
+  {
+   "text": "Terus",
+   "start": 60.952,
+   "end": 61.175,
+   "line": "q9"
+  },
+  {
+   "text": "gue",
+   "start": 61.256,
+   "end": 61.378,
+   "line": "q9"
+  },
+  {
+   "text": "berdirinya",
+   "start": 61.419,
+   "end": 61.845,
+   "line": "q9"
+  },
+  {
+   "text": "gimana?",
+   "start": 61.906,
+   "end": 62.251,
+   "line": "q9"
+  },
+  {
+   "text": "Rapatin",
+   "start": 62.552,
+   "end": 62.893,
+   "line": "a11"
+  },
+  {
+   "text": "kaki.",
+   "start": 62.934,
+   "end": 63.255,
+   "line": "a11"
+  },
+  {
+   "text": "Ini",
+   "start": 63.605,
+   "end": 63.725,
+   "line": "a11"
+  },
+  {
+   "text": "cuma",
+   "start": 63.766,
+   "end": 63.946,
+   "line": "a11"
+  },
+  {
+   "text": "ngurangin",
+   "start": 63.987,
+   "end": 64.368,
+   "line": "a11"
+  },
+  {
+   "text": "risiko,",
+   "start": 64.408,
+   "end": 64.77,
+   "line": "a11"
+  },
+  {
+   "text": "dan",
+   "start": 65.04,
+   "end": 65.16,
+   "line": "a11"
+  },
+  {
+   "text": "ini",
+   "start": 65.221,
+   "end": 65.341,
+   "line": "a11"
+  },
+  {
+   "text": "jawaban",
+   "start": 65.401,
+   "end": 65.743,
+   "line": "a11"
+  },
+  {
+   "text": "yang",
+   "start": 65.763,
+   "end": 65.884,
+   "line": "a11"
+  },
+  {
+   "text": "tadi.",
+   "start": 65.904,
+   "end": 66.125,
+   "line": "a11"
+  },
+  {
+   "text": "Waktu",
+   "start": 66.445,
+   "end": 66.725,
+   "line": "a12"
+  },
+  {
+   "text": "pohon",
+   "start": 66.825,
+   "end": 67.106,
+   "line": "a12"
+  },
+  {
+   "text": "kena,",
+   "start": 67.186,
+   "end": 67.446,
+   "line": "a12"
+  },
+  {
+   "text": "listriknya",
+   "start": 67.716,
+   "end": 68.216,
+   "line": "a12"
+  },
+  {
+   "text": "juga",
+   "start": 68.297,
+   "end": 68.537,
+   "line": "a12"
+  },
+  {
+   "text": "nyebar",
+   "start": 68.577,
+   "end": 68.877,
+   "line": "a12"
+  },
+  {
+   "text": "di",
+   "start": 68.917,
+   "end": 68.997,
+   "line": "a12"
+  },
+  {
+   "text": "tanah.",
+   "start": 69.057,
+   "end": 69.398,
+   "line": "a12"
+  },
+  {
+   "text": "Masuk",
+   "start": 69.748,
+   "end": 70.068,
+   "line": "a12"
+  },
+  {
+   "text": "dari",
+   "start": 70.108,
+   "end": 70.308,
+   "line": "a12"
+  },
+  {
+   "text": "satu",
+   "start": 70.348,
+   "end": 70.588,
+   "line": "a12"
+  },
+  {
+   "text": "kaki,",
+   "start": 70.648,
+   "end": 70.989,
+   "line": "a12"
+  },
+  {
+   "text": "keluar",
+   "start": 71.259,
+   "end": 71.539,
+   "line": "a12"
+  },
+  {
+   "text": "dari",
+   "start": 71.579,
+   "end": 71.739,
+   "line": "a12"
+  },
+  {
+   "text": "kaki",
+   "start": 71.799,
+   "end": 72.0,
+   "line": "a12"
+  },
+  {
+   "text": "satunya.",
+   "start": 72.06,
+   "end": 72.44,
+   "line": "a12"
+  },
+  {
+   "text": "Kalau",
+   "start": 72.76,
+   "end": 72.961,
+   "line": "q9b"
+  },
+  {
+   "text": "kakinya",
+   "start": 73.002,
+   "end": 73.364,
+   "line": "q9b"
+  },
+  {
+   "text": "dibuka",
+   "start": 73.404,
+   "end": 73.666,
+   "line": "q9b"
+  },
+  {
+   "text": "lebar?",
+   "start": 73.726,
+   "end": 74.008,
+   "line": "q9b"
+  },
+  {
+   "text": "Makin",
+   "start": 74.308,
+   "end": 74.569,
+   "line": "a13"
+  },
+  {
+   "text": "lebar",
+   "start": 74.629,
+   "end": 74.97,
+   "line": "a13"
+  },
+  {
+   "text": "jarak",
+   "start": 75.131,
+   "end": 75.371,
+   "line": "a13"
+  },
+  {
+   "text": "kakinya,",
+   "start": 75.392,
+   "end": 75.813,
+   "line": "a13"
+  },
+  {
+   "text": "makin",
+   "start": 75.993,
+   "end": 76.254,
+   "line": "a13"
+  },
+  {
+   "text": "bahaya.",
+   "start": 76.314,
+   "end": 76.695,
+   "line": "a13"
+  },
+  {
+   "text": "Ini",
+   "start": 77.045,
+   "end": 77.226,
+   "line": "a13"
+  },
+  {
+   "text": "yang",
+   "start": 77.286,
+   "end": 77.467,
+   "line": "a13"
+  },
+  {
+   "text": "paling",
+   "start": 77.507,
+   "end": 77.808,
+   "line": "a13"
+  },
+  {
+   "text": "banyak",
+   "start": 77.848,
+   "end": 78.169,
+   "line": "a13"
+  },
+  {
+   "text": "makan",
+   "start": 78.269,
+   "end": 78.49,
+   "line": "a13"
+  },
+  {
+   "text": "korban",
+   "start": 78.55,
+   "end": 78.871,
+   "line": "a13"
+  },
+  {
+   "text": "petir.",
+   "start": 78.911,
+   "end": 79.252,
+   "line": "a13"
+  },
+  {
+   "text": "Jadi",
+   "start": 79.612,
+   "end": 79.816,
+   "line": "q10"
+  },
+  {
+   "text": "itu",
+   "start": 79.897,
+   "end": 80.039,
+   "line": "q10"
+  },
+  {
+   "text": "yang",
+   "start": 80.08,
+   "end": 80.222,
+   "line": "q10"
+  },
+  {
+   "text": "kena",
+   "start": 80.242,
+   "end": 80.384,
+   "line": "q10"
+  },
+  {
+   "text": "kaki",
+   "start": 80.445,
+   "end": 80.649,
+   "line": "q10"
+  },
+  {
+   "text": "dia?",
+   "start": 80.71,
+   "end": 80.892,
+   "line": "q10"
+  },
+  {
+   "text": "Cocok,",
+   "start": 81.214,
+   "end": 81.576,
+   "line": "a14"
+  },
+  {
+   "text": "tapi",
+   "start": 81.697,
+   "end": 81.918,
+   "line": "a14"
+  },
+  {
+   "text": "nggak",
+   "start": 81.958,
+   "end": 82.119,
+   "line": "a14"
+  },
+  {
+   "text": "ada",
+   "start": 82.139,
+   "end": 82.24,
+   "line": "a14"
+  },
+  {
+   "text": "yang",
+   "start": 82.26,
+   "end": 82.34,
+   "line": "a14"
+  },
+  {
+   "text": "bisa",
+   "start": 82.36,
+   "end": 82.541,
+   "line": "a14"
+  },
+  {
+   "text": "mastiin.",
+   "start": 82.602,
+   "end": 83.064,
+   "line": "a14"
+  },
+  {
+   "text": "Yang",
+   "start": 83.414,
+   "end": 83.575,
+   "line": "a14"
+  },
+  {
+   "text": "jelas,",
+   "start": 83.615,
+   "end": 83.977,
+   "line": "a14"
+  },
+  {
+   "text": "dua",
+   "start": 84.158,
+   "end": 84.299,
+   "line": "a14"
+  },
+  {
+   "text": "meter",
+   "start": 84.359,
+   "end": 84.641,
+   "line": "a14"
+  },
+  {
+   "text": "belum",
+   "start": 84.701,
+   "end": 84.902,
+   "line": "a14"
+  },
+  {
+   "text": "aman.",
+   "start": 85.003,
+   "end": 85.264,
+   "line": "a14"
+  },
+  {
+   "text": "Kalau",
+   "start": 85.584,
+   "end": 85.785,
+   "line": "q11"
+  },
+  {
+   "text": "hujannya",
+   "start": 85.805,
+   "end": 86.187,
+   "line": "q11"
+  },
+  {
+   "text": "udah",
+   "start": 86.227,
+   "end": 86.388,
+   "line": "q11"
+  },
+  {
+   "text": "berhenti?",
+   "start": 86.408,
+   "end": 86.789,
+   "line": "q11"
+  },
+  {
+   "text": "Jangan",
+   "start": 87.11,
+   "end": 87.351,
+   "line": "a15"
+  },
+  {
+   "text": "langsung",
+   "start": 87.371,
+   "end": 87.672,
+   "line": "a15"
+  },
+  {
+   "text": "keluar.",
+   "start": 87.713,
+   "end": 88.054,
+   "line": "a15"
+  },
+  {
+   "text": "Tunggu",
+   "start": 88.404,
+   "end": 88.645,
+   "line": "a15"
+  },
+  {
+   "text": "tiga",
+   "start": 88.725,
+   "end": 88.906,
+   "line": "a15"
+  },
+  {
+   "text": "puluh",
+   "start": 88.967,
+   "end": 89.167,
+   "line": "a15"
+  },
+  {
+   "text": "menit",
+   "start": 89.188,
+   "end": 89.449,
+   "line": "a15"
+  },
+  {
+   "text": "dari",
+   "start": 89.719,
+   "end": 89.94,
+   "line": "a15"
+  },
+  {
+   "text": "guntur",
+   "start": 90.02,
+   "end": 90.321,
+   "line": "a15"
+  },
+  {
+   "text": "terakhir.",
+   "start": 90.382,
+   "end": 90.783,
+   "line": "a15"
+  },
+  {
+   "text": "Kalau",
+   "start": 91.164,
+   "end": 91.344,
+   "line": "q12"
+  },
+  {
+   "text": "ada",
+   "start": 91.405,
+   "end": 91.545,
+   "line": "q12"
+  },
+  {
+   "text": "yang",
+   "start": 91.566,
+   "end": 91.666,
+   "line": "q12"
+  },
+  {
+   "text": "kesambar,",
+   "start": 91.686,
+   "end": 92.128,
+   "line": "q12"
+  },
+  {
+   "text": "boleh",
+   "start": 92.209,
+   "end": 92.41,
+   "line": "q12"
+  },
+  {
+   "text": "dipegang?",
+   "start": 92.43,
+   "end": 92.852,
+   "line": "q12"
+  },
+  {
+   "text": "Boleh.",
+   "start": 93.212,
+   "end": 93.512,
+   "line": "a16"
+  },
+  {
+   "text": "Badannya",
+   "start": 93.862,
+   "end": 94.223,
+   "line": "a16"
+  },
+  {
+   "text": "nggak",
+   "start": 94.223,
+   "end": 94.403,
+   "line": "a16"
+  },
+  {
+   "text": "nyimpen",
+   "start": 94.423,
+   "end": 94.683,
+   "line": "a16"
+  },
+  {
+   "text": "listrik.",
+   "start": 94.723,
+   "end": 95.104,
+   "line": "a16"
+  },
+  {
+   "text": "Telepon",
+   "start": 95.454,
+   "end": 95.854,
+   "line": "a16"
+  },
+  {
+   "text": "119.",
+   "start": 95.935,
+   "end": 96.936,
+   "line": "a16"
+  },
+  {
+   "text": "Kalau",
+   "start": 97.286,
+   "end": 97.486,
+   "line": "a16"
+  },
+  {
+   "text": "dia",
+   "start": 97.526,
+   "end": 97.627,
+   "line": "a16"
+  },
+  {
+   "text": "nggak",
+   "start": 97.627,
+   "end": 97.787,
+   "line": "a16"
+  },
+  {
+   "text": "napas,",
+   "start": 97.827,
+   "end": 98.267,
+   "line": "a16"
+  },
+  {
+   "text": "langsung",
+   "start": 98.537,
+   "end": 98.838,
+   "line": "a16"
+  },
+  {
+   "text": "pijat",
+   "start": 98.878,
+   "end": 99.138,
+   "line": "a16"
+  },
+  {
+   "text": "jantung.",
+   "start": 99.178,
+   "end": 99.579,
+   "line": "a16"
+  },
+  {
+   "text": "Kirim",
+   "start": 99.959,
+   "end": 100.16,
+   "line": "c1"
+  },
+  {
+   "text": "ini",
+   "start": 100.221,
+   "end": 100.361,
+   "line": "c1"
+  },
+  {
+   "text": "ke",
+   "start": 100.422,
+   "end": 100.482,
+   "line": "c1"
+  },
+  {
+   "text": "orang",
+   "start": 100.562,
+   "end": 100.763,
+   "line": "c1"
+  },
+  {
+   "text": "yang",
+   "start": 100.784,
+   "end": 100.904,
+   "line": "c1"
+  },
+  {
+   "text": "tiap",
+   "start": 100.944,
+   "end": 101.125,
+   "line": "c1"
+  },
+  {
+   "text": "hari",
+   "start": 101.166,
+   "end": 101.347,
+   "line": "c1"
+  },
+  {
+   "text": "kerja",
+   "start": 101.407,
+   "end": 101.668,
+   "line": "c1"
+  },
+  {
+   "text": "di",
+   "start": 101.729,
+   "end": 101.789,
+   "line": "c1"
+  },
+  {
+   "text": "sawah",
+   "start": 101.849,
+   "end": 102.171,
+   "line": "c1"
+  },
+  {
+   "text": "atau",
+   "start": 102.251,
+   "end": 102.432,
+   "line": "c1"
+  },
+  {
+   "text": "lapangan.",
+   "start": 102.452,
+   "end": 102.855,
+   "line": "c1"
+  }
+ ]
+}
