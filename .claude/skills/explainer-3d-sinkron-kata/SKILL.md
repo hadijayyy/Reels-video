@@ -114,6 +114,7 @@ Frame pertama tanpa teks besar, potongan pertama lewat 2 detik, tidak ada penand
 ## Etika dan laporan
 
 - Tanpa nama, foto, atau wajah korban. Sumber ditulis kecil di layar.
-- `ref-voice.wav` suara sintetis. Jangan ganti dengan rekaman orang tanpa izinnya. Suara baru: `$VOX make_vo.py design 11 "(Wanita muda Indonesia, suara jernih, ngobrol santai)"`.
+- **Nada suara diukur, bukan dipercaya dari label.** Sampel lama berlabel "pria tegas" ternyata 235 Hz, nada suara cewek, dan tiga belas video terlanjur pakai itu. `pitch_hz` di `config.json` menolak take di luar rentang: pria `[85, 170]`, wanita `[165, 300]`.
+- `ref-voice.wav` suara pria sintetis, sekitar 122 Hz. Jangan ganti dengan rekaman orang tanpa izinnya. Suara baru: `$VOX make_vo.py design 11 "(Wanita muda Indonesia, suara jernih, ngobrol santai)"`.
 - Claude tidak bisa mendengar audio. Bilang terus terang dan minta user cek intonasi serta efek suara.
 - Ingatkan user menyalakan label AI. Jangan posting tanpa persetujuannya.

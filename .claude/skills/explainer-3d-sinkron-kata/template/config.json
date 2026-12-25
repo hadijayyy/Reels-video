@@ -2,7 +2,8 @@
  "name": "contoh-tungku",
  "title": "Tungku di luar tenda",
  "handle": "@ryanhadiii",
- "style": "(ngobrol santai tapi serius, tempo agak cepat)",
+ "style": "(suara pria, ngobrol santai tapi serius, tempo agak cepat)",
+ "pitch_hz": [85, 170],
  "music_mute": [],
  "wind": 0.045,
  "numbers_ok": []

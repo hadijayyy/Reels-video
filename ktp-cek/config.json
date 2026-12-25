@@ -4,7 +4,7 @@
  "handle": "@ryanhadiii",
  "brand": "cek dulu",
  "t1_max": 12,
- "style": "(ngobrol santai tapi serius, tempo agak cepat)",
+ "style": "(suara pria, ngobrol santai tapi serius, tempo agak cepat)",
  "music_mute": [
   "b2"
  ],
@@ -25,5 +25,9 @@
   "3",
   "4"
  ],
- "tail": 0.7
+ "tail": 0.7,
+ "pitch_hz": [
+  85,
+  170
+ ]
 }

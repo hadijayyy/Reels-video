@@ -11,7 +11,7 @@ beat(ij, cam(.4, 1.55, 1.75, .02, 1.36, -.4, 40), cam(.16, 1.5, 1.45, 0, 1.37, -
 show(ij, h2, [['big', 'Ijazah <span class="a">asli</span><br>lu diminta', ij, 0, { top: 250, size: 132 }]]);
 beat(h2, cam(-.6, 1.3, 2.9, 0, .95, 0, 40), cam(-.3, 1.2, 2.45, 0, .95, 0, 40), (t, s) => { const k = S(s, s + .5, t), d = S(s + .55, s + 1.05, t); return { desk: false, safe: { at: [0, .28, 0], s: 1, door: 1 - d, turn: S(s + 1, s + 1.9, t) }, ijazah: k < 1 || d < 1 ? { at: [0, .9, lerp(.75, .02, k)], rot: [-.08, 0, .03], s: 1.18 } : null }; });
 show(h2, h3, [['big', '<span class="r">DILARANG</span>', T('h2', 'dilarang'), 0, { top: 250, size: 170 }], ['mid', 'undang-undang', T('h2', 'undang'), 0, { top: 440, size: 84 }]]);
-beat(h3, cam(.35, 1.55, 1.05, 0, 1.46, -.6, 40), cam(.15, 1.5, .78, 0, 1.46, -.6, 40), t => ({ you: { z: -.6, y: .56, brow: .9, smile: -.8, open: .3 + .2 * Math.sin(t * 9), look: [0, .3], blink: bl(t), hl: [-.2, .5, .22], hr: [.2, .5, .22] }, bills: S(h3, h3 + 1.2, t), billsAt: [0, 0, -.6] }));
+beat(h3, cam(.35, 1.55, 1.05, 0, 1.46, -.6, 40), cam(.15, 1.5, .78, 0, 1.46, -.6, 40), t => ({ you: { z: -.6, y: .56, brow: .9, smile: -.8, open: .3 + .2 * Math.sin(t * 9), look: [0, .3], blink: bl(t), hl: [-.2, .5, .22], hr: [.2, .5, .22] }, bills: S(h3, h3 + 1.2, t), billsAt: [0, 0, -2.0], billsDoc: 'ganti' }));
 show(h3, h3b, [['big', 'Tapi satu<br>pasal ini…', T('h3', 'satu'), T('h3', 'lu'), { top: 250, size: 124 }], ['big', '<span class="r">lu yang bayar</span>', T('h3', 'lu'), 0, { top: 290, size: 142 }]]);
 flat(h3b); board(h3b, t1, [['huge', '<span class="y">4</span>', T('h3', '4'), , { top: 250, size: 460 }], ['h', 'cek sebelum<br>tanda tangan', T('h3', 'sebelum'), , { top: 700 }]]);
 // ---------- 1 ijazah ----------

@@ -64,7 +64,7 @@ def make(out, head, L):
     nums = sorted({n.strip('.') for l in L for n in re.findall(r'\d[\d.]*', l['text'])} | {x.strip() for x in head.get('angka', '').split(',') if x.strip()})
     dump('script.json', L)
     dump('config.json', {'name': head['nama'], 'title': head['judul'], 'handle': head['akun'], 'format': 'loop', 'min_sec': float(head.get('minimal', 90)), 'question_gap': 13,
-        'style': '(cerita pelan tapi tegang, serius, ngobrol santai)', 'voices': {'q': {'ref': 'vo/ref-voice-q.wav', 'style': '(penasaran, nada bertanya, ngobrol santai)'}},
+        'style': '(suara pria, cerita pelan tapi tegang, serius, ngobrol santai)', 'pitch_hz': [85, 170], 'voices': {'q': {'ref': 'vo/ref-voice-q.wav', 'style': '(penasaran, nada bertanya, ngobrol santai)', 'pitch_hz': [165, 300]}},
         'music_mute': [x.strip() for x in head.get('hening', '').split(',') if x.strip()], 'wind': .05, 'numbers_ok': nums})
     js = json.dumps; a = L[[l['id'] for l in L].index(head['kuis']) + 2]['id']; qs = [l['id'] for l in L if l.get('voice')]
     (out / 'src/main.js').write_text('\n'.join([f"// {head['judul']}. Starter: one wide shot per line. Give every beat its own camera and split it until lint is clean.",

@@ -16,9 +16,9 @@ Short vertical videos (TikTok / Reels / Shorts) built entirely in code.
 | [`petir-90/dua-orang-satu-pohon.mp4`](petir-90/dua-orang-satu-pohon.mp4) | Long question chain with a quiz: two people under one tree in Jembrana, and how lightning travels through the ground (Dec 2026). Voices: VoxCPM2 | 104.7 s, 1080×1920, 30 fps |
 | [`truk-90/di-sebelah-kiri-truk.mp4`](truk-90/di-sebelah-kiri-truk.mp4) | Long question chain with a quiz: truck blind spots seen from the driver's seat, the Cengkareng case (Dec 2026). Voices: VoxCPM2 | 108.9 s, 1080×1920, 30 fps |
 | [`baterai-90/apinya-di-lantai-satu.mp4`](baterai-90/apinya-di-lantai-satu.mp4) | Long question chain with a quiz: lithium battery fires and rising smoke, the Kemayoran and Bekasi cases (Dec 2026). Voices: VoxCPM2 | 104.6 s, 1080×1920, 30 fps |
-| [`kontrak-cek/ijazah-lu-diminta.mp4`](kontrak-cek/ijazah-lu-diminta.mp4) | "Cek dulu" series: four checks before signing a job contract under Law 27/2026 (Dec 2026). Voice: VoxCPM2 | 68.3 s, 1080×1920, 30 fps |
-| [`ktp-cek/ditolak-gara-gara-utang.mp4`](ktp-cek/ditolak-gara-gara-utang.mp4) | "Cek dulu" series: ID card photos sent with job applications and loans you never took (Dec 2026). Voice: VoxCPM2 | 64.2 s, 1080×1920, 30 fps |
-| [`cv-cek/bukan-ditolak-robot.mp4`](cv-cek/bukan-ditolak-robot.mp4) | "Cek dulu" series: why job applications get no reply (Dec 2026). Voice: VoxCPM2 | 59.6 s, 1080×1920, 30 fps |
+| [`kontrak-cek/ijazah-lu-diminta.mp4`](kontrak-cek/ijazah-lu-diminta.mp4) | "Cek dulu" series: four checks before signing a job contract under Law 27/2026 (Dec 2026). Voice: VoxCPM2, male | 65.8 s, 1080×1920, 30 fps |
+| [`ktp-cek/ditolak-gara-gara-utang.mp4`](ktp-cek/ditolak-gara-gara-utang.mp4) | "Cek dulu" series: ID card photos sent with job applications and loans you never took (Dec 2026). Voice: VoxCPM2, male | 63.3 s, 1080×1920, 30 fps |
+| [`cv-cek/bukan-ditolak-robot.mp4`](cv-cek/bukan-ditolak-robot.mp4) | "Cek dulu" series: why job applications get no reply (Dec 2026). Voice: VoxCPM2, male | 61.3 s, 1080×1920, 30 fps |
 
 Each video folder holds the script (`script.json`), voiceover and music generators (`make_vo.py`, `make_audio.py`), the canvas animation (`reel.html`), the frame renderer (`render.mjs`), and `build.sh` to rebuild everything. Requires ffmpeg, Node with Playwright + Chromium, Python with numpy and gTTS. Caption, hashtags and sources are in `CAPTION.md`.
 

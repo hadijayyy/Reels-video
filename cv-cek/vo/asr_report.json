@@ -1,204 +1,252 @@
 {
  "h1": [
   {
+   "hz": 127,
    "file": "h1.11a.wav",
    "match": 1.0,
-   "sec": 3.68,
-   "heard": "Udah 50 lamaran. Nggak ada yang bales.",
-   "mtime": 1798222335.792662
+   "sec": 2.72,
+   "heard": "Udah 50 lamaran, gak ada yang bales",
+   "mtime": 1798223628.5357754
   },
   {
+   "hz": 119,
+   "file": "h1.11b.wav",
+   "match": 1.0,
+   "sec": 3.36,
+   "heard": "Udah 50 lamaran. Gak ada yang bales.",
+   "mtime": 1798223628.5379703
+  },
+  {
+   "hz": 134,
    "file": "h1.11c.wav",
    "match": 1.0,
    "sec": 3.04,
-   "heard": "Udah 50 lamaran. Gak ada yang bales.",
-   "mtime": 1798222335.796662
-  },
-  {
-   "file": "h1.11b.wav",
-   "match": 0.958,
-   "sec": 2.56,
-   "heard": "Udah 50 lah marah, nggak ada yang bales",
-   "mtime": 1798222335.7963185
+   "heard": "Udah lima puluh lamaran, Nggak ada yang bales.",
+   "mtime": 1798223628.5399227
   }
  ],
  "h2": [
   {
-   "file": "h2.11b.wav",
-   "match": 0.946,
-   "sec": 3.84,
-   "heard": "Katanya CV lu ditolak robot Ternyata bukan",
-   "mtime": 1798222335.800662
-  },
-  {
+   "hz": 127,
    "file": "h2.11a.wav",
-   "match": 0.935,
+   "match": 0.987,
    "sec": 3.36,
-   "heard": "Katanya si Philo ditolak robot Ternyata bukan",
-   "mtime": 1798222335.7996955
+   "heard": "Katanya Sivillu ditolak robot, ternyata bukan.",
+   "mtime": 1798223628.5418787
   },
   {
+   "hz": 142,
    "file": "h2.11c.wav",
-   "match": 0.907,
-   "sec": 3.84,
-   "heard": "Katanya CV lu ditolak robot Kerenyata bukan",
-   "mtime": 1798222335.8045888
+   "match": 0.987,
+   "sec": 3.52,
+   "heard": "Katanya si villu ditolak robot. Ternyata bukan.",
+   "mtime": 1798223628.5456605
+  },
+  {
+   "hz": 146,
+   "file": "h2.11b.wav",
+   "match": 0.919,
+   "sec": 2.72,
+   "heard": "Katanya CV lo ditolak robot, ternyata bukan.",
+   "mtime": 1798223628.5436735
   }
  ],
  "h3": [
   {
+   "hz": 146,
    "file": "h3.11a.wav",
-   "match": 0.97,
+   "match": 1.0,
    "sec": 5.76,
-   "heard": "Satu lokar, rata-rata dapat 500 lemaran. Cek empat ini biar punya lu kebaca.",
-   "mtime": 1798222335.8079586
+   "heard": "1 loker rata-rata dapat 500 lamaran Cek 4 ini biar punya lu kebaca",
+   "mtime": 1798223628.5485039
   }
  ],
  "t1": [
   {
-   "file": "t1.12c.wav",
-   "match": 1.0,
-   "sec": 2.88,
-   "heard": "Satu, tes kopi pes",
-   "mtime": 1798222374.7827144
-  },
-  {
-   "file": "t1.12b.wav",
-   "match": 0.929,
-   "sec": 2.4,
-   "heard": "Satu, pes kopi pes.",
-   "mtime": 1798222374.781105
-  },
-  {
-   "file": "t1.12a.wav",
-   "match": 0.897,
-   "sec": 2.56,
-   "heard": "Satu, TESKOPI PASS",
-   "mtime": 1798222374.7797055
-  },
-  {
+   "hz": 142,
    "file": "t1.11a.wav",
-   "match": 0.69,
-   "sec": 1.76,
-   "heard": "Satu, Tascopy Pass.",
-   "mtime": 1798222335.8093407
+   "match": 1.0,
+   "sec": 2.24,
+   "heard": "Satu, tes kopi pes",
+   "mtime": 1798223628.549744
   }
  ],
  "a1": [
   {
+   "hz": 140,
    "file": "a1.11a.wav",
-   "match": 0.947,
-   "sec": 3.04,
-   "heard": "buka CV-LU, blok semua terus tempel di catatan",
-   "mtime": 1798222335.8110561
+   "match": 0.974,
+   "sec": 3.68,
+   "heard": "bukas iwi lu, blok semua, terus tempel di catatan",
+   "mtime": 1798223628.5514684
   }
  ],
  "a2": [
   {
+   "hz": 143,
    "file": "a2.11a.wav",
-   "match": 0.973,
+   "match": 1.0,
    "sec": 4.8,
-   "heard": "Kosong, berarti si willu cuma gambar, urutannya ngacak, rapihin dulu",
-   "mtime": 1798222335.8135557
+   "heard": "kosong, berarti si vilu cuma gambar, urutannya ngacak, rapihin dulu",
+   "mtime": 1798223628.5536637
   }
  ],
  "t2": [
   {
+   "hz": 125,
    "file": "t2.11a.wav",
    "match": 1.0,
-   "sec": 2.4,
+   "sec": 1.76,
    "heard": "2. Samain bahasanya",
-   "mtime": 1798222335.815209
+   "mtime": 1798223628.5549407
   }
  ],
  "b1": [
   {
+   "hz": 139,
    "file": "b1.11a.wav",
-   "match": 0.971,
+   "match": 0.931,
    "sec": 4.64,
-   "heard": "diloker tulisannya atmin gudang, di siviluh staf operasional.",
-   "mtime": 1798222335.8176634
+   "heard": "Dilokertulisannya Admin Gudeng di CVLU, Staff Operasional.",
+   "mtime": 1798223628.5571342
+  },
+  {
+   "hz": 128,
+   "file": "b1.31a.wav",
+   "match": 0.931,
+   "sec": 4.0,
+   "heard": "dilokertulisannya admin gudang, di CVLU, Staff Operational.",
+   "mtime": 1798223855.3759081
+  },
+  {
+   "hz": 137,
+   "file": "b1.31b.wav",
+   "match": 0.931,
+   "sec": 4.64,
+   "heard": "dilokertulisannya admin gudang di CVLU Staff Operational.",
+   "mtime": 1798223855.3767524
+  },
+  {
+   "hz": 136,
+   "file": "b1.31c.wav",
+   "match": 0.931,
+   "sec": 4.48,
+   "heard": "Dilokor tulisannya admin gudang, di CVLU, staff operasional.",
+   "mtime": 1798223855.3806446
   }
  ],
  "b2": [
   {
+   "hz": 127,
    "file": "b2.11a.wav",
-   "match": 0.964,
-   "sec": 4.64,
-   "heard": "Kalau kerjaannya emang sama, pake kata mereka, tapi jangan garang.",
-   "mtime": 1798222335.8200605
+   "match": 0.973,
+   "sec": 4.0,
+   "heard": "Kalau kerjaannya emang sama, pake kata mereka, tapi jangan ngarang.",
+   "mtime": 1798223628.559494
   }
  ],
  "t3": [
   {
+   "hz": 142,
    "file": "t3.11a.wav",
    "match": 0.941,
-   "sec": 1.28,
-   "heard": "3. Cek nomor HP-LU",
-   "mtime": 1798222335.8211372
+   "sec": 2.24,
+   "heard": "3. Cek nomor HP lu",
+   "mtime": 1798223628.560656
   }
  ],
  "d1": [
   {
+   "hz": 112,
    "file": "d1.11a.wav",
-   "match": 0.984,
-   "sec": 4.96,
-   "heard": "Jangan ditaruh di header, disitu bisa enggak kebaca Terus coba telpon nomornya",
-   "mtime": 1798222335.8236246
+   "match": 0.968,
+   "sec": 5.28,
+   "heard": "Jangan ditaruh di header di situ, bisa enggak kebaca. Terus coba telefon omornya.",
+   "mtime": 1798223628.5630069
   }
  ],
  "c2": [
   {
+   "hz": 140,
    "file": "c2.11a.wav",
    "match": 1.0,
-   "sec": 3.04,
+   "sec": 2.88,
    "heard": "Lu udah ngirim berapa lamaran? Tulis di komentar.",
-   "mtime": 1798222335.8255417
+   "mtime": 1798223628.5649023
   }
  ],
  "t4": [
   {
+   "hz": 125,
+   "file": "t4.31a.wav",
+   "match": 1.0,
+   "sec": 3.84,
+   "heard": "4. ini yang beneran bisa nolak lu otomatis",
+   "mtime": 1798223855.3687522
+  },
+  {
+   "hz": 157,
    "file": "t4.11a.wav",
-   "match": 0.974,
-   "sec": 3.36,
-   "heard": "4. ini yang beneran bisa nolak lo otomatis",
-   "mtime": 1798222335.827419
+   "match": 0.987,
+   "sec": 3.52,
+   "heard": "Tempat, ini yang beneran bisa nolak lu otomatis.",
+   "mtime": 1798223628.5671754
+  },
+  {
+   "hz": 144,
+   "file": "t4.31b.wav",
+   "match": 0.987,
+   "sec": 2.72,
+   "heard": "M4, ini yang beneran bisa nolak lu otomatis",
+   "mtime": 1798223855.3715508
+  },
+  {
+   "hz": 162,
+   "file": "t4.31c.wav",
+   "match": 0.987,
+   "sec": 3.2,
+   "heard": "M4 ini yang beneran bisa nolak lu otomatis",
+   "mtime": 1798223855.373606
   }
  ],
  "e1": [
   {
+   "hz": 144,
    "file": "e1.11a.wav",
-   "match": 0.984,
-   "sec": 6.72,
-   "heard": "Pertanyaan ya atau nggak di formulernya kayak punya sim bersedia pindah kota",
-   "mtime": 1798222335.828662
+   "match": 1.0,
+   "sec": 5.76,
+   "heard": "Pertanyaan ya atau nggak diformulirnya? Kayak punya sim bersedia pindah kota?",
+   "mtime": 1798223628.5697954
   }
  ],
  "e2": [
   {
+   "hz": 140,
    "file": "e2.11a.wav",
-   "match": 1.0,
-   "sec": 4.64,
-   "heard": "25 rekruter di Amerika ditanya soal ini, semuanya pakai",
-   "mtime": 1798222335.8337126
+   "match": 0.973,
+   "sec": 4.0,
+   "heard": "25 rekruter di Amerika ditanya soal ini. Semuanya pake.",
+   "mtime": 1798223628.5715582
   }
  ],
  "e3": [
   {
+   "hz": 133,
    "file": "e3.11a.wav",
-   "match": 0.967,
-   "sec": 5.6,
-   "heard": "Salah klik satu, lu bisa gugur sebelum CV lu dibuka, jadi baca pelan-pelan",
-   "mtime": 1798222335.8369157
+   "match": 0.933,
+   "sec": 4.96,
+   "heard": "Salah klik satu, lo bisa gugur sebelum CV lo dibuka, jadi baca pelan-pelan",
+   "mtime": 1798223628.5737555
   }
  ],
  "c1": [
   {
+   "hz": 148,
    "file": "c1.11a.wav",
    "match": 1.0,
-   "sec": 1.76,
+   "sec": 1.92,
    "heard": "Simpan ini buat lamaran berikutnya",
-   "mtime": 1798222335.8384922
+   "mtime": 1798223628.5748396
   }
  ]
 }

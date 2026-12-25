@@ -1,222 +1,296 @@
 {
  "h1": [
   {
-   "file": "h1.11a.wav",
-   "match": 1.0,
-   "sec": 3.52,
-   "heard": "Lu keterima kerja. Ijazah asli lu diminta.",
-   "mtime": 1798221916.812637
-  },
-  {
+   "hz": 128,
    "file": "h1.11b.wav",
-   "match": 0.985,
-   "sec": 2.56,
-   "heard": "Lu keterima kerja. Ijaza asli lu diminta.",
-   "mtime": 1798221916.8167686
+   "match": 1.0,
+   "sec": 3.04,
+   "heard": "Lu Keterima Kerja Ijazah Asli Lu Diminta",
+   "mtime": 1798223345.620722
   },
   {
+   "hz": 126,
    "file": "h1.11c.wav",
-   "match": 0.957,
-   "sec": 3.36,
-   "heard": "Lu keterima kerja di jajah asli lu diminta",
-   "mtime": 1798221916.819815
+   "match": 1.0,
+   "sec": 2.88,
+   "heard": "Lu keterima kerja. Ijazah asli lu diminta.",
+   "mtime": 1798223345.6238885
+  },
+  {
+   "hz": 136,
+   "file": "h1.11a.wav",
+   "match": 0.971,
+   "sec": 2.88,
+   "heard": "Lu Keterima Kerja Ijazah Asli Lu Dininta",
+   "mtime": 1798223345.6202238
   }
  ],
  "h2": [
   {
+   "hz": 151,
    "file": "h2.11a.wav",
    "match": 1.0,
-   "sec": 1.76,
+   "sec": 1.44,
    "heard": "Sekarang itu di larang undang-undang",
-   "mtime": 1798221916.8218575
+   "mtime": 1798223345.6248214
   },
   {
+   "hz": 128,
    "file": "h2.11b.wav",
-   "match": 0.899,
-   "sec": 3.2,
-   "heard": "Sekarang itu dilarang undang-undang Gatidna",
-   "mtime": 1798221916.824426
+   "match": 1.0,
+   "sec": 1.92,
+   "heard": "sekarang itu dilarang undang-undang",
+   "mtime": 1798223345.626398
   },
   {
+   "hz": 127,
    "file": "h2.11c.wav",
-   "match": 0.886,
-   "sec": 3.04,
-   "heard": "Serik itu, sekarang itu di larang undang-undang",
-   "mtime": 1798221916.8246372
+   "match": 1.0,
+   "sec": 1.6,
+   "heard": "Sekarang itu dilarang undang-undang.",
+   "mtime": 1798223345.627942
   }
  ],
  "h3": [
   {
+   "hz": 140,
    "file": "h3.11a.wav",
    "match": 0.986,
-   "sec": 5.28,
-   "heard": "Tapi ada satu pasal yang bisa bikin lo yang bayar Cek 4 ini sebelum tanda tangan",
-   "mtime": 1798221916.8286371
+   "sec": 4.0,
+   "heard": "Tapi ada satu pasal yang bisa bikin lo yang bayar. Cek 4 ini sebelum tanda tangan.",
+   "mtime": 1798223345.628722
   }
  ],
  "t1": [
   {
-   "file": "t1.11a.wav",
+   "hz": 131,
+   "file": "t1.31b.wav",
    "match": 1.0,
-   "sec": 1.28,
-   "heard": "Satu. Ijazah.",
-   "mtime": 1798221916.8315527
+   "sec": 1.92,
+   "heard": "Satu Ijazah",
+   "mtime": 1798223704.7007434
+  },
+  {
+   "hz": 142,
+   "file": "t1.11a.wav",
+   "match": 0.947,
+   "sec": 1.44,
+   "heard": "Satu. Ijaza.",
+   "mtime": 1798223345.6315613
+  },
+  {
+   "hz": 141,
+   "file": "t1.31a.wav",
+   "match": 0.947,
+   "sec": 2.08,
+   "heard": "1. Ijaza",
+   "mtime": 1798223704.7006428
+  },
+  {
+   "hz": 140,
+   "file": "t1.31c.wav",
+   "match": 0.947,
+   "sec": 1.92,
+   "heard": "Satu. Ijaza.",
+   "mtime": 1798223704.7033782
   }
  ],
  "a1": [
   {
+   "hz": 126,
    "file": "a1.11a.wav",
-   "match": 0.975,
-   "sec": 8.48,
-   "heard": "Sejak Oktober 2026, kantor di larang nahan ijaza asli buat jaminan, paspor buku nikah BPKB sama aja.",
-   "mtime": 1798221916.8359594
+   "match": 0.98,
+   "sec": 7.84,
+   "heard": "Sejak Oktober 2026, kantor dilarang nahan Ijazah Asli buat jaminan. Paspor, Buku Nikah, BPKB sama aja.",
+   "mtime": 1798223345.6327221
   }
  ],
  "a2": [
   {
+   "hz": 137,
    "file": "a2.11a.wav",
    "match": 1.0,
    "sec": 2.88,
    "heard": "kecuali ijazah dari pendidikan yang mereka biayain.",
-   "mtime": 1798221916.836637
+   "mtime": 1798223345.6370583
   }
  ],
  "c2": [
   {
+   "hz": 135,
    "file": "c2.11a.wav",
    "match": 0.986,
-   "sec": 3.84,
-   "heard": "Ijazalu pernah ditahan? Tulis di komentar",
-   "mtime": 1798221916.872028
+   "sec": 3.2,
+   "heard": "Ija Zalu pernah ditahan? Tulis di komentar",
+   "mtime": 1798223345.6396508
   }
  ],
  "t2": [
   {
+   "hz": 149,
    "file": "t2.11a.wav",
    "match": 1.0,
    "sec": 1.92,
    "heard": "2. Masa percobaan",
-   "mtime": 1798221916.8410501
+   "mtime": 1798223345.6409695
   }
  ],
  "b1": [
   {
+   "hz": 137,
    "file": "b1.11a.wav",
-   "match": 0.971,
-   "sec": 6.56,
-   "heard": "Kalo lu karyawan kontrak, masa percobaan itu ga boleh, ditulis pun batal demi hukum",
-   "mtime": 1798221916.8450935
+   "match": 0.986,
+   "sec": 5.44,
+   "heard": "Kalau lo karyawan kontrak masa percobaan itu nggak boleh, ditulis pun batal demi hukum.",
+   "mtime": 1798223345.644023
   }
  ],
  "b2": [
   {
+   "hz": 146,
    "file": "b2.11a.wav",
    "match": 0.993,
-   "sec": 5.12,
-   "heard": "Karyawan tetap boleh, maksimal 3 bulan, gajinya gak boleh dibawa upah minimum.",
-   "mtime": 1798221916.8480804
+   "sec": 4.16,
+   "heard": "Karyawan tetap boleh, maksimal 3 bulan, gajinya nggak boleh dibawa upah minimum.",
+   "mtime": 1798223345.644722
   }
  ],
  "t3": [
   {
-   "file": "t3.12a.wav",
-   "match": 1.0,
-   "sec": 2.4,
-   "heard": "3. Lama kontraknya",
-   "mtime": 1798221956.5498006
-  },
-  {
-   "file": "t3.12b.wav",
-   "match": 1.0,
-   "sec": 2.24,
-   "heard": "Tiga, lama kontraknya",
-   "mtime": 1798221956.5511255
-  },
-  {
+   "hz": 142,
    "file": "t3.11a.wav",
-   "match": 0.875,
-   "sec": 1.6,
-   "heard": "Lama kontraknya",
-   "mtime": 1798221916.848637
-  },
-  {
-   "file": "t3.12c.wav",
-   "match": 0.875,
+   "match": 1.0,
    "sec": 1.92,
-   "heard": "Lama kontraknya",
-   "mtime": 1798221956.552236
+   "heard": "3. Lama kontraknya",
+   "mtime": 1798223345.6476138
   }
  ],
  "d1": [
   {
+   "hz": 121,
    "file": "d1.11a.wav",
    "match": 1.0,
-   "sec": 4.32,
-   "heard": "Paling lama dua tahun, cuma boleh diperpanjang dua kali, masing-masing setahun.",
-   "mtime": 1798221916.8523452
+   "sec": 4.48,
+   "heard": "Paling lama 2 tahun, cuma boleh diperpanjang 2 kali, masing-masing setahun.",
+   "mtime": 1798223345.649737
   }
  ],
  "d2": [
   {
+   "hz": 145,
    "file": "d2.11a.wav",
    "match": 1.0,
-   "sec": 4.16,
-   "heard": "Pas kontraknya habis, lu wajib dikasih uang kompensasi",
-   "mtime": 1798221916.852637
+   "sec": 3.36,
+   "heard": "Pas kontraknya habis, lu wajib dikasih uang kompensasi.",
+   "mtime": 1798223345.6516893
   }
  ],
  "t4": [
   {
-   "file": "t4.11a.wav",
+   "hz": 122,
+   "file": "t4.31c.wav",
    "match": 1.0,
-   "sec": 2.08,
+   "sec": 2.56,
    "heard": "4. ini pasal yang tadi",
-   "mtime": 1798221916.8561301
+   "mtime": 1798223704.7067013
+  },
+  {
+   "hz": 116,
+   "file": "t4.11a.wav",
+   "match": 0.977,
+   "sec": 2.72,
+   "heard": "M4 Ini pasal yang tadi",
+   "mtime": 1798223345.653438
+  },
+  {
+   "hz": 122,
+   "file": "t4.31a.wav",
+   "match": 0.977,
+   "sec": 1.76,
+   "heard": "A4, ini pasal yang tadi",
+   "mtime": 1798223704.7043626
+  },
+  {
+   "hz": 143,
+   "file": "t4.31b.wav",
+   "match": 0.977,
+   "sec": 1.92,
+   "heard": "M4. Ini pasal yang tadi.",
+   "mtime": 1798223704.7054913
   }
  ],
  "e1": [
   {
+   "hz": 133,
    "file": "e1.11a.wav",
-   "match": 0.983,
-   "sec": 6.56,
-   "heard": "lu keluar sebelum kontraknya habis lu bisa diwajibin ganti rugi sebesar gaji lu sampe kontraknya selesai",
-   "mtime": 1798221916.8606372
+   "match": 1.0,
+   "sec": 7.2,
+   "heard": "Lu keluar sebelum kontraknya habis, Lu bisa diwajibin ganti rugi, Sebesar gaji lu, Sampai kontraknya selesai.",
+   "mtime": 1798223345.6567273
   }
  ],
  "e2": [
   {
+   "hz": 133,
    "file": "e2.11a.wav",
    "match": 1.0,
    "sec": 2.24,
    "heard": "Sisa 6 bulan berarti 6 bulan gaji",
-   "mtime": 1798221916.8639622
+   "mtime": 1798223345.6586227
   }
  ],
  "e3": [
   {
+   "hz": 146,
    "file": "e3.11a.wav",
    "match": 1.0,
-   "sec": 4.64,
+   "sec": 4.48,
    "heard": "Tapi ini berlaku dua arah, kantor yang mutusin duluan, mereka yang bayar lu.",
-   "mtime": 1798221916.8646371
+   "mtime": 1798223345.6616197
   }
  ],
  "e4": [
   {
+   "hz": 143,
    "file": "e4.11a.wav",
    "match": 1.0,
-   "sec": 4.0,
-   "heard": "mau keluar duluan, minta kesepakatan tertulis dulu",
-   "mtime": 1798221916.8683782
+   "sec": 3.04,
+   "heard": "Mau keluar duluan, minta kesepakatan tertulis dulu.",
+   "mtime": 1798223345.6634295
   }
  ],
  "c1": [
   {
-   "file": "c1.11a.wav",
+   "hz": 137,
+   "file": "c1.31a.wav",
    "match": 1.0,
-   "sec": 3.36,
-   "heard": "Simpan ini, buka lagi pas kontraknya dikasih",
-   "mtime": 1798221916.868637
+   "sec": 2.4,
+   "heard": "Simpan ini, buka lagi pas kontraknya dikasih.",
+   "mtime": 1798223704.6958363
+  },
+  {
+   "hz": 140,
+   "file": "c1.31b.wav",
+   "match": 1.0,
+   "sec": 3.2,
+   "heard": "Simpan ini, buka lagi pas kontraknya dikasih.",
+   "mtime": 1798223704.6974359
+  },
+  {
+   "hz": 153,
+   "file": "c1.31c.wav",
+   "match": 1.0,
+   "sec": 3.52,
+   "heard": "Simpan ini, buka lagi pas kontraknya dikasih.",
+   "mtime": 1798223704.6993873
+  },
+  {
+   "hz": 142,
+   "file": "c1.11a.wav",
+   "match": 0.96,
+   "sec": 2.56,
+   "heard": "Simpan ini bukan lagi pas kontraknya digasih.",
+   "mtime": 1798223345.665059
   }
  ]
 }

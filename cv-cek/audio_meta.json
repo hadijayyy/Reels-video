@@ -1,123 +1,123 @@
 {
- "duration": 58.743,
+ "duration": 60.47,
  "lines": [
   {
    "id": "h1",
    "voice": null,
    "start": 0.0,
-   "end": 2.682,
+   "end": 2.567,
    "take": "h1.11a.wav"
   },
   {
    "id": "h2",
    "voice": null,
-   "start": 2.802,
-   "end": 5.678,
-   "take": "h2.11b.wav"
+   "start": 2.687,
+   "end": 5.829,
+   "take": "h2.11a.wav"
   },
   {
    "id": "h3",
    "voice": null,
-   "start": 5.878,
-   "end": 11.051,
+   "start": 6.029,
+   "end": 11.385,
    "take": "h3.11a.wav"
   },
   {
    "id": "t1",
    "voice": null,
-   "start": 11.351,
-   "end": 13.126,
-   "take": "t1.12c.wav"
+   "start": 11.685,
+   "end": 13.224,
+   "take": "t1.11a.wav"
   },
   {
    "id": "a1",
    "voice": null,
-   "start": 13.266,
-   "end": 16.24,
+   "start": 13.364,
+   "end": 16.47,
    "take": "a1.11a.wav"
   },
   {
    "id": "a2",
    "voice": null,
-   "start": 16.44,
-   "end": 20.801,
+   "start": 16.67,
+   "end": 21.039,
    "take": "a2.11a.wav"
   },
   {
    "id": "t2",
    "voice": null,
-   "start": 21.101,
-   "end": 22.836,
+   "start": 21.339,
+   "end": 22.878,
    "take": "t2.11a.wav"
   },
   {
    "id": "b1",
    "voice": null,
-   "start": 22.976,
-   "end": 26.629,
+   "start": 23.018,
+   "end": 27.183,
    "take": "b1.11a.wav"
   },
   {
    "id": "b2",
    "voice": null,
-   "start": 26.829,
-   "end": 30.535,
+   "start": 27.383,
+   "end": 31.18,
    "take": "b2.11a.wav"
   },
   {
    "id": "t3",
    "voice": null,
-   "start": 30.835,
-   "end": 32.115,
+   "start": 31.48,
+   "end": 33.243,
    "take": "t3.11a.wav"
   },
   {
    "id": "d1",
    "voice": null,
-   "start": 32.255,
-   "end": 36.733,
+   "start": 33.383,
+   "end": 37.639,
    "take": "d1.11a.wav"
   },
   {
    "id": "c2",
    "voice": null,
-   "start": 37.033,
-   "end": 39.692,
+   "start": 37.939,
+   "end": 40.545,
    "take": "c2.11a.wav"
   },
   {
    "id": "t4",
    "voice": null,
-   "start": 39.992,
-   "end": 42.674,
-   "take": "t4.11a.wav"
+   "start": 40.845,
+   "end": 44.069,
+   "take": "t4.31a.wav"
   },
   {
    "id": "e1",
    "voice": null,
-   "start": 42.834,
-   "end": 47.69,
+   "start": 44.229,
+   "end": 49.623,
    "take": "e1.11a.wav"
   },
   {
    "id": "e2",
    "voice": null,
-   "start": 47.89,
-   "end": 51.989,
+   "start": 49.823,
+   "end": 53.677,
    "take": "e2.11a.wav"
   },
   {
    "id": "e3",
    "voice": null,
-   "start": 52.229,
-   "end": 56.683,
+   "start": 53.917,
+   "end": 58.373,
    "take": "e3.11a.wav"
   },
   {
    "id": "c1",
    "voice": null,
-   "start": 56.983,
-   "end": 58.743,
+   "start": 58.673,
+   "end": 60.47,
    "take": "c1.11a.wav"
   }
  ],
@@ -125,877 +125,877 @@
   {
    "text": "Udah",
    "start": 0.06,
-   "end": 0.281,
+   "end": 0.22,
    "line": "h1"
   },
   {
    "text": "50",
-   "start": 0.301,
-   "end": 0.744,
+   "start": 0.281,
+   "end": 0.762,
    "line": "h1"
   },
   {
    "text": "lamaran.",
-   "start": 0.784,
-   "end": 1.246,
+   "start": 0.782,
+   "end": 1.203,
    "line": "h1"
   },
   {
    "text": "Nggak",
-   "start": 1.596,
-   "end": 1.777,
+   "start": 1.223,
+   "end": 1.825,
    "line": "h1"
   },
   {
    "text": "ada",
-   "start": 1.818,
-   "end": 1.958,
+   "start": 1.825,
+   "end": 1.925,
    "line": "h1"
   },
   {
    "text": "yang",
-   "start": 1.999,
-   "end": 2.119,
+   "start": 1.925,
+   "end": 2.025,
    "line": "h1"
   },
   {
    "text": "bales.",
-   "start": 2.159,
-   "end": 2.562,
+   "start": 2.045,
+   "end": 2.447,
    "line": "h1"
   },
   {
    "text": "Katanya",
-   "start": 2.842,
-   "end": 3.183,
+   "start": 2.707,
+   "end": 3.048,
    "line": "h2"
   },
   {
    "text": "CV",
-   "start": 3.263,
-   "end": 3.483,
+   "start": 3.108,
+   "end": 3.35,
    "line": "h2"
   },
   {
    "text": "lu",
-   "start": 3.544,
-   "end": 3.604,
+   "start": 3.41,
+   "end": 3.49,
    "line": "h2"
   },
   {
    "text": "ditolak",
-   "start": 3.664,
-   "end": 4.045,
+   "start": 3.551,
+   "end": 3.973,
    "line": "h2"
   },
   {
    "text": "robot.",
-   "start": 4.105,
-   "end": 4.466,
+   "start": 4.093,
+   "end": 4.435,
    "line": "h2"
   },
   {
    "text": "Ternyata",
-   "start": 4.816,
-   "end": 5.177,
+   "start": 4.785,
+   "end": 5.187,
    "line": "h2"
   },
   {
    "text": "bukan.",
-   "start": 5.237,
-   "end": 5.558,
+   "start": 5.307,
+   "end": 5.709,
    "line": "h2"
   },
   {
    "text": "Satu",
-   "start": 5.938,
-   "end": 6.159,
+   "start": 6.089,
+   "end": 6.35,
    "line": "h3"
   },
   {
    "text": "loker",
-   "start": 6.219,
-   "end": 6.62,
+   "start": 6.43,
+   "end": 6.771,
    "line": "h3"
   },
   {
    "text": "rata-rata",
-   "start": 6.89,
-   "end": 7.432,
+   "start": 6.811,
+   "end": 7.333,
    "line": "h3"
   },
   {
    "text": "dapat",
-   "start": 7.572,
-   "end": 7.813,
+   "start": 7.603,
+   "end": 7.944,
    "line": "h3"
   },
   {
    "text": "500",
-   "start": 7.853,
-   "end": 8.274,
+   "start": 8.065,
+   "end": 8.607,
    "line": "h3"
   },
   {
    "text": "lamaran.",
-   "start": 8.334,
-   "end": 8.776,
+   "start": 8.647,
+   "end": 9.149,
    "line": "h3"
   },
   {
    "text": "Cek",
-   "start": 9.126,
-   "end": 9.306,
+   "start": 9.499,
+   "end": 9.639,
    "line": "h3"
   },
   {
    "text": "4",
-   "start": 9.366,
-   "end": 9.607,
+   "start": 9.699,
+   "end": 9.96,
    "line": "h3"
   },
   {
    "text": "ini",
-   "start": 9.687,
-   "end": 9.848,
+   "start": 10.061,
+   "end": 10.241,
    "line": "h3"
   },
   {
    "text": "biar",
-   "start": 9.928,
-   "end": 10.109,
+   "start": 10.322,
+   "end": 10.502,
    "line": "h3"
   },
   {
    "text": "punya",
-   "start": 10.169,
-   "end": 10.369,
+   "start": 10.542,
+   "end": 10.743,
    "line": "h3"
   },
   {
    "text": "lu",
-   "start": 10.43,
-   "end": 10.49,
+   "start": 10.803,
+   "end": 10.843,
    "line": "h3"
   },
   {
    "text": "kebaca.",
-   "start": 10.55,
-   "end": 10.931,
+   "start": 10.904,
+   "end": 11.265,
    "line": "h3"
   },
   {
    "text": "Satu.",
-   "start": 11.411,
-   "end": 11.732,
+   "start": 11.725,
+   "end": 12.027,
    "line": "t1"
   },
   {
    "text": "Tes",
-   "start": 12.082,
-   "end": 12.263,
+   "start": 12.377,
+   "end": 12.539,
    "line": "t1"
   },
   {
    "text": "copy",
-   "start": 12.323,
-   "end": 12.544,
+   "start": 12.579,
+   "end": 12.821,
    "line": "t1"
   },
   {
    "text": "paste.",
-   "start": 12.665,
-   "end": 13.006,
+   "start": 12.901,
+   "end": 13.123,
    "line": "t1"
   },
   {
    "text": "Buka",
-   "start": 13.326,
-   "end": 13.507,
+   "start": 13.424,
+   "end": 13.584,
    "line": "a1"
   },
   {
    "text": "CV",
-   "start": 13.588,
-   "end": 13.829,
+   "start": 13.664,
+   "end": 13.925,
    "line": "a1"
   },
   {
    "text": "lu,",
-   "start": 13.97,
-   "end": 14.07,
+   "start": 13.985,
+   "end": 14.085,
    "line": "a1"
   },
   {
    "text": "blok",
-   "start": 14.231,
-   "end": 14.412,
+   "start": 14.355,
+   "end": 14.516,
    "line": "a1"
   },
   {
    "text": "semua,",
-   "start": 14.472,
-   "end": 14.753,
+   "start": 14.576,
+   "end": 14.877,
    "line": "a1"
   },
   {
    "text": "terus",
-   "start": 14.834,
-   "end": 15.075,
+   "start": 15.147,
+   "end": 15.327,
    "line": "a1"
   },
   {
    "text": "tempel",
-   "start": 15.135,
-   "end": 15.457,
+   "start": 15.367,
+   "end": 15.728,
    "line": "a1"
   },
   {
    "text": "di",
-   "start": 15.497,
-   "end": 15.557,
+   "start": 15.768,
+   "end": 15.828,
    "line": "a1"
   },
   {
    "text": "catatan.",
-   "start": 15.597,
-   "end": 16.12,
+   "start": 15.868,
+   "end": 16.35,
    "line": "a1"
   },
   {
    "text": "Kosong?",
-   "start": 16.5,
-   "end": 16.861,
+   "start": 16.69,
+   "end": 17.071,
    "line": "a2"
   },
   {
    "text": "Berarti",
-   "start": 17.211,
-   "end": 17.512,
+   "start": 17.421,
+   "end": 17.742,
    "line": "a2"
   },
   {
    "text": "CV",
-   "start": 17.593,
-   "end": 17.833,
+   "start": 17.822,
+   "end": 18.083,
    "line": "a2"
   },
   {
    "text": "lu",
-   "start": 17.894,
-   "end": 17.974,
+   "start": 18.143,
+   "end": 18.203,
    "line": "a2"
   },
   {
    "text": "cuma",
-   "start": 18.014,
-   "end": 18.195,
+   "start": 18.243,
+   "end": 18.403,
    "line": "a2"
   },
   {
    "text": "gambar.",
-   "start": 18.295,
-   "end": 18.656,
+   "start": 18.504,
+   "end": 18.845,
    "line": "a2"
   },
   {
    "text": "Urutannya",
-   "start": 19.006,
-   "end": 19.347,
+   "start": 19.195,
+   "end": 19.596,
    "line": "a2"
   },
   {
    "text": "ngacak?",
-   "start": 19.387,
-   "end": 19.729,
+   "start": 19.596,
+   "end": 19.997,
    "line": "a2"
   },
   {
    "text": "Rapihin",
-   "start": 20.079,
-   "end": 20.5,
+   "start": 20.318,
+   "end": 20.659,
    "line": "a2"
   },
   {
    "text": "dulu.",
-   "start": 20.54,
-   "end": 20.721,
+   "start": 20.699,
+   "end": 20.919,
    "line": "a2"
   },
   {
    "text": "Dua.",
-   "start": 21.161,
-   "end": 21.382,
+   "start": 21.399,
+   "end": 21.581,
    "line": "t2"
   },
   {
    "text": "Samain",
-   "start": 21.732,
-   "end": 22.173,
+   "start": 21.931,
+   "end": 22.233,
    "line": "t2"
   },
   {
    "text": "bahasanya.",
-   "start": 22.213,
-   "end": 22.755,
+   "start": 22.273,
+   "end": 22.777,
    "line": "t2"
   },
   {
    "text": "Di",
-   "start": 23.016,
-   "end": 23.076,
+   "start": 23.038,
+   "end": 23.098,
    "line": "b1"
   },
   {
    "text": "loker",
-   "start": 23.116,
-   "end": 23.397,
+   "start": 23.178,
+   "end": 23.518,
    "line": "b1"
   },
   {
    "text": "tulisannya",
-   "start": 23.438,
-   "end": 23.859,
+   "start": 23.559,
+   "end": 23.959,
    "line": "b1"
   },
   {
    "text": "admin",
-   "start": 23.94,
-   "end": 24.181,
+   "start": 24.039,
+   "end": 24.3,
    "line": "b1"
   },
   {
    "text": "gudang.",
-   "start": 24.241,
-   "end": 24.562,
+   "start": 24.36,
+   "end": 24.72,
    "line": "b1"
   },
   {
    "text": "Di",
-   "start": 24.912,
-   "end": 24.993,
+   "start": 25.07,
+   "end": 25.171,
    "line": "b1"
   },
   {
    "text": "CV",
-   "start": 25.033,
-   "end": 25.254,
+   "start": 25.291,
+   "end": 25.611,
    "line": "b1"
   },
   {
    "text": "lu,",
-   "start": 25.334,
-   "end": 25.415,
+   "start": 25.671,
+   "end": 25.792,
    "line": "b1"
   },
   {
    "text": "staf",
-   "start": 25.685,
-   "end": 25.885,
+   "start": 26.062,
+   "end": 26.262,
    "line": "b1"
   },
   {
    "text": "operasional.",
-   "start": 25.966,
-   "end": 26.568,
+   "start": 26.342,
+   "end": 27.063,
    "line": "b1"
   },
   {
    "text": "Kalau",
-   "start": 26.849,
-   "end": 27.029,
+   "start": 27.403,
+   "end": 27.684,
    "line": "b2"
   },
   {
    "text": "kerjaannya",
-   "start": 27.069,
-   "end": 27.51,
+   "start": 27.724,
+   "end": 28.185,
    "line": "b2"
   },
   {
    "text": "emang",
-   "start": 27.57,
-   "end": 27.75,
+   "start": 28.265,
+   "end": 28.445,
    "line": "b2"
   },
   {
    "text": "sama,",
-   "start": 27.791,
-   "end": 28.111,
+   "start": 28.486,
+   "end": 28.806,
    "line": "b2"
   },
   {
    "text": "pakai",
-   "start": 28.381,
-   "end": 28.602,
+   "start": 29.067,
+   "end": 29.267,
    "line": "b2"
   },
   {
    "text": "kata",
-   "start": 28.642,
-   "end": 28.822,
+   "start": 29.287,
+   "end": 29.448,
    "line": "b2"
   },
   {
    "text": "mereka.",
-   "start": 28.882,
-   "end": 29.223,
+   "start": 29.508,
+   "end": 29.828,
    "line": "b2"
   },
   {
    "text": "Tapi",
-   "start": 29.573,
-   "end": 29.753,
+   "start": 30.178,
+   "end": 30.399,
    "line": "b2"
   },
   {
    "text": "jangan",
-   "start": 29.813,
-   "end": 30.034,
+   "start": 30.459,
+   "end": 30.659,
    "line": "b2"
   },
   {
    "text": "ngarang.",
-   "start": 30.074,
-   "end": 30.434,
+   "start": 30.679,
+   "end": 31.06,
    "line": "b2"
   },
   {
    "text": "Tiga.",
-   "start": 30.875,
-   "end": 31.058,
+   "start": 31.5,
+   "end": 31.763,
    "line": "t3"
   },
   {
    "text": "Cek",
-   "start": 31.343,
-   "end": 31.464,
+   "start": 32.113,
+   "end": 32.275,
    "line": "t3"
   },
   {
    "text": "nomor",
-   "start": 31.505,
-   "end": 31.688,
+   "start": 32.315,
+   "end": 32.618,
    "line": "t3"
   },
   {
    "text": "HP",
-   "start": 31.729,
-   "end": 31.891,
+   "start": 32.678,
+   "end": 32.941,
    "line": "t3"
   },
   {
    "text": "lu.",
-   "start": 31.952,
-   "end": 32.033,
+   "start": 33.042,
+   "end": 33.123,
    "line": "t3"
   },
   {
    "text": "Jangan",
-   "start": 32.315,
-   "end": 32.615,
+   "start": 33.443,
+   "end": 33.684,
    "line": "d1"
   },
   {
    "text": "ditaruh",
-   "start": 32.655,
-   "end": 32.976,
+   "start": 33.704,
+   "end": 34.005,
    "line": "d1"
   },
   {
    "text": "di",
-   "start": 32.996,
-   "end": 33.056,
+   "start": 34.005,
+   "end": 34.086,
    "line": "d1"
   },
   {
    "text": "header,",
-   "start": 33.116,
-   "end": 33.477,
+   "start": 34.126,
+   "end": 34.387,
    "line": "d1"
   },
   {
    "text": "di",
-   "start": 33.597,
-   "end": 33.658,
+   "start": 34.447,
+   "end": 34.508,
    "line": "d1"
   },
   {
    "text": "situ",
-   "start": 33.698,
-   "end": 33.898,
+   "start": 34.568,
+   "end": 34.829,
    "line": "d1"
   },
   {
    "text": "bisa",
-   "start": 33.978,
-   "end": 34.179,
+   "start": 35.099,
+   "end": 35.28,
    "line": "d1"
   },
   {
    "text": "nggak",
-   "start": 34.199,
-   "end": 34.379,
+   "start": 35.3,
+   "end": 35.441,
    "line": "d1"
   },
   {
    "text": "kebaca.",
-   "start": 34.399,
-   "end": 34.8,
+   "start": 35.481,
+   "end": 35.863,
    "line": "d1"
   },
   {
    "text": "Terus",
-   "start": 35.15,
-   "end": 35.33,
+   "start": 36.213,
+   "end": 36.414,
    "line": "d1"
   },
   {
    "text": "coba",
-   "start": 35.391,
-   "end": 35.651,
+   "start": 36.494,
+   "end": 36.715,
    "line": "d1"
   },
   {
    "text": "telepon",
-   "start": 35.771,
-   "end": 36.152,
+   "start": 36.775,
+   "end": 37.097,
    "line": "d1"
   },
   {
    "text": "nomornya.",
-   "start": 36.172,
-   "end": 36.613,
+   "start": 37.117,
+   "end": 37.519,
    "line": "d1"
   },
   {
    "text": "Lu",
-   "start": 37.073,
-   "end": 37.154,
+   "start": 37.999,
+   "end": 38.12,
    "line": "c2"
   },
   {
    "text": "udah",
-   "start": 37.174,
-   "end": 37.314,
+   "start": 38.16,
+   "end": 38.301,
    "line": "c2"
   },
   {
    "text": "ngirim",
-   "start": 37.314,
-   "end": 37.575,
+   "start": 38.301,
+   "end": 38.543,
    "line": "c2"
   },
   {
    "text": "berapa",
-   "start": 37.615,
-   "end": 37.836,
+   "start": 38.563,
+   "end": 38.785,
    "line": "c2"
   },
   {
    "text": "lamaran?",
-   "start": 37.896,
-   "end": 38.338,
+   "start": 38.805,
+   "end": 39.208,
    "line": "c2"
   },
   {
    "text": "Tulis",
-   "start": 38.688,
-   "end": 38.929,
+   "start": 39.558,
+   "end": 39.82,
    "line": "c2"
   },
   {
    "text": "di",
-   "start": 38.969,
-   "end": 39.029,
+   "start": 39.88,
+   "end": 39.941,
    "line": "c2"
   },
   {
    "text": "komentar.",
-   "start": 39.089,
-   "end": 39.591,
+   "start": 39.981,
+   "end": 40.445,
    "line": "c2"
   },
   {
    "text": "Empat.",
-   "start": 40.052,
-   "end": 40.373,
+   "start": 40.905,
+   "end": 41.226,
    "line": "t4"
   },
   {
    "text": "Ini",
-   "start": 40.723,
-   "end": 40.864,
+   "start": 41.576,
+   "end": 41.756,
    "line": "t4"
   },
   {
    "text": "yang",
-   "start": 40.924,
-   "end": 41.045,
+   "start": 41.796,
+   "end": 41.936,
    "line": "t4"
   },
   {
    "text": "beneran",
-   "start": 41.065,
-   "end": 41.367,
+   "start": 41.976,
+   "end": 42.297,
    "line": "t4"
   },
   {
    "text": "bisa",
-   "start": 41.407,
-   "end": 41.588,
+   "start": 42.377,
+   "end": 42.617,
    "line": "t4"
   },
   {
    "text": "nolak",
-   "start": 41.628,
-   "end": 41.869,
+   "start": 42.887,
+   "end": 43.188,
    "line": "t4"
   },
   {
    "text": "lu",
-   "start": 41.93,
-   "end": 41.99,
+   "start": 43.248,
+   "end": 43.308,
    "line": "t4"
   },
   {
    "text": "otomatis.",
-   "start": 42.07,
-   "end": 42.573,
+   "start": 43.388,
+   "end": 43.949,
    "line": "t4"
   },
   {
    "text": "Pertanyaan",
-   "start": 42.854,
-   "end": 43.415,
+   "start": 44.229,
+   "end": 44.831,
    "line": "e1"
   },
   {
    "text": "ya",
-   "start": 43.475,
-   "end": 43.535,
+   "start": 44.891,
+   "end": 44.971,
    "line": "e1"
   },
   {
    "text": "atau",
-   "start": 43.555,
-   "end": 43.715,
+   "start": 45.031,
+   "end": 45.212,
    "line": "e1"
   },
   {
    "text": "nggak",
-   "start": 43.715,
-   "end": 43.876,
+   "start": 45.212,
+   "end": 45.493,
    "line": "e1"
   },
   {
    "text": "di",
-   "start": 43.896,
-   "end": 43.956,
+   "start": 45.533,
+   "end": 45.613,
    "line": "e1"
   },
   {
    "text": "formulirnya.",
-   "start": 43.996,
-   "end": 44.637,
+   "start": 45.653,
+   "end": 46.295,
    "line": "e1"
   },
   {
    "text": "Kayak,",
-   "start": 44.987,
-   "end": 45.308,
+   "start": 46.536,
+   "end": 46.817,
    "line": "e1"
   },
   {
    "text": "punya",
-   "start": 45.578,
-   "end": 45.818,
+   "start": 47.087,
+   "end": 47.327,
    "line": "e1"
   },
   {
    "text": "SIM?",
-   "start": 45.938,
-   "end": 46.159,
+   "start": 47.468,
+   "end": 47.668,
    "line": "e1"
   },
   {
    "text": "Bersedia",
-   "start": 46.509,
-   "end": 46.909,
+   "start": 48.018,
+   "end": 48.52,
    "line": "e1"
   },
   {
    "text": "pindah",
-   "start": 46.969,
-   "end": 47.21,
+   "start": 48.741,
+   "end": 49.122,
    "line": "e1"
   },
   {
    "text": "kota?",
-   "start": 47.25,
-   "end": 47.57,
+   "start": 49.182,
+   "end": 49.503,
    "line": "e1"
   },
   {
    "text": "25",
-   "start": 47.95,
-   "end": 48.552,
+   "start": 49.883,
+   "end": 50.484,
    "line": "e2"
   },
   {
    "text": "rekruter",
-   "start": 48.612,
-   "end": 49.033,
+   "start": 50.544,
+   "end": 50.984,
    "line": "e2"
   },
   {
    "text": "di",
-   "start": 49.073,
-   "end": 49.133,
+   "start": 51.024,
+   "end": 51.085,
    "line": "e2"
   },
   {
    "text": "Amerika",
-   "start": 49.193,
-   "end": 49.635,
+   "start": 51.145,
+   "end": 51.505,
    "line": "e2"
   },
   {
    "text": "ditanya",
-   "start": 49.775,
-   "end": 50.096,
+   "start": 51.605,
+   "end": 51.946,
    "line": "e2"
   },
   {
    "text": "soal",
-   "start": 50.156,
-   "end": 50.376,
+   "start": 51.986,
+   "end": 52.206,
    "line": "e2"
   },
   {
    "text": "ini.",
-   "start": 50.456,
-   "end": 50.637,
+   "start": 52.266,
+   "end": 52.446,
    "line": "e2"
   },
   {
    "text": "Semuanya",
-   "start": 50.987,
-   "end": 51.408,
+   "start": 52.796,
+   "end": 53.157,
    "line": "e2"
   },
   {
    "text": "pakai.",
-   "start": 51.468,
-   "end": 51.889,
+   "start": 53.217,
+   "end": 53.557,
    "line": "e2"
   },
   {
    "text": "Salah",
-   "start": 52.289,
-   "end": 52.55,
+   "start": 53.977,
+   "end": 54.258,
    "line": "e3"
   },
   {
    "text": "klik",
-   "start": 52.57,
-   "end": 52.751,
+   "start": 54.299,
+   "end": 54.479,
    "line": "e3"
   },
   {
    "text": "satu,",
-   "start": 52.811,
-   "end": 53.112,
+   "start": 54.499,
+   "end": 54.821,
    "line": "e3"
   },
   {
    "text": "lu",
-   "start": 53.382,
-   "end": 53.463,
+   "start": 55.091,
+   "end": 55.151,
    "line": "e3"
   },
   {
    "text": "bisa",
-   "start": 53.503,
-   "end": 53.683,
+   "start": 55.231,
+   "end": 55.412,
    "line": "e3"
   },
   {
    "text": "gugur",
-   "start": 53.764,
-   "end": 54.025,
+   "start": 55.512,
+   "end": 55.854,
    "line": "e3"
   },
   {
    "text": "sebelum",
-   "start": 54.085,
-   "end": 54.366,
+   "start": 55.954,
+   "end": 56.255,
    "line": "e3"
   },
   {
    "text": "CV",
-   "start": 54.426,
-   "end": 54.667,
+   "start": 56.316,
+   "end": 56.557,
    "line": "e3"
   },
   {
    "text": "lu",
-   "start": 54.727,
-   "end": 54.787,
+   "start": 56.617,
+   "end": 56.677,
    "line": "e3"
   },
   {
    "text": "dibuka.",
-   "start": 54.848,
-   "end": 55.209,
+   "start": 56.737,
+   "end": 57.099,
    "line": "e3"
   },
   {
    "text": "Jadi",
-   "start": 55.559,
-   "end": 55.76,
+   "start": 57.449,
+   "end": 57.589,
    "line": "e3"
   },
   {
    "text": "baca",
-   "start": 55.8,
-   "end": 56.02,
+   "start": 57.63,
+   "end": 57.81,
    "line": "e3"
   },
   {
    "text": "pelan-pelan.",
-   "start": 56.081,
-   "end": 56.582,
+   "start": 57.85,
+   "end": 58.272,
    "line": "e3"
   },
   {
    "text": "Simpan",
-   "start": 57.003,
-   "end": 57.327,
+   "start": 58.693,
+   "end": 59.077,
    "line": "c1"
   },
   {
    "text": "ini",
-   "start": 57.387,
-   "end": 57.549,
+   "start": 59.117,
+   "end": 59.259,
    "line": "c1"
   },
   {
    "text": "buat",
-   "start": 57.65,
-   "end": 57.812,
+   "start": 59.319,
+   "end": 59.481,
    "line": "c1"
   },
   {
    "text": "lamaran",
-   "start": 57.853,
-   "end": 58.176,
+   "start": 59.521,
+   "end": 59.865,
    "line": "c1"
   },
   {
    "text": "berikutnya.",
-   "start": 58.217,
-   "end": 58.642,
+   "start": 59.905,
+   "end": 60.35,
    "line": "c1"
   }
  ]

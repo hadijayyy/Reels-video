@@ -41,9 +41,9 @@ Ini dibaca dari satu reel. Hubungan sebab-akibatnya dugaan, belum diuji.
 
 | | Reel asli | [kontrak-cek](../kontrak-cek) | [ktp-cek](../ktp-cek) | [cv-cek](../cv-cek) |
 |---|---|---|---|---|
-| Durasi | 104,8 dtk | 68,3 dtk | 64,2 dtk | 59,6 dtk |
+| Durasi | 104,8 dtk | 65,8 dtk | 63,3 dtk | 61,3 dtk |
 | Teks besar pertama | sekitar 1 dtk | frame 0 | frame 0 | frame 0 |
-| Potongan pertama | 3,6 dtk | 1,4 dtk | 1,3 dtk | 1,7 dtk |
-| Langkah 1 | 18,3 dtk | 9,8 dtk | 8,3 dtk | 11,5 dtk |
-| Pertanyaan komentar | tidak ada | 22,4 dtk | 26,8 dtk | 37,2 dtk |
-| Penutup | 8 dtk | 3,5 dtk | 3,3 dtk | 2,5 dtk |
+| Potongan pertama | 3,6 dtk | 1,4 dtk | 1,3 dtk | 1,3 dtk |
+| Langkah 1 | 18,3 dtk | 8,6 dtk | 8,1 dtk | 11,8 dtk |
+| Pertanyaan komentar | tidak ada | 20,8 dtk | 25,3 dtk | 38,1 dtk |
+| Penutup | 8 dtk | 2,9 dtk | 2,6 dtk | 2,5 dtk |

@@ -16,7 +16,7 @@ Visual animasi, suara AI.
 
 #lokerindonesia #kontrakkerja #ijazah #freshgraduate #cekdulu
 
-**Teks cover:** LU KETERIMA KERJA! IJAZAH ASLI LU DIMINTA, detik 2,5.
+**Teks cover:** LU KETERIMA KERJA! IJAZAH ASLI LU DIMINTA, detik 2.
 
 **Saat posting:** nyalakan label konten AI, dan cek kolom komentarnya terbuka.
 
