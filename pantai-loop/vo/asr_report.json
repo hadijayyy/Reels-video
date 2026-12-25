@@ -1,0 +1,213 @@
+{
+ "h1": [
+  {
+   "file": "h1.11a.wav",
+   "match": 1.0,
+   "sec": 2.88,
+   "heard": "Di pantai ini ada satu bagian yang airnya tenang",
+   "mtime": 1798173909.440176
+  },
+  {
+   "file": "h1.11c.wav",
+   "match": 1.0,
+   "sec": 3.2,
+   "heard": "Di pantai ini ada satu bagian yang airnya tenang",
+   "mtime": 1798173909.4441972
+  },
+  {
+   "file": "h1.11b.wav",
+   "match": 0.975,
+   "sec": 3.36,
+   "heard": "Bipantai ini ada satu bagian yang airnya tenang",
+   "mtime": 1798173909.4407954
+  }
+ ],
+ "h2": [
+  {
+   "file": "h2.11a.wav",
+   "match": 1.0,
+   "sec": 1.28,
+   "heard": "Justru di situ orang keseret",
+   "mtime": 1798173909.4453437
+  },
+  {
+   "file": "h2.11b.wav",
+   "match": 1.0,
+   "sec": 1.6,
+   "heard": "Justru disitu orang keseret",
+   "mtime": 1798173909.4465313
+  },
+  {
+   "file": "h2.11c.wav",
+   "match": 1.0,
+   "sec": 1.6,
+   "heard": "justru di situ orang keseret",
+   "mtime": 1798173909.4477267
+  }
+ ],
+ "q1": [
+  {
+   "file": "q1.11a.wav",
+   "match": 0.914,
+   "sec": 1.44,
+   "heard": "Oh, malah yang tenang",
+   "mtime": 1798173909.4486175
+  }
+ ],
+ "a1": [
+  {
+   "file": "a1.11a.wav",
+   "match": 1.0,
+   "sec": 4.48,
+   "heard": "Ombak di kiri kanannya dorong air ke pantai Air itu harus balik ke laut",
+   "mtime": 1798173909.4487956
+  }
+ ],
+ "q2": [
+  {
+   "file": "q2.11a.wav",
+   "match": 1.0,
+   "sec": 1.6,
+   "heard": "Baliknya lewat mana?",
+   "mtime": 1798173909.4517822
+  }
+ ],
+ "a2": [
+  {
+   "file": "a2.11a.wav",
+   "match": 0.987,
+   "sec": 3.2,
+   "heard": "lewat bagian yang tenang tadi namanya ripkarn",
+   "mtime": 1798173909.4535732
+  }
+ ],
+ "q3": [
+  {
+   "file": "q3.12a.wav",
+   "match": 1.0,
+   "sec": 1.28,
+   "heard": "Emang sekenceng apa?",
+   "mtime": 1798173936.3588142
+  },
+  {
+   "file": "q3.12b.wav",
+   "match": 1.0,
+   "sec": 1.12,
+   "heard": "Emang sekenceng apa?",
+   "mtime": 1798173936.3595877
+  },
+  {
+   "file": "q3.12c.wav",
+   "match": 1.0,
+   "sec": 1.44,
+   "heard": "Emang sekenceng apa?",
+   "mtime": 1798173936.3602858
+  },
+  {
+   "file": "q3.11a.wav",
+   "match": 0.765,
+   "sec": 1.44,
+   "heard": "Semang, Sakiteng Apa",
+   "mtime": 1798173909.4546845
+  }
+ ],
+ "a3": [
+  {
+   "file": "a3.11a.wav",
+   "match": 0.914,
+   "sec": 4.32,
+   "heard": "Bisa lebih dari 2 meter per detik Pernah Olympia saja kalah",
+   "mtime": 1798173909.456811
+  }
+ ],
+ "q4": [
+  {
+   "file": "q4.11a.wav",
+   "match": 1.0,
+   "sec": 1.6,
+   "heard": "Tinggal berenang balik kan?",
+   "mtime": 1798173909.4581165
+  }
+ ],
+ "a4": [
+  {
+   "file": "a4.11a.wav",
+   "match": 0.989,
+   "sec": 4.32,
+   "heard": "Itu yang bikin orang tenggelam Tenagannya habis duluan",
+   "mtime": 1798173909.460189
+  }
+ ],
+ "q5": [
+  {
+   "file": "q5.11a.wav",
+   "match": 1.0,
+   "sec": 1.12,
+   "heard": "terus harus kemana",
+   "mtime": 1798173909.4611495
+  }
+ ],
+ "t1": [
+  {
+   "file": "t1.11a.wav",
+   "match": 0.933,
+   "sec": 4.48,
+   "heard": "Nangkemung dulu jangan dilawan, terus bernang kesamping sejajar pantai",
+   "mtime": 1798173909.4633749
+  }
+ ],
+ "q6": [
+  {
+   "file": "q6.11a.wav",
+   "match": 0.936,
+   "sec": 1.44,
+   "heard": "Kalo temen gue yang keseret",
+   "mtime": 1798173909.4645188
+  }
+ ],
+ "a7": [
+  {
+   "file": "a7.11a.wav",
+   "match": 0.994,
+   "sec": 7.04,
+   "heard": "Jangan Yusul, di Parang Tritis, April 2025, satu orang keseret dua temennya nolongin.",
+   "mtime": 1798173909.4677773
+  }
+ ],
+ "q7": [
+  {
+   "file": "q7.11a.wav",
+   "match": 1.0,
+   "sec": 1.12,
+   "heard": "Terus mereka selamat",
+   "mtime": 1798173909.4687643
+  }
+ ],
+ "a8": [
+  {
+   "file": "a8.11a.wav",
+   "match": 0.977,
+   "sec": 4.64,
+   "heard": "Yang keseret selamat, satu penolong yang gak ketemu sampai pencarian ditutup",
+   "mtime": 1798173909.4709861
+  }
+ ],
+ "t2": [
+  {
+   "file": "t2.11a.wav",
+   "match": 1.0,
+   "sec": 3.36,
+   "heard": "jadi lempar pelampung, terus panggil penjaga pantai",
+   "mtime": 1798173909.4730458
+  }
+ ],
+ "c1": [
+  {
+   "file": "c1.11a.wav",
+   "match": 0.977,
+   "sec": 2.56,
+   "heard": "Kirim ini ke teman yang mau kepantai akhir tahun ini",
+   "mtime": 1798173909.474395
+  }
+ ]
+}

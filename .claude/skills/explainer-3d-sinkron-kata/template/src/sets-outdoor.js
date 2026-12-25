@@ -89,10 +89,10 @@ export function outdoorSets({ scene, std, mesh, canvasTex, softDot, rng, sky }) 
   // swimmers: chest deep, arms up when tired
   const swim = [0xe8c93c, 0x3d6fae, 0xc4694b].map(c => { const q = person(c); scene.add(q); return q; });
 
-  const hotC = new THREE.Color(0x4a0d04), poses = (list, arr) => arr.forEach((q, i) => { const o = list && list[i]; q.visible = !!o; if (o) q.pose(o); });
+  const hotC = new THREE.Color(0x4a0d04), litC = new THREE.Color(0xffa51f), poses = (list, arr) => arr.forEach((q, i) => { const o = list && list[i]; q.visible = !!o; if (o) q.pose(o); });
   /** Extra parameters. day: 1 = blue daytime sky. people: [pose…], used by every set.
    *  well:   full (near wall closed, for looking straight down), rope: [x0,y0,z0, x1,y1,z1] | null, light 0..1
-   *  hill:   dist (metres rolled), heat 0..1, brake 0..1, brakeB 0..1 (rear), gas 0..1, smoke 0..1, riders 0..2, close: hand on the throttle instead of the rider
+   *  hill:   dist (metres rolled), heat 0..1, brake 0..1, brakeB 0..1 (rear), gas 0..1, smoke 0..1, riders 0..2, close: hand on the throttle instead of the rider, glow: pressed lever lights up
    *  clutch: gap 0..1, dist
    *  beach:  wave (speed, default 1), flow 0..1 red arrows, side 0..1 green arrow to swim along, swim: [pose…], ring: [x,y,z] | null, flag: [x,z] | null */
   function update(p) {
@@ -100,6 +100,7 @@ export function outdoorSets({ scene, std, mesh, canvasTex, softDot, rng, sky }) 
     if (p.rope) { const A = V(...p.rope.slice(0, 3)), B = V(...p.rope.slice(3)), L = A.distanceTo(B); rope.position.copy(A).lerp(B, .5); rope.scale.y = L; rope.quaternion.setFromUnitVectors(V(0, 1, 0), B.sub(A).normalize()); }
     if (well.visible) { const l = p.light ?? 1; well.full.visible = !!p.full; well.cut.visible = !p.full; well.L.intensity = 5 * l; well.L2.intensity = 5 * l; }
     if (hill.visible) { const d = p.dist || 0, h = p.heat || 0; move.forEach(o => { o.position.x = mod(o.x0 - d, LEN) - LEN / 2; }); bike.wheels.forEach(w => { w.rotation.z = -d / .27; }); bike.disc.rotation.y = -d / .27; bike.position.y = Math.sin(t * 23) * .006 * (p.shake ?? 1); bike.discM.color.setHex(0xaab2ba).lerp(hotC, h); bike.discM.emissiveIntensity = h * h * 1.5; hill.hot.intensity = 1.1 * h; bike.hand.visible = !!p.close; bike.fist.rotation.z = (p.gas || 0) * .8; bike.fing.forEach(f => { f.rotation.z = lerp(-1.9, -.12, clamp((p.brake || 0) * 3)); }); hill.L.intensity = 2.2;
+      if (!bike.levM) bike.levM = bike.levers.map(g => { const m = g.children[0].material.clone(); g.children[0].material = m; return [m, m.color.clone()]; }); bike.levM.forEach(([m, c], i) => { const k = p.glow ? clamp(i ? p.brake || 0 : p.brakeB || 0) : 0; m.color.copy(c).lerp(litC, k); m.emissive.copy(litC); m.emissiveIntensity = k * .9; const w = p.glow ? 1.7 + k * 1.1 : 1; bike.levers[i].children[0].scale.set(w, 1, w); });
       bike.levers[1].rotation.y = -(p.brake || 0) * .42; bike.levers[0].rotation.y = (p.brakeB ?? p.brake ?? 0) * .42; bike.levers[1].position.x = .3 - (p.brake || 0) * .016; bike.grips[1].rotation.z = (p.gas || 0) * 1.0; bike.stripe.forEach(s => { s.visible = !!p.close; }); bike.r1.visible = (p.riders ?? 1) > 0 && !p.close; bike.r2.visible = (p.riders ?? 1) > 1 && !p.close;
       bike.smoke.forEach((s, i) => { const k = (t * .55 + i / 14) % 1; s.position.set(.68 - k * (.5 + (i % 3) * .2), .32 + k * .75, .12 + Math.sin(i * 4) * .1); s.scale.setScalar(.12 + k * .5); s.material.opacity = (p.smoke || 0) * .5 * (1 - k) * Math.min(1, k * 6); }); }
     if (clutch.visible) { const g = p.gap || 0; clutch.a.position.x = -.36 - g * .55; clutch.b.position.x = .36 + g * .55; clutch.a.rotation.x = (p.dist || 0) * lerp(1, .12, g); clutch.b.rotation.x = (p.dist || 0) + (g < .02 ? 0 : 0) + Math.PI / 14; clutch.L.intensity = 24; }

@@ -1,0 +1,246 @@
+{
+ "h1": [
+  {
+   "file": "h1.11c.wav",
+   "match": 0.974,
+   "sec": 3.2,
+   "heard": "Lu turun gunung naik motor matik Remnya normal",
+   "mtime": 1798173773.025423
+  },
+  {
+   "file": "h1.11b.wav",
+   "match": 0.962,
+   "sec": 3.04,
+   "heard": "Lu turun gundung naik motor matik. Remnya normal.",
+   "mtime": 1798173773.0234342
+  },
+  {
+   "file": "h1.11a.wav",
+   "match": 0.961,
+   "sec": 3.04,
+   "heard": "Luturun gunung naik motor mati. Remnya normal.",
+   "mtime": 1798173773.021625
+  }
+ ],
+ "h2": [
+  {
+   "file": "h2.11a.wav",
+   "match": 1.0,
+   "sec": 3.04,
+   "heard": "Sampai di bawah remnya tiba-tiba kosong",
+   "mtime": 1798173773.0272036
+  },
+  {
+   "file": "h2.11b.wav",
+   "match": 1.0,
+   "sec": 3.04,
+   "heard": "Sampai di bawah, remnya tiba-tiba kosong.",
+   "mtime": 1798173773.0289822
+  },
+  {
+   "file": "h2.11c.wav",
+   "match": 1.0,
+   "sec": 3.04,
+   "heard": "Sampai di bawah, remnya tiba-tiba kosong.",
+   "mtime": 1798173773.0305166
+  }
+ ],
+ "q1": [
+  {
+   "file": "q1.12a.wav",
+   "match": 1.0,
+   "sec": 1.76,
+   "heard": "Kok bisa kosong?",
+   "mtime": 1798173815.295944
+  },
+  {
+   "file": "q1.12c.wav",
+   "match": 1.0,
+   "sec": 1.12,
+   "heard": "kok bisa kosong?",
+   "mtime": 1798173815.2972722
+  },
+  {
+   "file": "q1.12b.wav",
+   "match": 0.889,
+   "sec": 1.12,
+   "heard": "Kok misal kosong?",
+   "mtime": 1798173815.2966824
+  },
+  {
+   "file": "q1.11a.wav",
+   "match": 0.846,
+   "sec": 1.12,
+   "heard": "Huk bisa kosong",
+   "mtime": 1798173773.0312693
+  }
+ ],
+ "a1": [
+  {
+   "file": "a1.12b.wav",
+   "match": 0.952,
+   "sec": 4.48,
+   "heard": "Remnya kepanasan, karena alat tekan terus dari atas",
+   "mtime": 1798173815.3004308
+  },
+  {
+   "file": "a1.12a.wav",
+   "match": 0.951,
+   "sec": 4.0,
+   "heard": "Rimnya kepanasan karena lu tekan terus dari atas",
+   "mtime": 1798173815.2987003
+  },
+  {
+   "file": "a1.12c.wav",
+   "match": 0.941,
+   "sec": 3.36,
+   "heard": "Kepremnya kepanasan karena lu tekan terus dari atas",
+   "mtime": 1798173815.301866
+  },
+  {
+   "file": "a1.11a.wav",
+   "match": 0.895,
+   "sec": 3.68,
+   "heard": "kepanasan karena lu tekan terus dari atas",
+   "mtime": 1798173773.033135
+  }
+ ],
+ "q2": [
+  {
+   "file": "q2.11a.wav",
+   "match": 1.0,
+   "sec": 1.12,
+   "heard": "Emang bahaya banget?",
+   "mtime": 1798173773.0339305
+  }
+ ],
+ "a2": [
+  {
+   "file": "a2.11a.wav",
+   "match": 1.0,
+   "sec": 8.64,
+   "heard": "Desember 2025, di Bandungan, dua orang boncengan meninggal di turunan. Polisi menduga remnya gak berfungsi.",
+   "mtime": 1798173773.037534
+  }
+ ],
+ "q3": [
+  {
+   "file": "q3.11a.wav",
+   "match": 0.926,
+   "sec": 2.24,
+   "heard": "tapi kan taut turunan harus ngerem",
+   "mtime": 1798173773.039045
+  }
+ ],
+ "a3": [
+  {
+   "file": "a3.11a.wav",
+   "match": 0.988,
+   "sec": 3.84,
+   "heard": "Harus Masalahnya cuma rem itu yang nahan motor lho",
+   "mtime": 1798173773.041114
+  }
+ ],
+ "q4": [
+  {
+   "file": "q4.12a.wav",
+   "match": 1.0,
+   "sec": 1.12,
+   "heard": "mesinnya gak ikut nahan.",
+   "mtime": 1798173815.3026552
+  },
+  {
+   "file": "q4.12b.wav",
+   "match": 1.0,
+   "sec": 1.44,
+   "heard": "Mesinnya nggak ikut nahan",
+   "mtime": 1798173815.3034253
+  },
+  {
+   "file": "q4.12c.wav",
+   "match": 1.0,
+   "sec": 1.28,
+   "heard": "mesinnya gak ikut nahan.",
+   "mtime": 1798173815.3040757
+  },
+  {
+   "file": "q4.11a.wav",
+   "match": 0.85,
+   "sec": 1.28,
+   "heard": "Misalnya nggak ikut nahan",
+   "mtime": 1798173773.042104
+  }
+ ],
+ "a4": [
+  {
+   "file": "a4.11a.wav",
+   "match": 0.979,
+   "sec": 4.0,
+   "heard": "Enggak. Begitu gasnya lu tutup, motor matik jadi kayak netral.",
+   "mtime": 1798173773.0440366
+  }
+ ],
+ "q5": [
+  {
+   "file": "q5.11a.wav",
+   "match": 1.0,
+   "sec": 1.44,
+   "heard": "Jadi gasnya jangan ditutup",
+   "mtime": 1798173773.0450919
+  }
+ ],
+ "t1": [
+  {
+   "file": "t1.11a.wav",
+   "match": 0.972,
+   "sec": 6.4,
+   "heard": "Betul, kata investigator KNKT, diturunan justru gas dikit biar mesinnya bantu nahan",
+   "mtime": 1798173773.0479734
+  }
+ ],
+ "q6": [
+  {
+   "file": "q6.11a.wav",
+   "match": 0.95,
+   "sec": 1.12,
+   "heard": "Terus ngaremnya gimana",
+   "mtime": 1798173773.048839
+  }
+ ],
+ "t2": [
+  {
+   "file": "t2.11a.wav",
+   "match": 1.0,
+   "sec": 4.64,
+   "heard": "pelan dari atas, rem depan sama belakang, gantian",
+   "mtime": 1798173773.0510607
+  }
+ ],
+ "q7": [
+  {
+   "file": "q7.11a.wav",
+   "match": 0.914,
+   "sec": 1.12,
+   "heard": "Kalo udah bau gosong",
+   "mtime": 1798173773.0520256
+  }
+ ],
+ "t3": [
+  {
+   "file": "t3.11a.wav",
+   "match": 1.0,
+   "sec": 4.96,
+   "heard": "berhenti dulu, tunggu remnya dingin jangan langsung disiram air",
+   "mtime": 1798173773.0527873
+  }
+ ],
+ "c1": [
+  {
+   "file": "c1.11a.wav",
+   "match": 0.964,
+   "sec": 2.08,
+   "heard": "Kirim ini ke teman yang mau naik gunung pakai mati",
+   "mtime": 1798173773.0552683
+  }
+ ]
+}
