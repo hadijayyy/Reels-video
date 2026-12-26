@@ -32,7 +32,7 @@ Ini lima video, jadi polanya petunjuk, bukan bukti sebab-akibat.
 
 ## Script: "Isinya lu semua"
 
-56,8 detik kalau dibaca suara pria VoxCPM2.
+Videonya: [`isinya-lu-semua`](../isinya-lu-semua), 57,9 detik.
 
 | Detik | Suara | Layar |
 |---|---|---|

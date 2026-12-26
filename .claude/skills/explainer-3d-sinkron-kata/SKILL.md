@@ -69,7 +69,7 @@ Pakai skill [`explainer-3d-kuis-90-detik`](../explainer-3d-kuis-90-detik/SKILL.m
 
 Untuk topik tips dan checklist, terutama kerja dan karir. Contoh lengkap: `kontrak-cek/`, `ktp-cek/`, `cv-cek/`. Datanya di `riset/analisis-reel-interview-palsu.md`.
 
-- Hook 3D 7-10 detik, lalu latar gelap dengan presenter kartun. `src/office.js` berisi kantor, empat orang berekspresi, brankas, laptop, HP, robot, KTP, dan tumpukan CV: `import { createWorld } from './office.js'`.
+- Hook 3D 7-10 detik, lalu latar gelap dengan presenter kartun. `src/office.js` berisi kantor, empat orang berekspresi, brankas, laptop, HP, robot, KTP, dan tumpukan CV: `import { createWorld } from './office.js'`. Ada juga `clones` (lima kembaran), `crowd`, `kid`, `teen`, lima HP bergambar (`phones`), piala, mic, pulpen, dan jalan kota (`street: true`). Contoh pakainya: `isinya-lu-semua/`.
 - `src/flat.js`: `flat(detik)` ganti tampilan 2D (dihitung potongan, maks 4,5 detik), `step(1, 4, 'SIMPEN', 'IJAZAH LU.', [t, t, t], akhir)`, `board(...)` teks dan daftar, `art(...)` kertas atau kartu, `comment(...)`, `outro(...)`, dan `host([[detik, { x, y, s, l, r, face }], ...])` untuk presenter. Mulutnya ikut volume suara.
 - Di `config.json`: `"brand": "cek dulu"`, `"t1_max": 12`, `"tail": 0.7`.
 - Pertanyaan komentar di tengah, bukan di akhir. Hook menjanjikan satu hal yang baru dijawab di langkah keempat. Tanpa rekap.

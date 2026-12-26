@@ -1,0 +1,24 @@
+{
+ "name": "isinya-lu-semua",
+ "title": "Personal branding lu sepi?",
+ "handle": "@ryanhadiii",
+ "brand": "bongkar",
+ "t1_max": 12,
+ "style": "(suara pria, ngobrol santai tapi serius, tempo agak cepat)",
+ "music_mute": [],
+ "wind": 0,
+ "numbers_ok": [
+  "01",
+  "02",
+  "03",
+  "04",
+  "05",
+  "2",
+  "1"
+ ],
+ "tail": 0.7,
+ "pitch_hz": [
+  85,
+  170
+ ]
+}
