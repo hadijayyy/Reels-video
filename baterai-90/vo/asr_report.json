@@ -1,0 +1,321 @@
+{
+ "h1": [
+  {
+   "file": "h1.11a.wav",
+   "match": 1.0,
+   "sec": 1.76,
+   "heard": "Apinya mulai dari lantai satu",
+   "mtime": 1798177492.147836
+  },
+  {
+   "file": "h1.11b.wav",
+   "match": 1.0,
+   "sec": 2.08,
+   "heard": "Apinya mulai dari lantai satu",
+   "mtime": 1798177492.1489968
+  },
+  {
+   "file": "h1.11c.wav",
+   "match": 1.0,
+   "sec": 1.6,
+   "heard": "Apinya mulai dari lantai satu",
+   "mtime": 1798177492.150112
+  }
+ ],
+ "h2": [
+  {
+   "file": "h2.11a.wav",
+   "match": 1.0,
+   "sec": 2.72,
+   "heard": "tapi korban paling banyak ada di lantai 3 dan 4",
+   "mtime": 1798177492.151464
+  },
+  {
+   "file": "h2.11b.wav",
+   "match": 1.0,
+   "sec": 2.56,
+   "heard": "Tapi korban paling banyak ada di lantai 3 dan 4",
+   "mtime": 1798177492.1526923
+  },
+  {
+   "file": "h2.11c.wav",
+   "match": 1.0,
+   "sec": 2.56,
+   "heard": "Tapi korban paling banyak ada di lantai 3 dan 4",
+   "mtime": 1798177492.1539066
+  }
+ ],
+ "q1": [
+  {
+   "file": "q1.12b.wav",
+   "match": 1.0,
+   "sec": 1.28,
+   "heard": "kok malah yang di atas?",
+   "mtime": 1798177525.898975
+  },
+  {
+   "file": "q1.12c.wav",
+   "match": 1.0,
+   "sec": 1.44,
+   "heard": "kok malah yang di atas?",
+   "mtime": 1798177525.8997529
+  },
+  {
+   "file": "q1.12a.wav",
+   "match": 0.971,
+   "sec": 1.28,
+   "heard": "Kok mala yang di atas?",
+   "mtime": 1798177525.8980772
+  },
+  {
+   "file": "q1.11a.wav",
+   "match": 0.865,
+   "sec": 1.12,
+   "heard": "Kamu malah yang di atas?",
+   "mtime": 1798177492.154704
+  }
+ ],
+ "a1": [
+  {
+   "file": "a1.11a.wav",
+   "match": 1.0,
+   "sec": 5.92,
+   "heard": "Kemayoran Jakarta 9 Desember 2025 Jam istirahat makan siang di sebuah kantor",
+   "mtime": 1798177492.1570437
+  }
+ ],
+ "a2": [
+  {
+   "file": "a2.11a.wav",
+   "match": 0.97,
+   "sec": 4.64,
+   "heard": "22 orang meninggal Michunya diduga benda yang juga ada di kantong lho",
+   "mtime": 1798177492.1590192
+  }
+ ],
+ "q2": [
+  {
+   "file": "q2.11a.wav",
+   "match": 1.0,
+   "sec": 1.28,
+   "heard": "maksudnya hape gue",
+   "mtime": 1798177492.159799
+  }
+ ],
+ "a3": [
+  {
+   "file": "a3.11a.wav",
+   "match": 0.952,
+   "sec": 8.0,
+   "heard": "baterai nya di sana baterai drone di rumah lu ada di hape power bank sampai motor listrik",
+   "mtime": 1798177492.1603954
+  }
+ ],
+ "q3": [
+  {
+   "file": "q3.11a.wav",
+   "match": 0.97,
+   "sec": 1.12,
+   "heard": "Gak ada yang madami",
+   "mtime": 1798177492.1638517
+  }
+ ],
+ "a4": [
+  {
+   "file": "a4.11a.wav",
+   "match": 1.0,
+   "sec": 5.6,
+   "heard": "Ada. Sekitar 5 tabung pemadam dipakai. Tetap gak berhasil",
+   "mtime": 1798177492.1662266
+  }
+ ],
+ "q4": [
+  {
+   "file": "q4.11a.wav",
+   "match": 1.0,
+   "sec": 1.6,
+   "heard": "5 tabung gak mempan",
+   "mtime": 1798177492.167138
+  }
+ ],
+ "a5": [
+  {
+   "file": "a5.11a.wav",
+   "match": 0.986,
+   "sec": 6.24,
+   "heard": "Beterailitium itu beda Satu sel kepanasan, manasin sel sebelahnya, terus nyambung",
+   "mtime": 1798177492.1695514
+  }
+ ],
+ "a6": [
+  {
+   "file": "a6.11a.wav",
+   "match": 1.0,
+   "sec": 4.0,
+   "heard": "Udah padam pun bisa nyala lagi dan asapnya beracun.",
+   "mtime": 1798177492.1715572
+  }
+ ],
+ "q5": [
+  {
+   "file": "q5.11a.wav",
+   "match": 1.0,
+   "sec": 1.6,
+   "heard": "terus kenapa yang di atas kena",
+   "mtime": 1798177492.1725585
+  }
+ ],
+ "a7": [
+  {
+   "file": "a7.11a.wav",
+   "match": 1.0,
+   "sec": 4.8,
+   "heard": "karena asap panas selalu naik di gedung itu asapnya sampai lantai 6",
+   "mtime": 1798177492.1746576
+  }
+ ],
+ "q6": [
+  {
+   "file": "q6.11a.wav",
+   "match": 1.0,
+   "sec": 1.28,
+   "heard": "Kalau gue ada disitu gimana?",
+   "mtime": 1798177492.175545
+  }
+ ],
+ "a8": [
+  {
+   "file": "a8.11a.wav",
+   "match": 1.0,
+   "sec": 8.16,
+   "heard": "Coba tebak, lo di lantai tiga, tangganya penuh asap naik turun atau masuk ruangan",
+   "mtime": 1798177492.1763954
+  }
+ ],
+ "q7": [
+  {
+   "file": "q7.11a.wav",
+   "match": 0.933,
+   "sec": 1.44,
+   "heard": "naik atap aja kan",
+   "mtime": 1798177492.1795793
+  }
+ ],
+ "a9": [
+  {
+   "file": "a9.11a.wav",
+   "match": 0.989,
+   "sec": 8.16,
+   "heard": "Bahaya, lo lari bareng asapnya, masuk ruangan yang ada jendelanya, tutup pintu, sumpal celahnya pakai kain.",
+   "mtime": 1798177492.1803954
+  }
+ ],
+ "a10": [
+  {
+   "file": "a10.11a.wav",
+   "match": 1.0,
+   "sec": 4.16,
+   "heard": "Telepon 113, terus kasih tanda dari Jendela",
+   "mtime": 1798177492.1848927
+  }
+ ],
+ "q7b": [
+  {
+   "file": "q7b.11a.wav",
+   "match": 1.0,
+   "sec": 1.6,
+   "heard": "Kalau asapnya masih tipis",
+   "mtime": 1798177745.7959676
+  }
+ ],
+ "a11": [
+  {
+   "file": "a11.11a.wav",
+   "match": 1.0,
+   "sec": 1.76,
+   "heard": "merunduk terus keluar secepatnya",
+   "mtime": 1798177745.7970107
+  }
+ ],
+ "q8": [
+  {
+   "file": "q8.11a.wav",
+   "match": 1.0,
+   "sec": 1.6,
+   "heard": "Tapi rumah gue bukan gudang baterai",
+   "mtime": 1798177492.1877224
+  }
+ ],
+ "a12": [
+  {
+   "file": "a12.11a.wav",
+   "match": 1.0,
+   "sec": 7.52,
+   "heard": "Bekasi 9 Desember 2026, persis setahun kemudian, hape dicas di ruang tengah jam 1 pagi.",
+   "mtime": 1798177492.1883955
+  }
+ ],
+ "a13": [
+  {
+   "file": "a13.11a.wav",
+   "match": 1.0,
+   "sec": 4.48,
+   "heard": "diduga meledak 3 rumah kebakar, 1 orang meninggal",
+   "mtime": 1798177492.1927779
+  }
+ ],
+ "q9": [
+  {
+   "file": "q9.11a.wav",
+   "match": 1.0,
+   "sec": 1.6,
+   "heard": "Jadi nggak boleh ngecas malam",
+   "mtime": 1798177492.193725
+  }
+ ],
+ "a14": [
+  {
+   "file": "a14.11a.wav",
+   "match": 0.981,
+   "sec": 8.96,
+   "heard": "Jangan ditinggal tidur, jangan dikasur atau ketutup bantal, kalau baterenya kembung, stop pakai.",
+   "mtime": 1798177492.1972458
+  }
+ ],
+ "a15": [
+  {
+   "file": "a15.11a.wav",
+   "match": 0.961,
+   "sec": 4.8,
+   "heard": "Motor listrik jangan dicas di jalan keluar, kalau kebakar, lalu ga punya pintu",
+   "mtime": 1798177492.1993315
+  }
+ ],
+ "q10": [
+  {
+   "file": "q10.11a.wav",
+   "match": 0.98,
+   "sec": 1.44,
+   "heard": "Kalau baterai-nya udah nge-bull",
+   "mtime": 1798177492.2001545
+  }
+ ],
+ "a16": [
+  {
+   "file": "a16.11a.wav",
+   "match": 1.0,
+   "sec": 5.12,
+   "heard": "Jangan dipadamin sendiri, keluar, tutup pintunya, telepon damkar",
+   "mtime": 1798177492.202145
+  }
+ ],
+ "c1": [
+  {
+   "file": "c1.11a.wav",
+   "match": 0.981,
+   "sec": 4.96,
+   "heard": "Malam ini, cek hape lo dices di mana Terus kirim ini ke orang rumah",
+   "mtime": 1798177492.204185
+  }
+ ]
+}

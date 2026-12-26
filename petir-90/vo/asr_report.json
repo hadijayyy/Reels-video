@@ -1,0 +1,360 @@
+{
+ "h1": [
+  {
+   "file": "h1.11a.wav",
+   "match": 0.985,
+   "sec": 1.92,
+   "heard": "dua orang neduha di bawah pohon yang sama",
+   "mtime": 1798177148.2703857
+  },
+  {
+   "file": "h1.11b.wav",
+   "match": 0.985,
+   "sec": 2.4,
+   "heard": "2 orang neduha di bawah pohon yang sama",
+   "mtime": 1798177148.2720015
+  },
+  {
+   "file": "h1.11c.wav",
+   "match": 0.97,
+   "sec": 1.92,
+   "heard": "Dua orang deduh di bawah pohon yang sama",
+   "mtime": 1798177148.273475
+  }
+ ],
+ "h2": [
+  {
+   "file": "h2.11a.wav",
+   "match": 1.0,
+   "sec": 2.08,
+   "heard": "Petir nyambar. Cuma satu yang selamat.",
+   "mtime": 1798177148.2746813
+  },
+  {
+   "file": "h2.11b.wav",
+   "match": 1.0,
+   "sec": 2.56,
+   "heard": "Petir nyambar. Cuma satu yang selamat.",
+   "mtime": 1798177148.2758393
+  },
+  {
+   "file": "h2.11c.wav",
+   "match": 0.984,
+   "sec": 2.56,
+   "heard": "Petir nyambar. Cuman satu yang selamat.",
+   "mtime": 1798177148.2770948
+  }
+ ],
+ "q1": [
+  {
+   "file": "q1.11a.wav",
+   "match": 0.903,
+   "sec": 1.44,
+   "heard": "Oh? Bisa beda nasib?",
+   "mtime": 1798177148.2779627
+  }
+ ],
+ "a1": [
+  {
+   "file": "a1.11a.wav",
+   "match": 1.0,
+   "sec": 6.88,
+   "heard": "Jembrana, Bali, 10 Desember 2026 2 buruh lagi ngusir burung disawah",
+   "mtime": 1798177148.2807503
+  }
+ ],
+ "a2": [
+  {
+   "file": "a2.12b.wav",
+   "match": 1.0,
+   "sec": 3.52,
+   "heard": "Gerimis turun. Mereka neduh di bawah pohon mangga.",
+   "mtime": 1798177620.1313632
+  },
+  {
+   "file": "a2.12a.wav",
+   "match": 0.94,
+   "sec": 3.2,
+   "heard": "Jari mis turun, mereka neduuh di bawah pohon mangga.",
+   "mtime": 1798177620.1293955
+  },
+  {
+   "file": "a2.12c.wav",
+   "match": 0.914,
+   "sec": 3.2,
+   "heard": "Jerimi turun. Mereka naidu di bawah pohon mangga.",
+   "mtime": 1798177620.1331067
+  },
+  {
+   "file": "a2.11a.wav",
+   "match": 0.886,
+   "sec": 2.72,
+   "heard": "sehingga rimis turun, mereka naduh di bawah pohon mangga",
+   "mtime": 1798177602.3137963
+  }
+ ],
+ "q2": [
+  {
+   "file": "q2.11a.wav",
+   "match": 0.941,
+   "sec": 1.28,
+   "heard": "wajar dong kan wujan",
+   "mtime": 1798177148.2838216
+  }
+ ],
+ "a3": [
+  {
+   "file": "a3.11a.wav",
+   "match": 0.947,
+   "sec": 2.72,
+   "heard": "bojar, tapi petir gampang nyambar yang tinggi",
+   "mtime": 1798177148.2851408
+  }
+ ],
+ "a4": [
+  {
+   "file": "a4.11a.wav",
+   "match": 0.983,
+   "sec": 4.64,
+   "heard": "Distriknya turun lewat batang, terus bisa lompat ke orang di dekatnya.",
+   "mtime": 1798177148.2872045
+  }
+ ],
+ "q3": [
+  {
+   "file": "q3.11a.wav",
+   "match": 1.0,
+   "sec": 1.6,
+   "heard": "berarti yang satu lagi jauh dari situ",
+   "mtime": 1798177148.2883093
+  }
+ ],
+ "a5": [
+  {
+   "file": "a5.11a.wav",
+   "match": 1.0,
+   "sec": 6.08,
+   "heard": "cuma sekitar 2 meter dia selamat, tapi kepalanya pusing dan kaki-kirinya sakit",
+   "mtime": 1798177148.2907426
+  }
+ ],
+ "q4": [
+  {
+   "file": "q4.11a.wav",
+   "match": 1.0,
+   "sec": 1.28,
+   "heard": "Kenapa malah kakinya?",
+   "mtime": 1798177148.2915149
+  }
+ ],
+ "a6": [
+  {
+   "file": "a6.11a.wav",
+   "match": 0.99,
+   "sec": 5.44,
+   "heard": "Itu, kuncinya, nanti gue jawab Lo harus tau dulu larinya kemana",
+   "mtime": 1798177148.2935264
+  }
+ ],
+ "q5": [
+  {
+   "file": "q5.12a.wav",
+   "match": 1.0,
+   "sec": 1.28,
+   "heard": "emang harus kemana",
+   "mtime": 1798177183.3457599
+  },
+  {
+   "file": "q5.12b.wav",
+   "match": 1.0,
+   "sec": 1.12,
+   "heard": "Emang harus kemana?",
+   "mtime": 1798177183.346483
+  },
+  {
+   "file": "q5.12c.wav",
+   "match": 1.0,
+   "sec": 1.28,
+   "heard": "Emang harus kemana?",
+   "mtime": 1798177183.3472292
+  },
+  {
+   "file": "q5.11a.wav",
+   "match": 0.882,
+   "sec": 1.12,
+   "heard": "Anamang harus kemana?",
+   "mtime": 1798177148.2944872
+  }
+ ],
+ "a7": [
+  {
+   "file": "a7.11a.wav",
+   "match": 1.0,
+   "sec": 3.36,
+   "heard": "Coba tebak, gubuk sawah sebelah mobil atau di dalam mobil",
+   "mtime": 1798177148.2960293
+  }
+ ],
+ "q6": [
+  {
+   "file": "q6.11a.wav",
+   "match": 1.0,
+   "sec": 2.24,
+   "heard": "Gubuk aja, kan ada atapnya",
+   "mtime": 1798177148.2971332
+  }
+ ],
+ "a8": [
+  {
+   "file": "a8.11a.wav",
+   "match": 0.987,
+   "sec": 8.32,
+   "heard": "salah, atap doang gak cukup, yang aman itu mah beneran atau di dalam mobil yang kacanya ditutup",
+   "mtime": 1798177148.3003542
+  }
+ ],
+ "q7": [
+  {
+   "file": "q7.11a.wav",
+   "match": 0.947,
+   "sec": 1.28,
+   "heard": "karena banyak karet ya",
+   "mtime": 1798177148.3011491
+  }
+ ],
+ "a9": [
+  {
+   "file": "a9.11a.wav",
+   "match": 1.0,
+   "sec": 5.76,
+   "heard": "Bukan, karena bodinya logam, listriknya lewat luar terus turun ke tanah.",
+   "mtime": 1798177148.3035986
+  }
+ ],
+ "q8": [
+  {
+   "file": "q8.11a.wav",
+   "match": 1.0,
+   "sec": 1.6,
+   "heard": "kalau nggak ada rumah atau mobil",
+   "mtime": 1798177148.3046803
+  }
+ ],
+ "a10": [
+  {
+   "file": "a10.11a.wav",
+   "match": 0.949,
+   "sec": 4.96,
+   "heard": "Jauhi pohon sama tiang, jangan gerombol, kasih jarak 3-5 meter",
+   "mtime": 1798177148.3067544
+  }
+ ],
+ "q9": [
+  {
+   "file": "q9.11a.wav",
+   "match": 1.0,
+   "sec": 1.6,
+   "heard": "terus gue berdirinya gimana",
+   "mtime": 1798177148.3078692
+  }
+ ],
+ "a11": [
+  {
+   "file": "a11.11a.wav",
+   "match": 1.0,
+   "sec": 4.0,
+   "heard": "Rapatin kaki, ini cuma ngurangin risiko, dan ini jawaban yang tadi.",
+   "mtime": 1798177148.309519
+  }
+ ],
+ "a12": [
+  {
+   "file": "a12.11a.wav",
+   "match": 1.0,
+   "sec": 7.36,
+   "heard": "Waktu pohon kena, listriknya juga nyebar di tanah Masuk dari satu kaki, keluar dari kaki satunya",
+   "mtime": 1798177148.3122633
+  }
+ ],
+ "q9b": [
+  {
+   "file": "q9b.11a.wav",
+   "match": 1.0,
+   "sec": 1.44,
+   "heard": "kalau kakinya dibuka lebar",
+   "mtime": 1798177602.3146315
+  }
+ ],
+ "a13": [
+  {
+   "file": "a13.11a.wav",
+   "match": 0.993,
+   "sec": 5.6,
+   "heard": "Makin lebar, jarak akinya, makin bahaya, ini yang paling banyak makan korban petir.",
+   "mtime": 1798177148.312375
+  }
+ ],
+ "q10": [
+  {
+   "file": "q10.11a.wav",
+   "match": 1.0,
+   "sec": 1.6,
+   "heard": "jadi itu yang kena kaki dia",
+   "mtime": 1798177148.3155556
+  }
+ ],
+ "a14": [
+  {
+   "file": "a14.11a.wav",
+   "match": 0.983,
+   "sec": 5.44,
+   "heard": "Bisa jadi, tapi gak ada yang bisa mestiin. Yang jelas, 2 meter belum aman.",
+   "mtime": 1798178506.2220416
+  }
+ ],
+ "q11": [
+  {
+   "file": "q11.11a.wav",
+   "match": 0.98,
+   "sec": 1.44,
+   "heard": "Kalau hujannya sudah berhenti",
+   "mtime": 1798177148.318359
+  }
+ ],
+ "a15": [
+  {
+   "file": "a15.11a.wav",
+   "match": 1.0,
+   "sec": 4.48,
+   "heard": "Jangan langsung keluar Tunggu 30 menit dari guntur terakhir",
+   "mtime": 1798177148.3201752
+  }
+ ],
+ "q12": [
+  {
+   "file": "q12.11a.wav",
+   "match": 1.0,
+   "sec": 1.92,
+   "heard": "Kalau ada yang kesambar boleh dipegang",
+   "mtime": 1798177148.3211815
+  }
+ ],
+ "a16": [
+  {
+   "file": "a16.11a.wav",
+   "match": 0.989,
+   "sec": 8.48,
+   "heard": "Boleh, badannya gak nyimpen listrik. Telefon 119, kalau dia gak napas, langsung pijat jantung.",
+   "mtime": 1798177148.3245583
+  }
+ ],
+ "c1": [
+  {
+   "file": "c1.11a.wav",
+   "match": 1.0,
+   "sec": 3.04,
+   "heard": "Kirim ini ke orang yang tiap hari kerja di sawah atau lapangan.",
+   "mtime": 1798177148.325968
+  }
+ ]
+}

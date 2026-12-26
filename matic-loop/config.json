@@ -1,0 +1,21 @@
+{
+ "name": "rem-normal-tapi-blong",
+ "title": "Dikira aman: Rem normal, tapi blong",
+ "handle": "@ryanhadiii",
+ "format": "loop",
+ "style": "(cerita pelan tapi tegang, serius, ngobrol santai)",
+ "voices": {
+  "q": {
+   "ref": "vo/ref-voice-q.wav",
+   "style": "(penasaran, nada bertanya, ngobrol santai)"
+  }
+ },
+ "music_mute": [
+  "a2"
+ ],
+ "wind": 0.05,
+ "numbers_ok": [
+  "2",
+  "2025"
+ ]
+}

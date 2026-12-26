@@ -1,0 +1,175 @@
+[
+ {
+  "id": "h1",
+  "text": "Lampu merah. Lo berhenti di sebelah kiri truk.",
+  "gap": 0.14
+ },
+ {
+  "id": "h2",
+  "text": "Lo diem, nggak nyalip. Tapi sopirnya bisa nggak tahu lo ada.",
+  "gap": 0.2
+ },
+ {
+  "id": "q1",
+  "text": "Masa segede gue nggak kelihatan?",
+  "voice": "q",
+  "gap": 0.18
+ },
+ {
+  "id": "h3",
+  "text": "Bisa. Padahal ngeceknya cuma butuh satu detik. Nanti gue kasih tahu caranya.",
+  "gap": 0.2
+ },
+ {
+  "id": "a1",
+  "text": "Sekarang naik dulu ke kursi sopirnya. Dari kaca depan, jalanannya kosong, kan?",
+  "gap": 0.22
+ },
+ {
+  "id": "q2",
+  "text": "Iya, kosong banget.",
+  "voice": "q",
+  "gap": 0.2
+ },
+ {
+  "id": "a2",
+  "text": "Padahal di depan bempernya ada dua motor.",
+  "gap": 0.2
+ },
+ {
+  "id": "q3",
+  "text": "Lah, dari mana munculnya?",
+  "voice": "q",
+  "gap": 0.18
+ },
+ {
+  "id": "a3",
+  "text": "Dari tadi di situ. Kursinya tinggi, jadi yang mepet di depan ketutup. Bisa sampai enam meter.",
+  "gap": 0.24
+ },
+ {
+  "id": "a4",
+  "text": "Sekarang tebak. Di sekeliling truk ini ada enam motor. Sopirnya bisa lihat berapa?",
+  "gap": 0.3
+ },
+ {
+  "id": "q4",
+  "text": "Paling nggak setengahnya, lah?",
+  "voice": "q",
+  "gap": 0.24
+ },
+ {
+  "id": "a5",
+  "text": "Satu. Cuma yang agak jauh di belakang, yang masuk spion.",
+  "gap": 0.16
+ },
+ {
+  "id": "a6",
+  "text": "Lima lainnya di titik buta. Depan, belakang, kanan, dan yang paling luas, kiri.",
+  "gap": 0.2
+ },
+ {
+  "id": "q5",
+  "text": "Kenapa yang kiri paling luas?",
+  "voice": "q",
+  "gap": 0.18
+ },
+ {
+  "id": "a7",
+  "text": "Karena sopirnya duduk di kanan. Kata instruktur keselamatan, bisa belasan meter.",
+  "gap": 0.22
+ },
+ {
+  "id": "q6",
+  "text": "Emang udah pernah kejadian?",
+  "voice": "q",
+  "gap": 0.2
+ },
+ {
+  "id": "a8",
+  "text": "Juni 2026, lampu merah Cengkareng. Seorang ayah boncengin anak perempuannya.",
+  "say": "Juni dua ribu dua puluh enam, lampu merah Cengkareng. Seorang ayah boncengin anak perempuannya.",
+  "gap": 0.22
+ },
+ {
+  "id": "q6b",
+  "text": "Motornya lagi nyelip?",
+  "voice": "q",
+  "gap": 0.18
+ },
+ {
+  "id": "a9",
+  "text": "Nggak. Mereka berhenti di kiri truk kontainer. Lampunya hijau, dua-duanya jalan.",
+  "gap": 0.2
+ },
+ {
+  "id": "a10",
+  "text": "Sisi truknya nyenggol. Anaknya jatuh, dan meninggal di tempat.",
+  "gap": 0.34
+ },
+ {
+  "id": "q7",
+  "text": "Emang sopirnya nggak lihat?",
+  "voice": "q",
+  "gap": 0.2
+ },
+ {
+  "id": "a11",
+  "text": "Dia diduga nggak tahu. Motornya ada di titik buta sebelah kiri.",
+  "gap": 0.24
+ },
+ {
+  "id": "q8",
+  "text": "Terus cara ngeceknya gimana?",
+  "voice": "q",
+  "gap": 0.18
+ },
+ {
+  "id": "a12",
+  "text": "Cari spionnya. Kalau lo nggak bisa lihat muka sopirnya, dia juga nggak bisa lihat lo.",
+  "gap": 0.24
+ },
+ {
+  "id": "q9",
+  "text": "Kalau udah terlanjur di sampingnya?",
+  "voice": "q",
+  "gap": 0.18
+ },
+ {
+  "id": "a13",
+  "text": "Jangan nunggu di situ. Pindah ke belakangnya, sisain jarak. Pas hijau, biarin dia jalan duluan.",
+  "gap": 0.22
+ },
+ {
+  "id": "q10",
+  "text": "Kalau truknya mau belok kiri?",
+  "voice": "q",
+  "gap": 0.18
+ },
+ {
+  "id": "a14",
+  "text": "Ini jebakannya. Truk ambil kanan dulu, jadi celah di kirinya kelihatan lebar.",
+  "gap": 0.16
+ },
+ {
+  "id": "a15",
+  "text": "Begitu belok, badannya motong ke dalam. Celahnya hilang.",
+  "gap": 0.24
+ },
+ {
+  "id": "q11",
+  "text": "Kalau gue mau nyalip?",
+  "voice": "q",
+  "gap": 0.18
+ },
+ {
+  "id": "a16",
+  "text": "Lewat kanan. Klakson dan sein dulu. Begitu aman, langsung menjauh, jangan mepet di depannya.",
+  "gap": 0.28
+ },
+ {
+  "id": "c1",
+  "text": "Kirim ini ke temen yang suka nyelip di samping truk. Satu detik lihat spion, itu aja.",
+  "gap": 0.0
+ }
+]

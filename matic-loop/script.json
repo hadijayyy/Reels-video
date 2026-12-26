@@ -1,0 +1,99 @@
+[
+ {
+  "id": "h1",
+  "text": "Lo turun gunung naik motor matic. Remnya normal.",
+  "say": "Lo turun gunung naik motor matik. Remnya normal.",
+  "gap": 0.12
+ },
+ {
+  "id": "h2",
+  "text": "Sampai di bawah, remnya tiba-tiba kosong.",
+  "gap": 0.22
+ },
+ {
+  "id": "q1",
+  "text": "Kok bisa kosong?",
+  "voice": "q",
+  "gap": 0.18
+ },
+ {
+  "id": "a1",
+  "text": "Remnya kepanasan, karena lo tekan terus dari atas.",
+  "gap": 0.24
+ },
+ {
+  "id": "q2",
+  "text": "Emang bahaya banget?",
+  "voice": "q",
+  "gap": 0.2
+ },
+ {
+  "id": "a2",
+  "text": "Desember 2025, di Bandungan, dua orang boncengan meninggal di turunan. Polisi menduga remnya nggak berfungsi.",
+  "say": "Desember dua ribu dua puluh lima, di Bandungan, dua orang boncengan meninggal di turunan. Polisi menduga remnya nggak berfungsi.",
+  "gap": 0.3
+ },
+ {
+  "id": "q3",
+  "text": "Tapi kan turunan harus ngerem?",
+  "voice": "q",
+  "gap": 0.2
+ },
+ {
+  "id": "a3",
+  "text": "Harus. Masalahnya, cuma rem itu yang nahan motor lo.",
+  "gap": 0.24
+ },
+ {
+  "id": "q4",
+  "text": "Mesinnya nggak ikut nahan?",
+  "voice": "q",
+  "gap": 0.2
+ },
+ {
+  "id": "a4",
+  "text": "Nggak. Begitu gasnya lo tutup, motor matic jadi kayak netral.",
+  "say": "Nggak. Begitu gasnya lo tutup, motor matik jadi kayak netral.",
+  "gap": 0.24
+ },
+ {
+  "id": "q5",
+  "text": "Jadi gasnya jangan ditutup?",
+  "voice": "q",
+  "gap": 0.2
+ },
+ {
+  "id": "t1",
+  "text": "Betul. Kata investigator KNKT, di turunan justru gas dikit, biar mesinnya bantu nahan.",
+  "say": "Betul. Kata investigator ka en ka te, di turunan justru gas dikit, biar mesinnya bantu nahan.",
+  "gap": 0.22
+ },
+ {
+  "id": "q6",
+  "text": "Terus ngeremnya gimana?",
+  "voice": "q",
+  "gap": 0.2
+ },
+ {
+  "id": "t2",
+  "text": "Pelan dari atas. Rem depan sama belakang, gantian.",
+  "gap": 0.24
+ },
+ {
+  "id": "q7",
+  "text": "Kalau udah bau gosong?",
+  "voice": "q",
+  "gap": 0.2
+ },
+ {
+  "id": "t3",
+  "text": "Berhenti dulu, tunggu remnya dingin. Jangan langsung disiram air.",
+  "gap": 0.26
+ },
+ {
+  "id": "c1",
+  "text": "Kirim ini ke temen yang mau naik gunung pakai matic.",
+  "say": "Kirim ini ke temen yang mau naik gunung pakai matik.",
+  "gap": 0.0
+ }
+]

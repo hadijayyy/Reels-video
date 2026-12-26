@@ -1,0 +1,118 @@
+[
+ {
+  "id": "h1",
+  "text": "Lima remaja lagi ngecas HP di masjid.",
+  "gap": 0.12,
+  "say": "Lima remaja lagi ngecas ha pe di masjid."
+ },
+ {
+  "id": "h2",
+  "text": "Malam itu, cuma dua yang pulang.",
+  "gap": 0.22
+ },
+ {
+  "id": "q1",
+  "text": "Yang tiga lagi ke mana?",
+  "voice": "q",
+  "gap": 0.18
+ },
+ {
+  "id": "a1",
+  "text": "Ketiduran, di ruangan belakang masjid.",
+  "gap": 0.24
+ },
+ {
+  "id": "q2",
+  "text": "Oh, cuma ketiduran?",
+  "voice": "q",
+  "gap": 0.2
+ },
+ {
+  "id": "a2",
+  "text": "Jam setengah enam pagi, seorang ibu datang bangunin anaknya.",
+  "gap": 0.3
+ },
+ {
+  "id": "q3",
+  "text": "Terus, anaknya bangun?",
+  "voice": "q",
+  "gap": 0.34
+ },
+ {
+  "id": "a3",
+  "text": "Nggak. Ketiganya udah nggak sadar. Dua orang meninggal.",
+  "gap": 0.4
+ },
+ {
+  "id": "q4",
+  "text": "Hah, kok bisa?",
+  "voice": "q",
+  "gap": 0.2
+ },
+ {
+  "id": "a4",
+  "text": "Di ruangan itu, ada satu mesin yang nyala.",
+  "gap": 0.24
+ },
+ {
+  "id": "q5",
+  "text": "Mesinnya apa?",
+  "voice": "q",
+  "gap": 0.22
+ },
+ {
+  "id": "a5",
+  "text": "Mesin genset. Dipakai buat ngecas, karena lagi mati lampu.",
+  "gap": 0.26
+ },
+ {
+  "id": "q6",
+  "text": "Genset bisa bikin meninggal?",
+  "voice": "q",
+  "gap": 0.2
+ },
+ {
+  "id": "a6",
+  "text": "Bisa. Gasnya karbon monoksida. Nggak kelihatan, nggak berbau.",
+  "gap": 0.16
+ },
+ {
+  "id": "a7",
+  "text": "Polisi menduga kuat, itu penyebabnya.",
+  "gap": 0.26
+ },
+ {
+  "id": "q7",
+  "text": "Kan tinggal buka pintu?",
+  "voice": "q",
+  "gap": 0.2
+ },
+ {
+  "id": "t0",
+  "text": "Itu nggak cukup.",
+  "gap": 0.18
+ },
+ {
+  "id": "t1",
+  "text": "Genset cuma boleh nyala di luar, minimal 6 meter dari pintu dan jendela.",
+  "gap": 0.22,
+  "say": "Genset cuma boleh nyala di luar, minimal enam meter dari pintu dan jendela."
+ },
+ {
+  "id": "q8",
+  "text": "Kalau udah telanjur pusing?",
+  "voice": "q",
+  "gap": 0.2
+ },
+ {
+  "id": "t2",
+  "text": "Langsung keluar, telepon 119.",
+  "say": "Langsung keluar, telepon satu satu sembilan.",
+  "gap": 0.3
+ },
+ {
+  "id": "c1",
+  "text": "Kirim ini ke orang yang punya genset di rumah.",
+  "gap": 0.0
+ }
+]

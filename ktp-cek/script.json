@@ -1,0 +1,101 @@
+[
+ {
+  "id": "h1",
+  "text": "Lu ditolak kerja. Gara-gara utang.",
+  "gap": 0.12
+ },
+ {
+  "id": "h2",
+  "text": "Padahal lu nggak pernah minjem.",
+  "gap": 0.2
+ },
+ {
+  "id": "h3",
+  "text": "Modalnya cuma KTP sama selfie lu. Dan itu yang lu kirim pas ngelamar.",
+  "say": "Modalnya cuma ka te pe sama selfi lu. Dan itu yang lu kirim pas ngelamar.",
+  "gap": 0.3
+ },
+ {
+  "id": "t1",
+  "text": "Satu. Cek nama lu.",
+  "gap": 0.14
+ },
+ {
+  "id": "a1",
+  "text": "Buka idebku.ojk.go.id. Gratis. Isi datanya, upload KTP sama foto diri.",
+  "say": "Buka ideb ku, titik o je ka, titik go, titik i de. Gratis. Isi datanya, aplod ka te pe sama foto diri.",
+  "gap": 0.2
+ },
+ {
+  "id": "a2",
+  "text": "Hasilnya masuk email, paling lama satu hari kerja.",
+  "say": "Hasilnya masuk imel, paling lama satu hari kerja.",
+  "gap": 0.2
+ },
+ {
+  "id": "a3",
+  "text": "Ada pinjaman yang nggak lu kenal? Bisa jadi KTP lu dipakai orang.",
+  "say": "Ada pinjaman yang nggak lu kenal? Bisa jadi ka te pe lu dipakai orang.",
+  "gap": 0.2
+ },
+ {
+  "id": "a4",
+  "text": "Tapi pinjol ilegal nggak muncul di situ.",
+  "gap": 0.3
+ },
+ {
+  "id": "c2",
+  "text": "Nama lu aman apa nggak? Tulis di komentar.",
+  "gap": 0.3
+ },
+ {
+  "id": "t2",
+  "text": "Dua. Tahan selfie KTP lu.",
+  "say": "Dua. Tahan selfi ka te pe lu.",
+  "gap": 0.14
+ },
+ {
+  "id": "b1",
+  "text": "26 pelamar kerja di Jakarta Timur diminta KTP sama selfie. Katanya buat kerja di konter HP.",
+  "say": "Dua puluh enam pelamar kerja di Jakarta Timur diminta ka te pe sama selfi. Katanya buat kerja di konter ha pe.",
+  "gap": 0.2
+ },
+ {
+  "id": "b2",
+  "text": "Datanya diduga dipakai buat pinjol. Tagihannya 1,1 miliar.",
+  "say": "Datanya diduga dipakai buat pinjol. Tagihannya satu koma satu miliar.",
+  "gap": 0.3
+ },
+ {
+  "id": "t3",
+  "text": "Tiga. Tulisin fotonya.",
+  "gap": 0.14
+ },
+ {
+  "id": "d1",
+  "text": "Tulis tanggalnya, sama dikirim ke siapa. Jadi kalau bocor, lu tahu dari mana.",
+  "gap": 0.3
+ },
+ {
+  "id": "t4",
+  "text": "Empat. Kalau udah kejadian.",
+  "gap": 0.14
+ },
+ {
+  "id": "e1",
+  "text": "Lapor ke pinjolnya, terus ke OJK, telepon 157. Simpan bukti laporannya.",
+  "say": "Lapor ke pinjolnya, terus ke o je ka, telepon satu lima tujuh. Simpan bukti laporannya.",
+  "gap": 0.24
+ },
+ {
+  "id": "e2",
+  "text": "Emang semua kantor ngecek utang? Nggak. Tapi OJK nyaranin lu cek sebelum ngelamar.",
+  "say": "Emang semua kantor ngecek utang? Nggak. Tapi o je ka nyaranin lu cek sebelum ngelamar.",
+  "gap": 0.3
+ },
+ {
+  "id": "c1",
+  "text": "Kirim ini ke temen lu yang lagi nyebar lamaran.",
+  "gap": 0
+ }
+]

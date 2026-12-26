@@ -1,0 +1,23 @@
+{
+ "name": "laut-yang-paling-tenang",
+ "title": "Dikira aman: Bagian laut yang paling tenang",
+ "handle": "@ryanhadiii",
+ "format": "loop",
+ "style": "(cerita pelan tapi tegang, serius, ngobrol santai)",
+ "voices": {
+  "q": {
+   "ref": "vo/ref-voice-q.wav",
+   "style": "(penasaran, nada bertanya, ngobrol santai)"
+  }
+ },
+ "music_mute": [
+  "a8"
+ ],
+ "wind": 0.05,
+ "numbers_ok": [
+  "1",
+  "2",
+  "2025",
+  "7"
+ ]
+}

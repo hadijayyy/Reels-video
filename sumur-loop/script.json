@@ -1,0 +1,112 @@
+[
+ {
+  "id": "h1",
+  "text": "Satu orang turun ke sumur di belakang rumahnya.",
+  "gap": 0.12
+ },
+ {
+  "id": "h2",
+  "text": "Pagi itu, lima orang meninggal.",
+  "gap": 0.22
+ },
+ {
+  "id": "q1",
+  "text": "Kok jadi lima orang?",
+  "voice": "q",
+  "gap": 0.18
+ },
+ {
+  "id": "a1",
+  "text": "Dia lemas di dalam, terus teriak minta tolong.",
+  "gap": 0.22
+ },
+ {
+  "id": "q2",
+  "text": "Terus ada yang nolongin?",
+  "voice": "q",
+  "gap": 0.2
+ },
+ {
+  "id": "a2",
+  "text": "Ada. Temennya turun, langsung pingsan. Satu lagi turun, pingsan juga.",
+  "gap": 0.24
+ },
+ {
+  "id": "a3",
+  "text": "Dua orang lagi nyusul. Nggak ada yang naik lagi.",
+  "gap": 0.2
+ },
+ {
+  "id": "q3",
+  "text": "Emang di bawah ada apa?",
+  "voice": "q",
+  "gap": 0.24
+ },
+ {
+  "id": "a4",
+  "text": "Polisi menduga, gas beracun. Mereka lemas karena kurang oksigen.",
+  "gap": 0.24
+ },
+ {
+  "id": "q4",
+  "text": "Nggak ada yang curiga?",
+  "voice": "q",
+  "gap": 0.2
+ },
+ {
+  "id": "a5",
+  "text": "Ada. Orang keenam udah turun setengah jalan, terus balik naik.",
+  "gap": 0.26
+ },
+ {
+  "id": "q5",
+  "text": "Dia ninggalin mereka?",
+  "voice": "q",
+  "gap": 0.2
+ },
+ {
+  "id": "a6",
+  "text": "Dia manggil warga. Korbannya ditarik pakai tali, dari atas.",
+  "gap": 0.26
+ },
+ {
+  "id": "q8",
+  "text": "Emang sering kejadian?",
+  "voice": "q",
+  "gap": 0.2
+ },
+ {
+  "id": "a7",
+  "text": "Data Amerika bilang, lebih dari 60 persen korban ruang sempit justru yang mau nolongin.",
+  "say": "Data Amerika bilang, lebih dari enam puluh persen korban ruang sempit justru yang mau nolongin.",
+  "gap": 0.24
+ },
+ {
+  "id": "q6",
+  "text": "Jadi harusnya gimana?",
+  "voice": "q",
+  "gap": 0.2
+ },
+ {
+  "id": "t1",
+  "text": "Jangan ikut turun. Panggil warga, telepon Basarnas 115.",
+  "say": "Jangan ikut turun. Panggil warga, telepon Basarnas satu satu lima.",
+  "gap": 0.24
+ },
+ {
+  "id": "q7",
+  "text": "Kalau dia masih sadar?",
+  "voice": "q",
+  "gap": 0.2
+ },
+ {
+  "id": "t2",
+  "text": "Ulurin tali dari atas. Lo tetap di atas.",
+  "gap": 0.26
+ },
+ {
+  "id": "c1",
+  "text": "Kirim ini ke orang yang punya sumur di rumah.",
+  "gap": 0.0
+ }
+]

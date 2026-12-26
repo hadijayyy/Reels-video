@@ -1,0 +1,102 @@
+[
+ {
+  "id": "h1",
+  "text": "Di pantai ini, ada satu bagian yang airnya tenang.",
+  "gap": 0.12
+ },
+ {
+  "id": "h2",
+  "text": "Justru di situ orang keseret.",
+  "gap": 0.22
+ },
+ {
+  "id": "q1",
+  "text": "Kok malah yang tenang?",
+  "voice": "q",
+  "gap": 0.18
+ },
+ {
+  "id": "a1",
+  "text": "Ombak di kiri kanannya dorong air ke pantai. Air itu harus balik ke laut.",
+  "gap": 0.24
+ },
+ {
+  "id": "q2",
+  "text": "Baliknya lewat mana?",
+  "voice": "q",
+  "gap": 0.2
+ },
+ {
+  "id": "a2",
+  "text": "Lewat bagian yang tenang tadi. Namanya rip current.",
+  "say": "Lewat bagian yang tenang tadi. Namanya rip karen.",
+  "gap": 0.24
+ },
+ {
+  "id": "q3",
+  "text": "Emang sekenceng apa?",
+  "voice": "q",
+  "gap": 0.2
+ },
+ {
+  "id": "a3",
+  "text": "Bisa lebih dari 2 meter per detik. Perenang Olimpiade aja kalah.",
+  "say": "Bisa lebih dari dua meter per detik. Perenang Olimpiade aja kalah.",
+  "gap": 0.24
+ },
+ {
+  "id": "q4",
+  "text": "Tinggal berenang balik, kan?",
+  "voice": "q",
+  "gap": 0.2
+ },
+ {
+  "id": "a4",
+  "text": "Itu yang bikin orang tenggelam. Tenaganya habis duluan.",
+  "gap": 0.26
+ },
+ {
+  "id": "q5",
+  "text": "Terus harus ke mana?",
+  "voice": "q",
+  "gap": 0.2
+ },
+ {
+  "id": "t1",
+  "text": "Ngapung dulu, jangan dilawan. Terus berenang ke samping, sejajar pantai.",
+  "gap": 0.24
+ },
+ {
+  "id": "q6",
+  "text": "Kalau temen gue yang keseret?",
+  "voice": "q",
+  "gap": 0.2
+ },
+ {
+  "id": "a7",
+  "text": "Jangan nyusul. Di Parangtritis, April 2025, satu orang keseret, dua temennya nolongin.",
+  "say": "Jangan nyusul. Di Parangtritis, April dua ribu dua puluh lima, satu orang keseret, dua temennya nolongin.",
+  "gap": 0.24
+ },
+ {
+  "id": "q7",
+  "text": "Terus mereka selamat?",
+  "voice": "q",
+  "gap": 0.24
+ },
+ {
+  "id": "a8",
+  "text": "Yang keseret, selamat. Satu penolongnya nggak ketemu, sampai pencarian ditutup.",
+  "gap": 0.34
+ },
+ {
+  "id": "t2",
+  "text": "Jadi lempar pelampung, terus panggil penjaga pantai.",
+  "gap": 0.26
+ },
+ {
+  "id": "c1",
+  "text": "Kirim ini ke temen yang mau ke pantai akhir tahun ini.",
+  "gap": 0.0
+ }
+]

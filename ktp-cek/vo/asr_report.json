@@ -1,0 +1,334 @@
+{
+ "h1": [
+  {
+   "hz": 133,
+   "file": "h1.11a.wav",
+   "match": 1.0,
+   "sec": 2.08,
+   "heard": "Lu ditolak kerja gara-gara utang.",
+   "mtime": 1798223479.8995876
+  },
+  {
+   "hz": 131,
+   "file": "h1.11b.wav",
+   "match": 1.0,
+   "sec": 2.08,
+   "heard": "Lu ditolak kerja gara-gara utang.",
+   "mtime": 1798223479.9009683
+  },
+  {
+   "hz": 121,
+   "file": "h1.11c.wav",
+   "match": 1.0,
+   "sec": 2.24,
+   "heard": "Lu ditolak kerja, gara-gara utang.",
+   "mtime": 1798223479.902486
+  }
+ ],
+ "h2": [
+  {
+   "hz": 140,
+   "file": "h2.11a.wav",
+   "match": 0.979,
+   "sec": 1.28,
+   "heard": "padahal lu ga pernah minjem",
+   "mtime": 1798223479.9033875
+  },
+  {
+   "hz": 149,
+   "file": "h2.11b.wav",
+   "match": 0.958,
+   "sec": 1.44,
+   "heard": "Padahal lo gak pernah minjem",
+   "mtime": 1798223479.904185
+  },
+  {
+   "hz": 150,
+   "file": "h2.11c.wav",
+   "match": 0.958,
+   "sec": 1.44,
+   "heard": "Padahal lo gak pernah minjem",
+   "mtime": 1798223479.9049578
+  }
+ ],
+ "h3": [
+  {
+   "hz": 130,
+   "file": "h3.11a.wav",
+   "match": 0.946,
+   "sec": 4.16,
+   "heard": "Modelnya cuma ktp sama selfie lu, dan itu yang lu kirim pas ngelamar",
+   "mtime": 1798223479.9066818
+  }
+ ],
+ "t1": [
+  {
+   "hz": 126,
+   "file": "t1.11a.wav",
+   "match": 1.0,
+   "sec": 1.6,
+   "heard": "Satu. Cek nama lu.",
+   "mtime": 1798223479.90784
+  }
+ ],
+ "a1": [
+  {
+   "hz": 135,
+   "file": "a1.31c.wav",
+   "match": 0.931,
+   "sec": 7.52,
+   "heard": "Buka ideku titik ojk, titik goh, titik ide Gratis isi datanya, upload ktp sama foto diri",
+   "mtime": 1798223792.232847
+  },
+  {
+   "hz": 135,
+   "file": "a1.31a.wav",
+   "match": 0.93,
+   "sec": 5.6,
+   "heard": "Bukai deku, titik OJK, titik Go, titik Ided. Gratis isi datanya, plot KTP sama foto diri.",
+   "mtime": 1798223792.2271945
+  },
+  {
+   "hz": 130,
+   "file": "a1.11a.wav",
+   "match": 0.91,
+   "sec": 7.36,
+   "heard": "Buka idepku, titik OJK, titik Go, titik Ide Beratis isi datanya, upload KTP sama foto diri",
+   "mtime": 1798223479.90873
+  },
+  {
+   "hz": 133,
+   "file": "a1.31b.wav",
+   "match": 0.899,
+   "sec": 6.56,
+   "heard": "Buka hidupku titik OJK, titik Go, titik Ide, gratis, sisi datanya upload ke tipe sama foto diri.",
+   "mtime": 1798223792.2299218
+  }
+ ],
+ "a2": [
+  {
+   "hz": 141,
+   "file": "a2.11a.wav",
+   "match": 0.938,
+   "sec": 2.56,
+   "heard": "Hasilnya masuk email, paling lama satu hari kerja.",
+   "mtime": 1798223479.9122999
+  }
+ ],
+ "a3": [
+  {
+   "hz": 147,
+   "file": "a3.11a.wav",
+   "match": 0.931,
+   "sec": 4.16,
+   "heard": "ada pinjaman yang ga lu kenal, bisa jadi ktp lu dipake orang",
+   "mtime": 1798223479.91273
+  }
+ ],
+ "a4": [
+  {
+   "hz": 141,
+   "file": "a4.11a.wav",
+   "match": 1.0,
+   "sec": 2.08,
+   "heard": "Tapi pinjol ilegal nggak muncul di situ.",
+   "mtime": 1798223479.9157033
+  }
+ ],
+ "c2": [
+  {
+   "hz": 137,
+   "file": "c2.11a.wav",
+   "match": 0.938,
+   "sec": 2.4,
+   "heard": "Nama lu aman apa engga, tulis di komentar",
+   "mtime": 1798223479.9171858
+  }
+ ],
+ "t2": [
+  {
+   "hz": 135,
+   "file": "t2.11a.wav",
+   "match": 0.93,
+   "sec": 2.56,
+   "heard": "Dua, tahan selfie ke tepelu.",
+   "mtime": 1798223479.9188318
+  }
+ ],
+ "b1": [
+  {
+   "hz": 129,
+   "file": "b1.31a.wav",
+   "match": 0.96,
+   "sec": 5.76,
+   "heard": "26 pelamar kerja di Jakarta Timur di minta KTP sama selfie, katanya buat kerja di kontrah hape.",
+   "mtime": 1798223792.2084045
+  },
+  {
+   "hz": 132,
+   "file": "b1.31c.wav",
+   "match": 0.953,
+   "sec": 5.76,
+   "heard": "26 pelamar kerja di Jakarta Timur di minta KTP sama selfie, katanya buat kerja di kontor HP.",
+   "mtime": 1798223792.2139225
+  },
+  {
+   "hz": 138,
+   "file": "b1.31b.wav",
+   "match": 0.936,
+   "sec": 6.72,
+   "heard": "26 lamar kerja di Jakarta Timur di minta KTP sama selfie. Katanya buat kerja di counter HP.",
+   "mtime": 1798223792.2113266
+  },
+  {
+   "hz": 125,
+   "file": "b1.11a.wav",
+   "match": 0.901,
+   "sec": 5.6,
+   "heard": "26 plumber kerja di Jakarta Timur di minta KTP sama selvi. Katanya buat kerja di kontor HP.",
+   "mtime": 1798223479.921387
+  }
+ ],
+ "b2": [
+  {
+   "hz": 139,
+   "file": "b2.31b.wav",
+   "match": 0.964,
+   "sec": 4.64,
+   "heard": "Datanya diduga dipakai buat pinjol. Tagihannya 1,1 miliar.",
+   "mtime": 1798223792.2167485
+  },
+  {
+   "hz": 121,
+   "file": "b2.31c.wav",
+   "match": 0.964,
+   "sec": 4.8,
+   "heard": "Datanya diduga-dipakai buat pinjol. Tagihannya 1,1 miliar.",
+   "mtime": 1798223792.2208683
+  },
+  {
+   "hz": 135,
+   "file": "b2.31a.wav",
+   "match": 0.955,
+   "sec": 4.48,
+   "heard": "Datanya diduga dipakai buat pinjol. Tagi hanya 1,1 miliar.",
+   "mtime": 1798223792.2160547
+  },
+  {
+   "hz": 120,
+   "file": "b2.11a.wav",
+   "match": 0.929,
+   "sec": 4.0,
+   "heard": "Datanya di Duga dipakai buat pinjual Tagi hanya 1,1 miliar",
+   "mtime": 1798223479.92328
+  }
+ ],
+ "t3": [
+  {
+   "hz": 133,
+   "file": "t3.11a.wav",
+   "match": 1.0,
+   "sec": 2.4,
+   "heard": "Tiga, tulisin fotonya.",
+   "mtime": 1798223479.9247417
+  }
+ ],
+ "d1": [
+  {
+   "hz": 127,
+   "file": "d1.11a.wav",
+   "match": 0.975,
+   "sec": 4.8,
+   "heard": "Tulis tanggalnya sama dikirim ke siapa, jadi kalau bocor, lo tau dari mana.",
+   "mtime": 1798223479.9270504
+  }
+ ],
+ "t4": [
+  {
+   "hz": 112,
+   "file": "t4.31a.wav",
+   "match": 0.978,
+   "sec": 2.4,
+   "heard": "M4 kalau udah kejadian",
+   "mtime": 1798223792.2221506
+  },
+  {
+   "hz": 137,
+   "file": "t4.31b.wav",
+   "match": 0.978,
+   "sec": 2.4,
+   "heard": "M4 kalau udah kejadian",
+   "mtime": 1798223792.2235131
+  },
+  {
+   "hz": 135,
+   "file": "t4.11a.wav",
+   "match": 0.933,
+   "sec": 2.24,
+   "heard": "Kampat kalau udah kejadian.",
+   "mtime": 1798223479.9283617
+  },
+  {
+   "hz": 128,
+   "file": "t4.31c.wav",
+   "match": 0.93,
+   "sec": 2.24,
+   "heard": "4. Kalo udah kejadian",
+   "mtime": 1798223792.2247758
+  }
+ ],
+ "e1": [
+  {
+   "hz": 143,
+   "file": "e1.11a.wav",
+   "match": 0.985,
+   "sec": 5.6,
+   "heard": "Lapor kepinjolnya terus ke OJK, telepon 157, simpan bukti laporannya.",
+   "mtime": 1798223479.92873
+  }
+ ],
+ "e2": [
+  {
+   "hz": 138,
+   "file": "e2.12b.wav",
+   "match": 0.985,
+   "sec": 5.92,
+   "heard": "emang semua kantor ngecek utang? ngga tapi ojk nyaranin lu cek sebelum ngelamar",
+   "mtime": 1798223533.1680458
+  },
+  {
+   "hz": 138,
+   "file": "e2.12a.wav",
+   "match": 0.977,
+   "sec": 5.6,
+   "heard": "emang semua kantor ngecek utang ga, tapi oj kanya rani lu cek sebelum ngelamar",
+   "mtime": 1798223533.1654682
+  },
+  {
+   "hz": 131,
+   "file": "e2.12c.wav",
+   "match": 0.977,
+   "sec": 6.24,
+   "heard": "Emang semua kantor ngecek utang? Enggak, tapi ojk nyarani lu cek sebelum ngelamar",
+   "mtime": 1798223533.1687331
+  },
+  {
+   "hz": 185,
+   "file": "e2.11a.wav",
+   "match": 0.5,
+   "sec": 5.44,
+   "heard": "Emang semua kantor ngecek utang? Nggak Tapi oh jika nyaranin lo cek sebelum ngelamar",
+   "mtime": 1798223479.9335823
+  }
+ ],
+ "c1": [
+  {
+   "hz": 152,
+   "file": "c1.11a.wav",
+   "match": 0.947,
+   "sec": 1.92,
+   "heard": "Kirim ini ke teman lo yang lagi nyebar lamaran",
+   "mtime": 1798223479.934872
+  }
+ ]
+}

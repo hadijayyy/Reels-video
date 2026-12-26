@@ -1,0 +1,216 @@
+{
+ "h1": [
+  {
+   "hz": 126,
+   "file": "h1.11a.wav",
+   "match": 1.0,
+   "sec": 4.32,
+   "heard": "Personal branding lu sepi, mungkin karena isinya lu semua.",
+   "mtime": 1798267541.5881467
+  },
+  {
+   "hz": 135,
+   "file": "h1.11c.wav",
+   "match": 1.0,
+   "sec": 2.88,
+   "heard": "Personal branding lu sepi, mungkin karena isinya lu semua",
+   "mtime": 1798267541.5877588
+  },
+  {
+   "hz": 138,
+   "file": "h1.11b.wav",
+   "match": 0.989,
+   "sec": 2.88,
+   "heard": "Persona branding lu sepi, mungkin karena isinya lu semua.",
+   "mtime": 1798267541.5883923
+  }
+ ],
+ "h2": [
+  {
+   "hz": 125,
+   "file": "h2.11a.wav",
+   "match": 0.988,
+   "sec": 5.6,
+   "heard": "Gue bongkar video paling viral dari 5 akun personal branding, totalnya 113 juta view.",
+   "mtime": 1798267541.5872307
+  },
+  {
+   "hz": 130,
+   "file": "h2.11c.wav",
+   "match": 0.988,
+   "sec": 5.6,
+   "heard": "Gue bongkar video paling viral dari 5 akun personal branding, totalnya 113 juta view.",
+   "mtime": 1798267541.5879042
+  },
+  {
+   "hz": 126,
+   "file": "h2.11b.wav",
+   "match": 0.971,
+   "sec": 6.08,
+   "heard": "Bobongkar video paling viral dari 5 akun personal branding, totalnya 113 juta view.",
+   "mtime": 1798267541.5888312
+  }
+ ],
+ "h3": [
+  {
+   "hz": 126,
+   "file": "h3.11a.wav",
+   "match": 1.0,
+   "sec": 2.56,
+   "heard": "gak ada satupun yang pamer suksesnya sendiri",
+   "mtime": 1798267541.5887084
+  }
+ ],
+ "t1": [
+  {
+   "hz": 132,
+   "file": "t1.11a.wav",
+   "match": 1.0,
+   "sec": 6.72,
+   "heard": "Vina Muliana 28 juta. Dia cuma jawab satu komentar, soal kerja dari rumah gaji 2 digit.",
+   "mtime": 1798267541.5874662
+  }
+ ],
+ "t2": [
+  {
+   "hz": 136,
+   "file": "t2.11a.wav",
+   "match": 0.957,
+   "sec": 5.12,
+   "heard": "Remunsin 24 juta, dia jelasin kasus korupsi yang lagi rame pake bahasa tongkrongan.",
+   "mtime": 1798267541.5890284
+  }
+ ],
+ "t3": [
+  {
+   "hz": 132,
+   "file": "t3.11a.wav",
+   "match": 0.943,
+   "sec": 8.48,
+   "heard": "Felicia Cesaka, 23 juta, dia nanya harga baju ke anak E.C.B.D. Ada yang jawab, nggak tahu punya temen.",
+   "mtime": 1798267541.586815
+  }
+ ],
+ "t4": [
+  {
+   "hz": 134,
+   "file": "t4.11a.wav",
+   "match": 0.993,
+   "sec": 5.28,
+   "heard": "Grivi 20 juta, dia jawab satu orang tua yang takut anaknya kena bahaya internet.",
+   "mtime": 1798267541.5898883
+  },
+  {
+   "hz": 138,
+   "file": "t4.31b.wav",
+   "match": 0.986,
+   "sec": 5.44,
+   "heard": "Geriwi 20 juta, dia jawab satu orang tua yang takut anaknya kena bahaya internet.",
+   "mtime": 1798267609.4141681
+  },
+  {
+   "hz": 139,
+   "file": "t4.31a.wav",
+   "match": 0.972,
+   "sec": 5.12,
+   "heard": "Girifi, 20 juta, dia jawab satu orang tua yang takut anaknya kena bahaya internet",
+   "mtime": 1798267609.4115872
+  },
+  {
+   "hz": 116,
+   "file": "t4.31c.wav",
+   "match": 0.925,
+   "sec": 5.6,
+   "heard": "Gryffie, 20 juta. Dia jawab satu orang tua yang takut anaknya karena bahaya internet.",
+   "mtime": 1798267609.415483
+  }
+ ],
+ "t5": [
+  {
+   "hz": 131,
+   "file": "t5.31b.wav",
+   "match": 0.994,
+   "sec": 8.8,
+   "heard": "Junyu 17 juta, cuma 8 detik isinya daftar, lagi overthinking, nulis, lagi stres, jalan kaki.",
+   "mtime": 1798267609.423483
+  },
+  {
+   "hz": 144,
+   "file": "t5.31c.wav",
+   "match": 0.994,
+   "sec": 10.24,
+   "heard": "Junyu 17 juta, cuma 8 detik isinya daftar, lagi overthinking, nulis, lagi stres, jalan kaki.",
+   "mtime": 1798267609.4274828
+  },
+  {
+   "hz": 137,
+   "file": "t5.11a.wav",
+   "match": 0.977,
+   "sec": 8.0,
+   "heard": "June Y17 juta. Cuma 8 detik isinya daftar. Lagi overthinking, nulis. Lagi stress, jalan kaki.",
+   "mtime": 1798267541.5896327
+  },
+  {
+   "hz": 139,
+   "file": "t5.31a.wav",
+   "match": 0.959,
+   "sec": 11.04,
+   "heard": "Junyu 12 juta, cuma 8 detik isinya daftar, lagi overthinking, nulis, lagi stres, jalan kaki.",
+   "mtime": 1798267609.4213226
+  }
+ ],
+ "p1": [
+  {
+   "hz": 132,
+   "file": "p1.11a.wav",
+   "match": 0.978,
+   "sec": 4.64,
+   "heard": "Polanya sama, penonton duluan kreaturnya belakangan.",
+   "mtime": 1798267541.5864968
+  },
+  {
+   "hz": 130,
+   "file": "p1.31a.wav",
+   "match": 0.978,
+   "sec": 3.36,
+   "heard": "Polanya sama, penonton duluan, kreaturnya belakangan.",
+   "mtime": 1798267609.430838
+  },
+  {
+   "hz": 120,
+   "file": "p1.31b.wav",
+   "match": 0.978,
+   "sec": 3.36,
+   "heard": "Polanya sama, penonton duluan kreaturnya belakangan.",
+   "mtime": 1798267609.431483
+  },
+  {
+   "hz": 137,
+   "file": "p1.31c.wav",
+   "match": 0.978,
+   "sec": 4.0,
+   "heard": "Polanya sama, penonton duluan kreaturnya belakangan.",
+   "mtime": 1798267609.4344132
+  }
+ ],
+ "q1": [
+  {
+   "hz": 139,
+   "file": "q1.11a.wav",
+   "match": 0.983,
+   "sec": 5.92,
+   "heard": "Malam ini buka komentar lu, ambil satu pertanyaan, jawab jadi satu video.",
+   "mtime": 1798267541.5893006
+  }
+ ],
+ "c1": [
+  {
+   "hz": 122,
+   "file": "c1.11a.wav",
+   "match": 0.968,
+   "sec": 4.64,
+   "heard": "Gue mulai duluan. Tulis pertanyaan lu di bawah, gue jawab di video berikutnya.",
+   "mtime": 1798267541.5885353
+  }
+ ]
+}

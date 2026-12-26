@@ -1,0 +1,177 @@
+[
+ {
+  "id": "h1",
+  "text": "Dua orang neduh di bawah pohon yang sama.",
+  "gap": 0.14
+ },
+ {
+  "id": "h2",
+  "text": "Petir nyambar. Cuma satu yang selamat.",
+  "gap": 0.2
+ },
+ {
+  "id": "q1",
+  "text": "Kok bisa beda nasib?",
+  "voice": "q",
+  "gap": 0.18
+ },
+ {
+  "id": "a1",
+  "text": "Jembrana, Bali, 10 Desember 2026. Dua buruh lagi ngusir burung di sawah.",
+  "say": "Jembrana, Bali, sepuluh Desember dua ribu dua puluh enam. Dua buruh lagi ngusir burung di sawah.",
+  "gap": 0.16
+ },
+ {
+  "id": "a2",
+  "text": "Gerimis turun. Mereka neduh di bawah pohon mangga.",
+  "gap": 0.22
+ },
+ {
+  "id": "q2",
+  "text": "Wajar dong, kan hujan?",
+  "voice": "q",
+  "gap": 0.18
+ },
+ {
+  "id": "a3",
+  "text": "Wajar. Tapi petir gampang nyambar yang tinggi.",
+  "gap": 0.14
+ },
+ {
+  "id": "a4",
+  "text": "Listriknya turun lewat batang, terus bisa lompat ke orang di dekatnya.",
+  "gap": 0.22
+ },
+ {
+  "id": "q3",
+  "text": "Berarti yang satu lagi jauh dari situ?",
+  "voice": "q",
+  "gap": 0.18
+ },
+ {
+  "id": "a5",
+  "text": "Cuma sekitar dua meter. Dia selamat, tapi kepalanya pusing, dan kaki kirinya sakit.",
+  "gap": 0.22
+ },
+ {
+  "id": "q4",
+  "text": "Kenapa malah kakinya?",
+  "voice": "q",
+  "gap": 0.2
+ },
+ {
+  "id": "a6",
+  "text": "Itu kuncinya, nanti gue jawab. Lo harus tahu dulu larinya ke mana.",
+  "gap": 0.22
+ },
+ {
+  "id": "q5",
+  "text": "Emang harus ke mana?",
+  "voice": "q",
+  "gap": 0.18
+ },
+ {
+  "id": "a7",
+  "text": "Coba tebak. Gubuk sawah, sebelah mobil, atau di dalam mobil?",
+  "gap": 0.3
+ },
+ {
+  "id": "q6",
+  "text": "Gubuk aja, kan ada atapnya?",
+  "voice": "q",
+  "gap": 0.24
+ },
+ {
+  "id": "a8",
+  "text": "Salah. Atap doang nggak cukup. Yang aman itu rumah beneran, atau di dalam mobil yang kacanya ditutup.",
+  "gap": 0.22
+ },
+ {
+  "id": "q7",
+  "text": "Karena bannya karet, ya?",
+  "voice": "q",
+  "gap": 0.18
+ },
+ {
+  "id": "a9",
+  "text": "Bukan. Karena bodinya logam. Listriknya lewat luar, terus turun ke tanah.",
+  "gap": 0.22
+ },
+ {
+  "id": "q8",
+  "text": "Kalau nggak ada rumah atau mobil?",
+  "voice": "q",
+  "gap": 0.18
+ },
+ {
+  "id": "a10",
+  "text": "Jauhi pohon sama tiang. Jangan gerombol, kasih jarak tiga sampai lima meter.",
+  "gap": 0.22
+ },
+ {
+  "id": "q9",
+  "text": "Terus gue berdirinya gimana?",
+  "voice": "q",
+  "gap": 0.18
+ },
+ {
+  "id": "a11",
+  "text": "Rapatin kaki. Ini cuma ngurangin risiko, dan ini jawaban yang tadi.",
+  "gap": 0.2
+ },
+ {
+  "id": "a12",
+  "text": "Waktu pohon kena, listriknya juga nyebar di tanah. Masuk dari satu kaki, keluar dari kaki satunya.",
+  "gap": 0.2
+ },
+ {
+  "id": "q9b",
+  "text": "Kalau kakinya dibuka lebar?",
+  "voice": "q",
+  "gap": 0.18
+ },
+ {
+  "id": "a13",
+  "text": "Makin lebar jarak kakinya, makin bahaya. Ini yang paling banyak makan korban petir.",
+  "gap": 0.24
+ },
+ {
+  "id": "q10",
+  "text": "Jadi itu yang kena kaki dia?",
+  "voice": "q",
+  "gap": 0.18
+ },
+ {
+  "id": "a14",
+  "text": "Bisa jadi. Tapi nggak ada yang bisa mastiin. Yang jelas, dua meter belum aman.",
+  "gap": 0.24
+ },
+ {
+  "id": "q11",
+  "text": "Kalau hujannya udah berhenti?",
+  "voice": "q",
+  "gap": 0.18
+ },
+ {
+  "id": "a15",
+  "text": "Jangan langsung keluar. Tunggu tiga puluh menit dari guntur terakhir.",
+  "gap": 0.22
+ },
+ {
+  "id": "q12",
+  "text": "Kalau ada yang kesambar, boleh dipegang?",
+  "voice": "q",
+  "gap": 0.18
+ },
+ {
+  "id": "a16",
+  "text": "Boleh. Badannya nggak nyimpen listrik. Telepon 119. Kalau dia nggak napas, langsung pijat jantung.",
+  "say": "Boleh. Badannya nggak nyimpen listrik. Telepon satu satu sembilan. Kalau dia nggak napas, langsung pijat jantung.",
+  "gap": 0.28
+ },
+ {
+  "id": "c1",
+  "text": "Kirim ini ke orang yang tiap hari kerja di sawah atau lapangan.",
+  "gap": 0.0
+ }
+]

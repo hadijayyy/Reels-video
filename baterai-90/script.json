@@ -1,0 +1,169 @@
+[
+ {
+  "id": "h1",
+  "text": "Apinya mulai dari lantai satu.",
+  "gap": 0.14
+ },
+ {
+  "id": "h2",
+  "text": "Tapi korban paling banyak ada di lantai tiga dan empat.",
+  "gap": 0.22
+ },
+ {
+  "id": "q1",
+  "text": "Kok malah yang di atas?",
+  "voice": "q",
+  "gap": 0.18
+ },
+ {
+  "id": "a1",
+  "text": "Kemayoran, Jakarta, 9 Desember 2025. Jam istirahat makan siang di sebuah kantor.",
+  "say": "Kemayoran, Jakarta, sembilan Desember dua ribu dua puluh lima. Jam istirahat makan siang di sebuah kantor.",
+  "gap": 0.16
+ },
+ {
+  "id": "a2",
+  "text": "Dua puluh dua orang meninggal. Pemicunya diduga benda yang juga ada di kantong lo.",
+  "gap": 0.26
+ },
+ {
+  "id": "q2",
+  "text": "Maksudnya HP gue?",
+  "voice": "q",
+  "say": "Maksudnya ha pe gue?",
+  "gap": 0.18
+ },
+ {
+  "id": "a3",
+  "text": "Baterainya. Di sana baterai drone. Di rumah lo ada di HP, power bank, sampai motor listrik.",
+  "say": "Baterainya. Di sana baterai dron. Di rumah lo ada di ha pe, power beng, sampai motor listrik.",
+  "gap": 0.22
+ },
+ {
+  "id": "q3",
+  "text": "Nggak ada yang madamin?",
+  "voice": "q",
+  "gap": 0.18
+ },
+ {
+  "id": "a4",
+  "text": "Ada. Sekitar lima tabung pemadam dipakai. Tetap nggak berhasil.",
+  "gap": 0.2
+ },
+ {
+  "id": "q4",
+  "text": "Lima tabung nggak mempan?",
+  "voice": "q",
+  "gap": 0.18
+ },
+ {
+  "id": "a5",
+  "text": "Baterai litium itu beda. Satu sel kepanasan, manasin sel sebelahnya, terus nyambung.",
+  "gap": 0.14
+ },
+ {
+  "id": "a6",
+  "text": "Udah padam pun, bisa nyala lagi. Dan asapnya beracun.",
+  "gap": 0.22
+ },
+ {
+  "id": "q5",
+  "text": "Terus kenapa yang di atas kena?",
+  "voice": "q",
+  "gap": 0.18
+ },
+ {
+  "id": "a7",
+  "text": "Karena asap panas selalu naik. Di gedung itu, asapnya sampai lantai enam.",
+  "gap": 0.24
+ },
+ {
+  "id": "q6",
+  "text": "Kalau gue ada di situ, gimana?",
+  "voice": "q",
+  "gap": 0.18
+ },
+ {
+  "id": "a8",
+  "text": "Coba tebak. Lo di lantai tiga, tangganya penuh asap. Naik, turun, atau masuk ruangan?",
+  "gap": 0.3
+ },
+ {
+  "id": "q7",
+  "text": "Naik ke atap aja, kan?",
+  "voice": "q",
+  "gap": 0.24
+ },
+ {
+  "id": "a9",
+  "text": "Bahaya, lo lari bareng asapnya. Masuk ruangan yang ada jendelanya. Tutup pintu, sumpel celahnya pakai kain.",
+  "gap": 0.18
+ },
+ {
+  "id": "a10",
+  "text": "Telepon 113, terus kasih tanda dari jendela.",
+  "say": "Telepon satu satu tiga, terus kasih tanda dari jendela.",
+  "gap": 0.2
+ },
+ {
+  "id": "q7b",
+  "text": "Kalau asapnya masih tipis?",
+  "voice": "q",
+  "gap": 0.18
+ },
+ {
+  "id": "a11",
+  "text": "Merunduk, terus keluar secepatnya.",
+  "gap": 0.24
+ },
+ {
+  "id": "q8",
+  "text": "Tapi rumah gue bukan gudang baterai?",
+  "voice": "q",
+  "gap": 0.18
+ },
+ {
+  "id": "a12",
+  "text": "Bekasi, 9 Desember 2026. Persis setahun kemudian. HP dicas di ruang tengah, jam satu pagi.",
+  "say": "Bekasi, sembilan Desember dua ribu dua puluh enam. Persis setahun kemudian. Ha pe dicas di ruang tengah, jam satu pagi.",
+  "gap": 0.16
+ },
+ {
+  "id": "a13",
+  "text": "Diduga meledak. Tiga rumah kebakar, satu orang meninggal.",
+  "gap": 0.26
+ },
+ {
+  "id": "q9",
+  "text": "Jadi nggak boleh ngecas malam?",
+  "voice": "q",
+  "gap": 0.18
+ },
+ {
+  "id": "a14",
+  "text": "Jangan ditinggal tidur. Jangan di kasur, atau ketutup bantal. Kalau baterainya kembung, stop pakai.",
+  "gap": 0.18
+ },
+ {
+  "id": "a15",
+  "text": "Motor listrik jangan dicas di jalan keluar. Kalau kebakar, lo nggak punya pintu.",
+  "gap": 0.24
+ },
+ {
+  "id": "q10",
+  "text": "Kalau baterainya udah ngebul?",
+  "voice": "q",
+  "gap": 0.18
+ },
+ {
+  "id": "a16",
+  "text": "Jangan dipadamin sendiri. Keluar, tutup pintunya, telepon damkar.",
+  "gap": 0.26
+ },
+ {
+  "id": "c1",
+  "text": "Malam ini, cek HP lo dicas di mana. Terus kirim ini ke orang rumah.",
+  "say": "Malam ini, cek ha pe lo dicas di mana. Terus kirim ini ke orang rumah.",
+  "gap": 0.0
+ }
+]

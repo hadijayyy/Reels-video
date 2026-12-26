@@ -1,0 +1,1057 @@
+{
+ "duration": 62.445,
+ "lines": [
+  {
+   "id": "h1",
+   "voice": null,
+   "start": 0.0,
+   "end": 2.005,
+   "take": "h1.11a.wav"
+  },
+  {
+   "id": "h2",
+   "voice": null,
+   "start": 2.125,
+   "end": 3.307,
+   "take": "h2.11a.wav"
+  },
+  {
+   "id": "h3",
+   "voice": null,
+   "start": 3.507,
+   "end": 7.666,
+   "take": "h3.11a.wav"
+  },
+  {
+   "id": "t1",
+   "voice": null,
+   "start": 7.966,
+   "end": 9.362,
+   "take": "t1.11a.wav"
+  },
+  {
+   "id": "a1",
+   "voice": null,
+   "start": 9.502,
+   "end": 16.045,
+   "take": "a1.31c.wav"
+  },
+  {
+   "id": "a2",
+   "voice": null,
+   "start": 16.245,
+   "end": 18.771,
+   "take": "a2.11a.wav"
+  },
+  {
+   "id": "a3",
+   "voice": null,
+   "start": 18.971,
+   "end": 22.786,
+   "take": "a3.11a.wav"
+  },
+  {
+   "id": "a4",
+   "voice": null,
+   "start": 22.986,
+   "end": 24.916,
+   "take": "a4.11a.wav"
+  },
+  {
+   "id": "c2",
+   "voice": null,
+   "start": 25.216,
+   "end": 27.478,
+   "take": "c2.11a.wav"
+  },
+  {
+   "id": "t2",
+   "voice": null,
+   "start": 27.778,
+   "end": 29.935,
+   "take": "t2.11a.wav"
+  },
+  {
+   "id": "b1",
+   "voice": null,
+   "start": 30.075,
+   "end": 35.763,
+   "take": "b1.31a.wav"
+  },
+  {
+   "id": "b2",
+   "voice": null,
+   "start": 35.963,
+   "end": 40.248,
+   "take": "b2.31b.wav"
+  },
+  {
+   "id": "t3",
+   "voice": null,
+   "start": 40.548,
+   "end": 42.226,
+   "take": "t3.11a.wav"
+  },
+  {
+   "id": "d1",
+   "voice": null,
+   "start": 42.366,
+   "end": 46.905,
+   "take": "d1.11a.wav"
+  },
+  {
+   "id": "t4",
+   "voice": null,
+   "start": 47.205,
+   "end": 49.303,
+   "take": "t4.31a.wav"
+  },
+  {
+   "id": "e1",
+   "voice": null,
+   "start": 49.443,
+   "end": 54.887,
+   "take": "e1.11a.wav"
+  },
+  {
+   "id": "e2",
+   "voice": null,
+   "start": 55.127,
+   "end": 60.247,
+   "take": "e2.12b.wav"
+  },
+  {
+   "id": "c1",
+   "voice": null,
+   "start": 60.547,
+   "end": 62.445,
+   "take": "c1.11a.wav"
+  }
+ ],
+ "words": [
+  {
+   "text": "Lu",
+   "start": 0.06,
+   "end": 0.121,
+   "line": "h1"
+  },
+  {
+   "text": "ditolak",
+   "start": 0.181,
+   "end": 0.504,
+   "line": "h1"
+  },
+  {
+   "text": "kerja.",
+   "start": 0.524,
+   "end": 0.787,
+   "line": "h1"
+  },
+  {
+   "text": "Gara-gara",
+   "start": 1.137,
+   "end": 1.521,
+   "line": "h1"
+  },
+  {
+   "text": "utang.",
+   "start": 1.581,
+   "end": 1.904,
+   "line": "h1"
+  },
+  {
+   "text": "Padahal",
+   "start": 2.125,
+   "end": 2.391,
+   "line": "h2"
+  },
+  {
+   "text": "lu",
+   "start": 2.411,
+   "end": 2.452,
+   "line": "h2"
+  },
+  {
+   "text": "nggak",
+   "start": 2.452,
+   "end": 2.574,
+   "line": "h2"
+  },
+  {
+   "text": "pernah",
+   "start": 2.636,
+   "end": 2.84,
+   "line": "h2"
+  },
+  {
+   "text": "minjem.",
+   "start": 2.86,
+   "end": 3.187,
+   "line": "h2"
+  },
+  {
+   "text": "Modalnya",
+   "start": 3.567,
+   "end": 4.069,
+   "line": "h3"
+  },
+  {
+   "text": "cuma",
+   "start": 4.149,
+   "end": 4.35,
+   "line": "h3"
+  },
+  {
+   "text": "KTP",
+   "start": 4.431,
+   "end": 4.752,
+   "line": "h3"
+  },
+  {
+   "text": "sama",
+   "start": 4.813,
+   "end": 5.014,
+   "line": "h3"
+  },
+  {
+   "text": "selfie",
+   "start": 5.074,
+   "end": 5.436,
+   "line": "h3"
+  },
+  {
+   "text": "lu.",
+   "start": 5.496,
+   "end": 5.576,
+   "line": "h3"
+  },
+  {
+   "text": "Dan",
+   "start": 5.858,
+   "end": 5.998,
+   "line": "h3"
+  },
+  {
+   "text": "itu",
+   "start": 6.059,
+   "end": 6.199,
+   "line": "h3"
+  },
+  {
+   "text": "yang",
+   "start": 6.239,
+   "end": 6.38,
+   "line": "h3"
+  },
+  {
+   "text": "lu",
+   "start": 6.42,
+   "end": 6.481,
+   "line": "h3"
+  },
+  {
+   "text": "kirim",
+   "start": 6.541,
+   "end": 6.842,
+   "line": "h3"
+  },
+  {
+   "text": "pas",
+   "start": 6.903,
+   "end": 7.043,
+   "line": "h3"
+  },
+  {
+   "text": "ngelamar.",
+   "start": 7.083,
+   "end": 7.546,
+   "line": "h3"
+  },
+  {
+   "text": "Satu.",
+   "start": 8.006,
+   "end": 8.348,
+   "line": "t1"
+  },
+  {
+   "text": "Cek",
+   "start": 8.698,
+   "end": 8.839,
+   "line": "t1"
+  },
+  {
+   "text": "nama",
+   "start": 8.9,
+   "end": 9.101,
+   "line": "t1"
+  },
+  {
+   "text": "lu.",
+   "start": 9.161,
+   "end": 9.242,
+   "line": "t1"
+  },
+  {
+   "text": "Buka",
+   "start": 9.562,
+   "end": 9.782,
+   "line": "a1"
+  },
+  {
+   "text": "idebku.ojk.go.id.",
+   "start": 9.883,
+   "end": 12.248,
+   "line": "a1"
+  },
+  {
+   "text": "Gratis.",
+   "start": 12.598,
+   "end": 13.119,
+   "line": "a1"
+  },
+  {
+   "text": "Isi",
+   "start": 13.469,
+   "end": 13.63,
+   "line": "a1"
+  },
+  {
+   "text": "datanya,",
+   "start": 13.67,
+   "end": 14.131,
+   "line": "a1"
+  },
+  {
+   "text": "upload",
+   "start": 14.401,
+   "end": 14.732,
+   "line": "a1"
+  },
+  {
+   "text": "KTP",
+   "start": 14.732,
+   "end": 15.063,
+   "line": "a1"
+  },
+  {
+   "text": "sama",
+   "start": 15.123,
+   "end": 15.323,
+   "line": "a1"
+  },
+  {
+   "text": "foto",
+   "start": 15.383,
+   "end": 15.604,
+   "line": "a1"
+  },
+  {
+   "text": "diri.",
+   "start": 15.704,
+   "end": 15.925,
+   "line": "a1"
+  },
+  {
+   "text": "Hasilnya",
+   "start": 16.265,
+   "end": 16.648,
+   "line": "a2"
+  },
+  {
+   "text": "masuk",
+   "start": 16.688,
+   "end": 16.89,
+   "line": "a2"
+  },
+  {
+   "text": "email,",
+   "start": 16.95,
+   "end": 17.232,
+   "line": "a2"
+  },
+  {
+   "text": "paling",
+   "start": 17.502,
+   "end": 17.724,
+   "line": "a2"
+  },
+  {
+   "text": "lama",
+   "start": 17.744,
+   "end": 17.926,
+   "line": "a2"
+  },
+  {
+   "text": "satu",
+   "start": 17.986,
+   "end": 18.167,
+   "line": "a2"
+  },
+  {
+   "text": "hari",
+   "start": 18.208,
+   "end": 18.349,
+   "line": "a2"
+  },
+  {
+   "text": "kerja.",
+   "start": 18.389,
+   "end": 18.651,
+   "line": "a2"
+  },
+  {
+   "text": "Ada",
+   "start": 19.031,
+   "end": 19.171,
+   "line": "a3"
+  },
+  {
+   "text": "pinjaman",
+   "start": 19.232,
+   "end": 19.652,
+   "line": "a3"
+  },
+  {
+   "text": "yang",
+   "start": 19.692,
+   "end": 19.772,
+   "line": "a3"
+  },
+  {
+   "text": "nggak",
+   "start": 19.772,
+   "end": 19.912,
+   "line": "a3"
+  },
+  {
+   "text": "lu",
+   "start": 19.953,
+   "end": 20.013,
+   "line": "a3"
+  },
+  {
+   "text": "kenal?",
+   "start": 20.053,
+   "end": 20.373,
+   "line": "a3"
+  },
+  {
+   "text": "Bisa",
+   "start": 20.723,
+   "end": 20.903,
+   "line": "a3"
+  },
+  {
+   "text": "jadi",
+   "start": 20.983,
+   "end": 21.204,
+   "line": "a3"
+  },
+  {
+   "text": "KTP",
+   "start": 21.244,
+   "end": 21.684,
+   "line": "a3"
+  },
+  {
+   "text": "lu",
+   "start": 21.785,
+   "end": 21.845,
+   "line": "a3"
+  },
+  {
+   "text": "dipakai",
+   "start": 21.905,
+   "end": 22.245,
+   "line": "a3"
+  },
+  {
+   "text": "orang.",
+   "start": 22.325,
+   "end": 22.666,
+   "line": "a3"
+  },
+  {
+   "text": "Tapi",
+   "start": 22.986,
+   "end": 23.167,
+   "line": "a4"
+  },
+  {
+   "text": "pinjol",
+   "start": 23.207,
+   "end": 23.468,
+   "line": "a4"
+  },
+  {
+   "text": "ilegal",
+   "start": 23.509,
+   "end": 23.83,
+   "line": "a4"
+  },
+  {
+   "text": "nggak",
+   "start": 24.031,
+   "end": 24.152,
+   "line": "a4"
+  },
+  {
+   "text": "muncul",
+   "start": 24.172,
+   "end": 24.413,
+   "line": "a4"
+  },
+  {
+   "text": "di",
+   "start": 24.434,
+   "end": 24.494,
+   "line": "a4"
+  },
+  {
+   "text": "situ.",
+   "start": 24.534,
+   "end": 24.796,
+   "line": "a4"
+  },
+  {
+   "text": "Nama",
+   "start": 25.256,
+   "end": 25.438,
+   "line": "c2"
+  },
+  {
+   "text": "lu",
+   "start": 25.498,
+   "end": 25.559,
+   "line": "c2"
+  },
+  {
+   "text": "aman",
+   "start": 25.64,
+   "end": 25.842,
+   "line": "c2"
+  },
+  {
+   "text": "apa",
+   "start": 25.882,
+   "end": 26.004,
+   "line": "c2"
+  },
+  {
+   "text": "nggak?",
+   "start": 26.024,
+   "end": 26.226,
+   "line": "c2"
+  },
+  {
+   "text": "Tulis",
+   "start": 26.529,
+   "end": 26.772,
+   "line": "c2"
+  },
+  {
+   "text": "di",
+   "start": 26.812,
+   "end": 26.852,
+   "line": "c2"
+  },
+  {
+   "text": "komentar.",
+   "start": 26.893,
+   "end": 27.358,
+   "line": "c2"
+  },
+  {
+   "text": "Dua.",
+   "start": 27.838,
+   "end": 28.018,
+   "line": "t2"
+  },
+  {
+   "text": "Tahan",
+   "start": 28.368,
+   "end": 28.69,
+   "line": "t2"
+  },
+  {
+   "text": "selfie",
+   "start": 28.83,
+   "end": 29.222,
+   "line": "t2"
+  },
+  {
+   "text": "KTP",
+   "start": 29.222,
+   "end": 29.614,
+   "line": "t2"
+  },
+  {
+   "text": "lu.",
+   "start": 29.734,
+   "end": 29.815,
+   "line": "t2"
+  },
+  {
+   "text": "26",
+   "start": 30.115,
+   "end": 30.657,
+   "line": "b1"
+  },
+  {
+   "text": "pelamar",
+   "start": 30.898,
+   "end": 31.259,
+   "line": "b1"
+  },
+  {
+   "text": "kerja",
+   "start": 31.319,
+   "end": 31.54,
+   "line": "b1"
+  },
+  {
+   "text": "di",
+   "start": 31.6,
+   "end": 31.66,
+   "line": "b1"
+  },
+  {
+   "text": "Jakarta",
+   "start": 31.7,
+   "end": 32.082,
+   "line": "b1"
+  },
+  {
+   "text": "Timur",
+   "start": 32.142,
+   "end": 32.443,
+   "line": "b1"
+  },
+  {
+   "text": "diminta",
+   "start": 32.523,
+   "end": 32.844,
+   "line": "b1"
+  },
+  {
+   "text": "KTP",
+   "start": 32.884,
+   "end": 33.185,
+   "line": "b1"
+  },
+  {
+   "text": "sama",
+   "start": 33.246,
+   "end": 33.426,
+   "line": "b1"
+  },
+  {
+   "text": "selfie.",
+   "start": 33.466,
+   "end": 33.808,
+   "line": "b1"
+  },
+  {
+   "text": "Katanya",
+   "start": 34.158,
+   "end": 34.459,
+   "line": "b1"
+  },
+  {
+   "text": "buat",
+   "start": 34.519,
+   "end": 34.659,
+   "line": "b1"
+  },
+  {
+   "text": "kerja",
+   "start": 34.7,
+   "end": 34.9,
+   "line": "b1"
+  },
+  {
+   "text": "di",
+   "start": 34.96,
+   "end": 35.021,
+   "line": "b1"
+  },
+  {
+   "text": "konter",
+   "start": 35.081,
+   "end": 35.322,
+   "line": "b1"
+  },
+  {
+   "text": "HP.",
+   "start": 35.382,
+   "end": 35.643,
+   "line": "b1"
+  },
+  {
+   "text": "Datanya",
+   "start": 36.023,
+   "end": 36.465,
+   "line": "b2"
+  },
+  {
+   "text": "diduga",
+   "start": 36.525,
+   "end": 36.866,
+   "line": "b2"
+  },
+  {
+   "text": "dipakai",
+   "start": 36.906,
+   "end": 37.228,
+   "line": "b2"
+  },
+  {
+   "text": "buat",
+   "start": 37.248,
+   "end": 37.408,
+   "line": "b2"
+  },
+  {
+   "text": "pinjol.",
+   "start": 37.448,
+   "end": 37.85,
+   "line": "b2"
+  },
+  {
+   "text": "Tagihannya",
+   "start": 38.2,
+   "end": 38.762,
+   "line": "b2"
+  },
+  {
+   "text": "1,1",
+   "start": 38.802,
+   "end": 39.646,
+   "line": "b2"
+  },
+  {
+   "text": "miliar.",
+   "start": 39.686,
+   "end": 40.128,
+   "line": "b2"
+  },
+  {
+   "text": "Tiga.",
+   "start": 40.568,
+   "end": 40.87,
+   "line": "t3"
+  },
+  {
+   "text": "Tulisin",
+   "start": 41.22,
+   "end": 41.623,
+   "line": "t3"
+  },
+  {
+   "text": "fotonya.",
+   "start": 41.663,
+   "end": 42.106,
+   "line": "t3"
+  },
+  {
+   "text": "Tulis",
+   "start": 42.366,
+   "end": 42.587,
+   "line": "d1"
+  },
+  {
+   "text": "tanggalnya,",
+   "start": 42.607,
+   "end": 43.09,
+   "line": "d1"
+  },
+  {
+   "text": "sama",
+   "start": 43.25,
+   "end": 43.492,
+   "line": "d1"
+  },
+  {
+   "text": "dikirim",
+   "start": 43.552,
+   "end": 43.914,
+   "line": "d1"
+  },
+  {
+   "text": "ke",
+   "start": 44.034,
+   "end": 44.115,
+   "line": "d1"
+  },
+  {
+   "text": "siapa.",
+   "start": 44.215,
+   "end": 44.557,
+   "line": "d1"
+  },
+  {
+   "text": "Jadi",
+   "start": 44.907,
+   "end": 45.068,
+   "line": "d1"
+  },
+  {
+   "text": "kalau",
+   "start": 45.108,
+   "end": 45.289,
+   "line": "d1"
+  },
+  {
+   "text": "bocor,",
+   "start": 45.309,
+   "end": 45.731,
+   "line": "d1"
+  },
+  {
+   "text": "lu",
+   "start": 46.001,
+   "end": 46.082,
+   "line": "d1"
+  },
+  {
+   "text": "tahu",
+   "start": 46.122,
+   "end": 46.283,
+   "line": "d1"
+  },
+  {
+   "text": "dari",
+   "start": 46.323,
+   "end": 46.484,
+   "line": "d1"
+  },
+  {
+   "text": "mana.",
+   "start": 46.544,
+   "end": 46.785,
+   "line": "d1"
+  },
+  {
+   "text": "Empat.",
+   "start": 47.265,
+   "end": 47.768,
+   "line": "t4"
+  },
+  {
+   "text": "Kalau",
+   "start": 48.118,
+   "end": 48.319,
+   "line": "t4"
+  },
+  {
+   "text": "udah",
+   "start": 48.379,
+   "end": 48.58,
+   "line": "t4"
+  },
+  {
+   "text": "kejadian.",
+   "start": 48.64,
+   "end": 49.183,
+   "line": "t4"
+  },
+  {
+   "text": "Lapor",
+   "start": 49.483,
+   "end": 49.763,
+   "line": "e1"
+  },
+  {
+   "text": "ke",
+   "start": 49.823,
+   "end": 49.883,
+   "line": "e1"
+  },
+  {
+   "text": "pinjolnya,",
+   "start": 49.923,
+   "end": 50.424,
+   "line": "e1"
+  },
+  {
+   "text": "terus",
+   "start": 50.524,
+   "end": 50.764,
+   "line": "e1"
+  },
+  {
+   "text": "ke",
+   "start": 50.844,
+   "end": 50.904,
+   "line": "e1"
+  },
+  {
+   "text": "OJK,",
+   "start": 51.004,
+   "end": 51.405,
+   "line": "e1"
+  },
+  {
+   "text": "telepon",
+   "start": 51.675,
+   "end": 52.055,
+   "line": "e1"
+  },
+  {
+   "text": "157.",
+   "start": 52.115,
+   "end": 52.996,
+   "line": "e1"
+  },
+  {
+   "text": "Simpan",
+   "start": 53.346,
+   "end": 53.726,
+   "line": "e1"
+  },
+  {
+   "text": "bukti",
+   "start": 53.806,
+   "end": 54.087,
+   "line": "e1"
+  },
+  {
+   "text": "laporannya.",
+   "start": 54.147,
+   "end": 54.767,
+   "line": "e1"
+  },
+  {
+   "text": "Emang",
+   "start": 55.167,
+   "end": 55.388,
+   "line": "e2"
+  },
+  {
+   "text": "semua",
+   "start": 55.408,
+   "end": 55.649,
+   "line": "e2"
+  },
+  {
+   "text": "kantor",
+   "start": 55.749,
+   "end": 56.069,
+   "line": "e2"
+  },
+  {
+   "text": "ngecek",
+   "start": 56.09,
+   "end": 56.33,
+   "line": "e2"
+  },
+  {
+   "text": "utang?",
+   "start": 56.41,
+   "end": 56.691,
+   "line": "e2"
+  },
+  {
+   "text": "Nggak.",
+   "start": 57.041,
+   "end": 57.302,
+   "line": "e2"
+  },
+  {
+   "text": "Tapi",
+   "start": 57.652,
+   "end": 57.812,
+   "line": "e2"
+  },
+  {
+   "text": "OJK",
+   "start": 57.892,
+   "end": 58.193,
+   "line": "e2"
+  },
+  {
+   "text": "nyaranin",
+   "start": 58.313,
+   "end": 58.734,
+   "line": "e2"
+  },
+  {
+   "text": "lu",
+   "start": 58.814,
+   "end": 58.914,
+   "line": "e2"
+  },
+  {
+   "text": "cek",
+   "start": 59.184,
+   "end": 59.345,
+   "line": "e2"
+  },
+  {
+   "text": "sebelum",
+   "start": 59.445,
+   "end": 59.686,
+   "line": "e2"
+  },
+  {
+   "text": "ngelamar.",
+   "start": 59.706,
+   "end": 60.127,
+   "line": "e2"
+  },
+  {
+   "text": "Kirim",
+   "start": 60.567,
+   "end": 60.728,
+   "line": "c1"
+  },
+  {
+   "text": "ini",
+   "start": 60.749,
+   "end": 60.85,
+   "line": "c1"
+  },
+  {
+   "text": "ke",
+   "start": 60.89,
+   "end": 60.951,
+   "line": "c1"
+  },
+  {
+   "text": "temen",
+   "start": 60.991,
+   "end": 61.173,
+   "line": "c1"
+  },
+  {
+   "text": "lu",
+   "start": 61.193,
+   "end": 61.274,
+   "line": "c1"
+  },
+  {
+   "text": "yang",
+   "start": 61.314,
+   "end": 61.435,
+   "line": "c1"
+  },
+  {
+   "text": "lagi",
+   "start": 61.455,
+   "end": 61.617,
+   "line": "c1"
+  },
+  {
+   "text": "nyebar",
+   "start": 61.637,
+   "end": 61.92,
+   "line": "c1"
+  },
+  {
+   "text": "lamaran.",
+   "start": 61.96,
+   "end": 62.344,
+   "line": "c1"
+  }
+ ]
+}

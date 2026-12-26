@@ -1,0 +1,63 @@
+[
+ {
+  "id": "h1",
+  "text": "Personal branding lu sepi? Mungkin karena isinya lu semua.",
+  "gap": 0.2
+ },
+ {
+  "id": "h2",
+  "text": "Gua bongkar video paling viral dari 5 akun personal branding. Totalnya 113 juta view.",
+  "say": "Gua bongkar video paling viral dari lima akun personal branding. Totalnya seratus tiga belas juta view.",
+  "gap": 0.2
+ },
+ {
+  "id": "h3",
+  "text": "Nggak ada satu pun yang pamer suksesnya sendiri.",
+  "gap": 0.2
+ },
+ {
+  "id": "t1",
+  "text": "Vina Muliana, 28 juta. Dia cuma jawab satu komentar, soal kerja dari rumah gaji dua digit.",
+  "say": "Vina Muliana, dua puluh delapan juta. Dia cuma jawab satu komentar, soal kerja dari rumah gaji dua digit.",
+  "gap": 0.2
+ },
+ {
+  "id": "t2",
+  "text": "Raymond Chin, 24 juta. Dia jelasin kasus korupsi yang lagi rame, pakai bahasa tongkrongan.",
+  "say": "Remon Cin, dua puluh empat juta. Dia jelasin kasus korupsi yang lagi rame, pakai bahasa tongkrongan.",
+  "gap": 0.2
+ },
+ {
+  "id": "t3",
+  "text": "Felicia Tjiasaka, 23 juta. Dia nanya harga baju ke anak SCBD. Ada yang jawab: nggak tau, punya temen.",
+  "say": "Felisia Ciasaka, dua puluh tiga juta. Dia nanya harga baju ke anak es ce be de. Ada yang jawab, nggak tau, punya temen.",
+  "gap": 0.2
+ },
+ {
+  "id": "t4",
+  "text": "GaryVee, 20 juta. Dia jawab satu orang tua yang takut anaknya kena bahaya internet.",
+  "say": "Geri Vi, dua puluh juta. Dia jawab satu orang tua yang takut anaknya kena bahaya internet.",
+  "gap": 0.2
+ },
+ {
+  "id": "t5",
+  "text": "Jun Yuh, 17 juta. Cuma 8 detik, isinya daftar. Lagi overthinking? Nulis. Lagi stres? Jalan kaki.",
+  "say": "Jun Yu, tujuh belas juta. Cuma delapan detik, isinya daftar. Lagi overtinking? Nulis. Lagi stres? Jalan kaki.",
+  "gap": 0.2
+ },
+ {
+  "id": "p1",
+  "text": "Polanya sama. Penonton duluan, kreatornya belakangan.",
+  "gap": 0.2
+ },
+ {
+  "id": "q1",
+  "text": "Malem ini, buka komentar lu. Ambil satu pertanyaan, jawab jadi satu video.",
+  "gap": 0.2
+ },
+ {
+  "id": "c1",
+  "text": "Gua mulai duluan. Tulis pertanyaan lu di bawah, gua jawab di video berikutnya.",
+  "gap": 0.2
+ }
+]

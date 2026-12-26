@@ -1,0 +1,261 @@
+{
+ "h1": [
+  {
+   "file": "h1.11c.wav",
+   "match": 1.0,
+   "sec": 2.24,
+   "heard": "5 remaja lagi ngecas hape di masjid",
+   "mtime": 1798172632.9639864
+  },
+  {
+   "file": "h1.11b.wav",
+   "match": 0.968,
+   "sec": 2.24,
+   "heard": "5 remaja lagi ngecas HP di masjid",
+   "mtime": 1798172632.9626055
+  },
+  {
+   "file": "h1.11a.wav",
+   "match": 0.935,
+   "sec": 2.24,
+   "heard": "5. Armaja lagi ngecas HP di masjid",
+   "mtime": 1798172632.961293
+  }
+ ],
+ "h2": [
+  {
+   "file": "h2.11a.wav",
+   "match": 1.0,
+   "sec": 1.92,
+   "heard": "Malam itu cuma dua yang pulang",
+   "mtime": 1798172500.7922187
+  },
+  {
+   "file": "h2.11b.wav",
+   "match": 1.0,
+   "sec": 2.4,
+   "heard": "Malam itu cuma dua yang pulang",
+   "mtime": 1798172500.7939515
+  },
+  {
+   "file": "h2.11c.wav",
+   "match": 1.0,
+   "sec": 2.24,
+   "heard": "Malam itu cuma dua yang pulang",
+   "mtime": 1798172500.795014
+  }
+ ],
+ "q1": [
+  {
+   "file": "q1.11a.wav",
+   "match": 1.0,
+   "sec": 1.28,
+   "heard": "Yang 3 lagi kemana?",
+   "mtime": 1798172500.7975464
+  }
+ ],
+ "a1": [
+  {
+   "file": "a1.11a.wav",
+   "match": 1.0,
+   "sec": 2.72,
+   "heard": "Ketiduran di ruangan belakang masjid",
+   "mtime": 1798172500.7990139
+  }
+ ],
+ "q2": [
+  {
+   "file": "q2.11a.wav",
+   "match": 1.0,
+   "sec": 1.44,
+   "heard": "Oh, cuma ketiduran?",
+   "mtime": 1798172500.800795
+  }
+ ],
+ "a2": [
+  {
+   "file": "a2.11a.wav",
+   "match": 1.0,
+   "sec": 3.84,
+   "heard": "Jam setengah 6 pagi, seorang ibu datang bangunin anaknya.",
+   "mtime": 1798172500.8024738
+  }
+ ],
+ "q3": [
+  {
+   "file": "q3.11a.wav",
+   "match": 1.0,
+   "sec": 2.4,
+   "heard": "terus anaknya bangun",
+   "mtime": 1798172500.803668
+  }
+ ],
+ "a3": [
+  {
+   "file": "a3.11a.wav",
+   "match": 1.0,
+   "sec": 5.6,
+   "heard": "Enggak, ketiganya udah gak sadar, dua orang meninggal.",
+   "mtime": 1798172500.8064446
+  }
+ ],
+ "q4": [
+  {
+   "file": "q4.11a.wav",
+   "match": 1.0,
+   "sec": 1.6,
+   "heard": "Hah, kok bisa?",
+   "mtime": 1798172500.807014
+  }
+ ],
+ "a4": [
+  {
+   "file": "a4.11a.wav",
+   "match": 1.0,
+   "sec": 3.04,
+   "heard": "Di ruangan itu ada satu mesin yang nyala",
+   "mtime": 1798172500.8087792
+  }
+ ],
+ "q5": [
+  {
+   "file": "q5.11a.wav",
+   "match": 1.0,
+   "sec": 1.12,
+   "heard": "mesinnya apa?",
+   "mtime": 1798172632.9647384
+  }
+ ],
+ "a5": [
+  {
+   "file": "a5.11a.wav",
+   "match": 1.0,
+   "sec": 4.0,
+   "heard": "mesin Genset dipakai buat ngecas karena lagi mati lampu",
+   "mtime": 1798172632.9666157
+  }
+ ],
+ "q6": [
+  {
+   "file": "q6.11a.wav",
+   "match": 0.958,
+   "sec": 1.6,
+   "heard": "Jenset bisa bikin meninggal",
+   "mtime": 1798172632.9678395
+  }
+ ],
+ "a6": [
+  {
+   "file": "a6.11a.wav",
+   "match": 0.978,
+   "sec": 4.64,
+   "heard": "Bisa, dasnya karbon monoksida, nggak kelihatan, nggak berbau.",
+   "mtime": 1798172500.815014
+  }
+ ],
+ "a7": [
+  {
+   "file": "a7.11a.wav",
+   "match": 1.0,
+   "sec": 2.4,
+   "heard": "Polisi menduga kuat, itu penyebabnya.",
+   "mtime": 1798172500.8174222
+  }
+ ],
+ "q7": [
+  {
+   "file": "q7.11a.wav",
+   "match": 1.0,
+   "sec": 1.12,
+   "heard": "Kan tinggal buka pintu",
+   "mtime": 1798172500.8187513
+  }
+ ],
+ "t0": [
+  {
+   "file": "t0.31a.wav",
+   "match": 1.0,
+   "sec": 1.12,
+   "heard": "itu gak cukup",
+   "mtime": 1798172687.5449207
+  },
+  {
+   "file": "t0.31c.wav",
+   "match": 1.0,
+   "sec": 1.12,
+   "heard": "itu gak cukup.",
+   "mtime": 1798172687.547025
+  },
+  {
+   "file": "t0.32a.wav",
+   "match": 1.0,
+   "sec": 1.12,
+   "heard": "itu nggak cukup",
+   "mtime": 1798172704.333487
+  },
+  {
+   "file": "t0.11a.wav",
+   "match": 0.917,
+   "sec": 1.76,
+   "heard": "Itu enggak cukup, ya",
+   "mtime": 1798172632.9687753
+  },
+  {
+   "file": "t0.32c.wav",
+   "match": 0.917,
+   "sec": 1.6,
+   "heard": "Itu enggak cukup, Go.",
+   "mtime": 1798172704.3358262
+  },
+  {
+   "file": "t0.31b.wav",
+   "match": 0.833,
+   "sec": 1.6,
+   "heard": "itu tidak cukup",
+   "mtime": 1798172687.5462778
+  },
+  {
+   "file": "t0.32b.wav",
+   "match": 0.833,
+   "sec": 1.12,
+   "heard": "hal itu ga cukup",
+   "mtime": 1798172704.3343694
+  }
+ ],
+ "t1": [
+  {
+   "file": "t1.11a.wav",
+   "match": 0.992,
+   "sec": 4.0,
+   "heard": "Genset cuma boleh nyalah di luar, minimal 6 meter dari pintu dan jendela.",
+   "mtime": 1798172632.9704814
+  }
+ ],
+ "q8": [
+  {
+   "file": "q8.11a.wav",
+   "match": 0.933,
+   "sec": 1.44,
+   "heard": "Kalo udah telanjur pusing",
+   "mtime": 1798172500.823014
+  }
+ ],
+ "t2": [
+  {
+   "file": "t2.11a.wav",
+   "match": 0.973,
+   "sec": 3.04,
+   "heard": "Langsung keluar, telefon 1.1.9",
+   "mtime": 1798172500.8250067
+  }
+ ],
+ "c1": [
+  {
+   "file": "c1.11a.wav",
+   "match": 0.974,
+   "sec": 2.4,
+   "heard": "kekirim ini ke orang yang punya genset di rumah",
+   "mtime": 1798172500.8269553
+  }
+ ]
+}

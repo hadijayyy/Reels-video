@@ -1,0 +1,268 @@
+{
+ "h1": [
+  {
+   "file": "h1.13.wav",
+   "match": 0.972,
+   "sec": 3.36,
+   "heard": "Mati lampu, lo numpang ngecas hape di ganset"
+  },
+  {
+   "file": "h1.15.wav",
+   "match": 0.901,
+   "sec": 3.36,
+   "heard": "Nanti lampu, lu numpang ngecas HP di genset"
+  },
+  {
+   "file": "h1.12.wav",
+   "match": 0.899,
+   "sec": 3.36,
+   "heard": "Mati lampu, lu numpang lecas HP di Genset"
+  },
+  {
+   "file": "h1.11.wav",
+   "match": 0.886,
+   "sec": 2.72,
+   "heard": "Mati lampu, lu numpang acas hape di ganset"
+  },
+  {
+   "file": "h1.14.wav",
+   "match": 0.795,
+   "sec": 3.2,
+   "heard": "metilampu, lu numpang e-charge hape diginset"
+  }
+ ],
+ "h2": [
+  {
+   "file": "h2.12.wav",
+   "match": 1.0,
+   "sec": 3.36,
+   "heard": "Kelihatannya aman. Padahal lo bisa gak bangun lagi."
+  },
+  {
+   "file": "h2.11.wav",
+   "match": 0.964,
+   "sec": 3.84,
+   "heard": "keliatannya aman padahal lu bisa gak bangun lagi"
+  }
+ ],
+ "k1": [
+  {
+   "file": "k1.11.wav",
+   "match": 1.0,
+   "sec": 3.36,
+   "heard": "ini kejadian nyata di tanah Datar Mei 2026."
+  },
+  {
+   "file": "k1.12.wav",
+   "match": 0.971,
+   "sec": 3.52,
+   "heard": "Ini-ini kejadian nyata di tanah Datar Mei 2026."
+  }
+ ],
+ "k2": [
+  {
+   "file": "k2.12.wav",
+   "match": 0.964,
+   "sec": 4.48,
+   "heard": "listrik padam 5 remaja numpang ecas hape pakai ginset masjid"
+  },
+  {
+   "file": "k2.11.wav",
+   "match": 0.936,
+   "sec": 5.44,
+   "heard": "lustrik padam lima remaja numpang ngecas HP pake genset masjid"
+  }
+ ],
+ "k3": [
+  {
+   "file": "k3.11.wav",
+   "match": 1.0,
+   "sec": 4.8,
+   "heard": "Gensetnya nyala di ruangan tertutup, 2 orang pulang, 3 lagi ketiduran."
+  },
+  {
+   "file": "k3.12.wav",
+   "match": 1.0,
+   "sec": 5.6,
+   "heard": "Gensetnya nyala di ruangan tertutup, 2 orang pulang, 3 lagi ketiduran"
+  }
+ ],
+ "o1": [
+  {
+   "file": "o1.11.wav",
+   "match": 1.0,
+   "sec": 4.0,
+   "heard": "Sebelum gue lanjutin, ini 3 hal yang sering dikira aman."
+  }
+ ],
+ "t1": [
+  {
+   "file": "t1.11.wav",
+   "match": 1.0,
+   "sec": 6.4,
+   "heard": "Satu, pintu sama jendelanya udah dibuka, tetap bahaya, kipas angin juga gak nolong"
+  },
+  {
+   "file": "t1.12.wav",
+   "match": 1.0,
+   "sec": 6.24,
+   "heard": "Satu, pintu sama jendelanya udah dibuka, tetap bahaya, kipas angin juga gak nolong."
+  }
+ ],
+ "t2": [
+  {
+   "file": "t2.11.wav",
+   "match": 1.0,
+   "sec": 5.92,
+   "heard": "2. Gensetnya ditaruh di garasi atau teras, gasnya masih bisa masuk lewat pintu dan ventilasi"
+  }
+ ],
+ "t3": [
+  {
+   "file": "t3.11.wav",
+   "match": 1.0,
+   "sec": 4.64,
+   "heard": "Tiga, Gensetnya udah dimatiin, gasnya masih bisa bertahan berjam-jam"
+  }
+ ],
+ "m1": [
+  {
+   "file": "m1.11.wav",
+   "match": 0.992,
+   "sec": 5.44,
+   "heard": "Namanya karbon monoksida, asapnya mungkin keciyum, tapi gas ini gak berbau."
+  }
+ ],
+ "m2": [
+  {
+   "file": "m2.11.wav",
+   "match": 0.992,
+   "sec": 4.64,
+   "heard": "Di darah, dia ngerbut tempat oksigen, ikatannya 200 kali lebih kuat."
+  }
+ ],
+ "m3": [
+  {
+   "file": "m3.13.wav",
+   "match": 0.991,
+   "sec": 4.32,
+   "heard": "rasanya cuma pusing, lemes, terus ngantuk persis kaya orang capek"
+  },
+  {
+   "file": "m3.15.wav",
+   "match": 0.991,
+   "sec": 4.32,
+   "heard": "rasanya cuma pusing lemes terus ngantuk persis kaya orang capek"
+  },
+  {
+   "file": "m3.14.wav",
+   "match": 0.973,
+   "sec": 5.92,
+   "heard": "rasanya cuman pusing, lemas, terus ngantuk persis kayak orang capek"
+  }
+ ],
+ "m4": [
+  {
+   "file": "m4.13.wav",
+   "match": 0.99,
+   "sec": 3.68,
+   "heard": "kalau lo lagi tidur, gejalannya bisa gak kerasa sama sekali"
+  },
+  {
+   "file": "m4.14.wav",
+   "match": 0.969,
+   "sec": 3.68,
+   "heard": "kalau lu lagi tidur, gejalannya bisa gak kerasa sama sekali"
+  }
+ ],
+ "k4": [
+  {
+   "file": "k4.11.wav",
+   "match": 0.964,
+   "sec": 4.8,
+   "heard": "Balik mesji tadi jam setengah 6 pagi, seorang ibu datang buat bangunin anaknya."
+  }
+ ],
+ "k5": [
+  {
+   "file": "k5.11.wav",
+   "match": 1.0,
+   "sec": 3.04,
+   "heard": "ke tiganya udah gak sadar dua orang meninggal"
+  }
+ ],
+ "k6": [
+  {
+   "file": "k6.11.wav",
+   "match": 0.977,
+   "sec": 3.36,
+   "heard": "polisi menduga kuat, penyebabnya gas dari ganset itu"
+  }
+ ],
+ "b1": [
+  {
+   "file": "b1.12.wav",
+   "match": 0.967,
+   "sec": 6.72,
+   "heard": "Di blackout yang sama, 2 karyawan toko di batubara juga meninggal. Gensetnya di dalam ruko."
+  },
+  {
+   "file": "b1.11.wav",
+   "match": 0.934,
+   "sec": 5.92,
+   "heard": "Di blackout yang sama, 2 karyawan toko di Batu Barah juga meninggal. Yansetnya di dalam ruko."
+  }
+ ],
+ "p1": [
+  {
+   "file": "p1.13.wav",
+   "match": 0.978,
+   "sec": 6.08,
+   "heard": "Jadi, Genset itu cuma boleh nyalah di luar, minimal 6 meter dari pintu dan gendela."
+  },
+  {
+   "file": "p1.14.wav",
+   "match": 0.949,
+   "sec": 5.44,
+   "heard": "Jadi ganset itu cuma boleh nyala di luar, minimal 6 meter dari pintu dan cindelah."
+  }
+ ],
+ "p4": [
+  {
+   "file": "p4.13.wav",
+   "match": 1.0,
+   "sec": 2.72,
+   "heard": "Panjangin kabelnya, jangan deketin gensetnya"
+  },
+  {
+   "file": "p4.14.wav",
+   "match": 1.0,
+   "sec": 2.88,
+   "heard": "Panjangin kabelnya, jangan deketin gensetnya"
+  }
+ ],
+ "p2": [
+  {
+   "file": "p2.11.wav",
+   "match": 0.985,
+   "sec": 2.24,
+   "heard": "arahin kenal potnya menjauh dari rumah"
+  }
+ ],
+ "p3": [
+  {
+   "file": "p3.11.wav",
+   "match": 1.0,
+   "sec": 5.76,
+   "heard": "Begitu kepala lo pusing, langsung keluar. Telepon 119."
+  }
+ ],
+ "c1": [
+  {
+   "file": "c1.11.wav",
+   "match": 1.0,
+   "sec": 4.32,
+   "heard": "Kirim ini ke orang yang punya genset di rumah, sebelum mati lampu berikutnya."
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "name": "ijazah-lu-diminta",
+ "title": "Cek dulu: 4 hal sebelum tanda tangan kontrak",
+ "handle": "@ryanhadiii",
+ "brand": "cek dulu",
+ "t1_max": 12,
+ "style": "(suara pria, ngobrol santai tapi serius, tempo agak cepat)",
+ "music_mute": [
+  "e2"
+ ],
+ "wind": 0,
+ "numbers_ok": [
+  "01",
+  "02",
+  "03",
+  "04",
+  "1",
+  "2",
+  "2026",
+  "27",
+  "3",
+  "4",
+  "6",
+  "78",
+  "90",
+  "88"
+ ],
+ "tail": 0.7,
+ "pitch_hz": [
+  85,
+  170
+ ]
+}
